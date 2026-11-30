@@ -1,0 +1,50 @@
+[
+  {
+    "timestamp": "2026-11-30T02:52:54Z",
+    "commit": "d4779b12defe255453232cf46ee53975457c625d",
+    "duration_s": 1388.492739474983,
+    "status": "passed",
+    "tests": [
+      {
+        "id": "run_dyno_test",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_sv_sim_penc",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_dsl_tuple",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_dsl_operators",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_dsl_elaboration",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_dsl_wait_on",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_sv_test_picorv32",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_sv_test_cv32e40p",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_sv_test_serv",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_sv_test_soomrv",
+        "status": "passed"
+      }
+    ]
+  }
+]

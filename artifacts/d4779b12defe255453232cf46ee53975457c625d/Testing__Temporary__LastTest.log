@@ -1,0 +1,1043 @@
+Start testing: Nov 30 02:29 UTC
+----------------------------------------------------------
+1/10 Testing: run_dyno_test
+1/10 Test: run_dyno_test
+Command: "/workdir/tools/dyno-sv/dyno-sv" "test" "/home/m/Builds/dyno-bench-checkout/tools/dyno-opt/dyno-ir/flow.dyno" "/home/m/Builds/dyno-bench-checkout/tools/dyno-test/dyno-ir/test.dyno"
+Directory: /home/m/Builds/dyno-bench-checkout
+"run_dyno_test" start time: Nov 30 02:29 UTC
+Output:
+----------------------------------------------------------
+passed: "instcombine-constants"
+passed: "instcombine-repeat-not"
+passed: "loop-unroll"
+passed: "fuzzy-cse-basic"
+passed: "instcombine-onehot-mux-merge"
+passed: "instcombine-onehot-mux-merge2"
+passed: "bool-simplify"
+passed: "bool-simplify2"
+passed: "bool-simplify3"
+passed: "instcombine-onehot-mux-assume"
+passed: "flip-flop-inference-rst-clk-en"
+passed: "instcombine-mux-lift"
+passed: "test-arith-lower"
+passed: "test-icmp-lower"
+passed: "test-extract"
+passed: "lowerops-sub"
+passed: "lowerops-divmod"
+passed: "instcombine-mod"
+passed: "strict-verilog-xz-semantics"
+passed: "strict-verilog-xz-semantics2"
+passed: "test-reg-split"
+passed: "test-ff-sync-rst"
+passed: "test-memory-different-port-widths"
+passed: "test-memory-basic"
+passed: "test-memory-multidim"
+passed: "test-ff-clken"
+passed: "test-ff-srst-clken"
+passed: "test-ff-arst-clken"
+passed: "test-memory-basic-sync-read"
+passed: "test-memory-byte-write"
+passed: "test-memory-byte-write2"
+passed: "test-memory-byte-write3"
+passed: "test-memory-byte-write-sync-read-en"
+passed: "test-memory-tdp"
+passed: "test-memory-manyport"
+passed: "early-share-insert"
+passed: "early-share-insert-struct"
+passed: "early-share-add"
+passed: "early-share-extract"
+passed: "test-rom"
+passed: "test-stack-comb-fwd-blocking"
+passed: "test-latch"
+passed: "test-store-order"
+passed: "test-exhaustive-case-no-latch"
+<end of output>
+Test time =  10.39 sec
+----------------------------------------------------------
+Test Passed.
+"run_dyno_test" end time: Nov 30 02:29 UTC
+"run_dyno_test" time elapsed: 00:00:10
+----------------------------------------------------------
+
+2/10 Testing: dyno_sv_sim_penc
+2/10 Test: dyno_sv_sim_penc
+Command: "/usr/bin/make" "CXX=/usr/bin/clang++" "DYNO_ROOT=/home/m/Builds/dyno-bench-checkout" "BUILD=/workdir" "-C" "/home/m/Builds/dyno-bench-checkout/test/tools/dyno-sv/sim/penc" "run"
+Directory: /workdir
+"dyno_sv_sim_penc" start time: Nov 30 02:29 UTC
+Output:
+----------------------------------------------------------
+make: Entering directory '/home/m/Builds/dyno-bench-checkout/test/tools/dyno-sv/sim/penc'
+/workdir/tools/dyno-sv/dyno-sv synth -s=../sim_flow.dyno PriorityEncoder.sv
+PriorityEncoder.sv:62:34: warning: initializing a static variable in a procedural context requires an explicit 'static' keyword [-Wexplicit-static]
+    logic[N-1:0][$clog2(BITS):0] packedIdcs = gen[NUM_STAGES].s[0];
+                                 ^~~~~~~~~~
+/usr/bin/clang++ -std=c++23 -Wall -Wextra -Wno-unused-parameter -Wno-unused-function -fno-rtti -I/home/m/Builds/dyno-bench-checkout/include -O2 -stdlib=libc++ -o sim Top_tb.cpp /workdir/lib/libhw.a /workdir/lib/libcore.a 
+In file included from Top_tb.cpp:1:
+In file included from ./sim_header.h:2:
+In file included from /home/m/Builds/dyno-bench-checkout/include/hw/SimHeader.h:4:
+In file included from /home/m/Builds/dyno-bench-checkout/include/hw/run/HWInterpreter.h:3:
+In file included from /home/m/Builds/dyno-bench-checkout/include/hw/passes/DumpPass.h:4:
+In file included from /home/m/Builds/dyno-bench-checkout/include/dyno/InstrPrinter.h:11:
+In file included from /home/m/Builds/dyno-bench-checkout/include/hw/HWContext.h:2:
+/home/m/Builds/dyno-bench-checkout/include/aig/AIG.h:241:45: warning: 'offsetof' on non-standard-layout type 'FatAIGNode' [-Winvalid-offsetof]
+  241 |       reinterpret_cast<char *>(this->ptr) - offsetof(FatAIGNode, node));
+      |                                             ^                    ~~~~
+/usr/lib/llvm-22/lib/clang/22/include/__stddef_offsetof.h:16:24: note: expanded from macro 'offsetof'
+   16 | #define offsetof(t, d) __builtin_offsetof(t, d)
+      |                        ^                     ~
+In file included from Top_tb.cpp:1:
+In file included from ./sim_header.h:2:
+In file included from /home/m/Builds/dyno-bench-checkout/include/hw/SimHeader.h:4:
+In file included from /home/m/Builds/dyno-bench-checkout/include/hw/run/HWInterpreter.h:3:
+In file included from /home/m/Builds/dyno-bench-checkout/include/hw/passes/DumpPass.h:4:
+In file included from /home/m/Builds/dyno-bench-checkout/include/dyno/InstrPrinter.h:11:
+In file included from /home/m/Builds/dyno-bench-checkout/include/hw/HWContext.h:2:
+/home/m/Builds/dyno-bench-checkout/include/aig/AIG.h:421:12: warning: unused variable 'in' [-Wunused-variable]
+  421 |       auto in = cloned.createInput();
+      |            ^~
+/home/m/Builds/dyno-bench-checkout/include/aig/AIG.h:420:16: warning: unused variable 'input' [-Wunused-variable]
+  420 |     for (auto &input : inputs) {
+      |                ^~~~~
+In file included from Top_tb.cpp:1:
+In file included from ./sim_header.h:2:
+In file included from /home/m/Builds/dyno-bench-checkout/include/hw/SimHeader.h:2:
+In file included from /home/m/Builds/dyno-bench-checkout/include/dyno/Constant.h:6:
+In file included from /home/m/Builds/dyno-bench-checkout/include/support/ArrayRef.h:3:
+/home/m/Builds/dyno-bench-checkout/include/support/SmallVec.h:415:8: warning: unused variable 'obj' [-Wunused-variable]
+  415 |     T *obj = std::construct_at<T>(end(), std::move(arr[pos]));
+      |        ^~~
+/home/m/Builds/dyno-bench-checkout/include/dyno/Instr.h:609:12: note: in instantiation of member function 'SmallVecImpl<dyno::OperandRef>::insert_unordered' requested here
+  609 |       refs.insert_unordered(it, opRef);
+      |            ^
+4 warnings generated.
+./sim
+linked 136 of 136 regs
+=== PriorityEncoder(BITS=32, N=1) Simulation ===
+test 0: in=0x00000000 idx=31 valid=0 OK
+test 1: in=0x00000001 idx=0 valid=1 OK
+test 2: in=0x00000002 idx=1 valid=1 OK
+test 3: in=0x00000004 idx=2 valid=1 OK
+test 4: in=0x80000000 idx=31 valid=1 OK
+test 5: in=0xaa55aa55 idx=0 valid=1 OK
+test 6: in=0xffffffff idx=0 valid=1 OK
+test 7: in=0x00010000 idx=16 valid=1 OK
+8/8 tests passed
+=== Done ===
+make: Leaving directory '/home/m/Builds/dyno-bench-checkout/test/tools/dyno-sv/sim/penc'
+<end of output>
+Test time =   8.81 sec
+----------------------------------------------------------
+Test Passed.
+"dyno_sv_sim_penc" end time: Nov 30 02:30 UTC
+"dyno_sv_sim_penc" time elapsed: 00:00:08
+----------------------------------------------------------
+
+3/10 Testing: dyno_dsl_tuple
+3/10 Test: dyno_dsl_tuple
+Command: "/workdir/tools/dyno-dsl/dyno-dsl" "--parse" "/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl"
+Directory: /workdir/tools/dyno-dsl
+"dyno_dsl_tuple" start time: Nov 30 02:30 UTC
+Output:
+----------------------------------------------------------
+{
+  dsl.VAR %0:dsl.val, string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:5-6"]
+  dsl.VAR %1:dsl.val, string("y")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:8-9"]
+  dsl.VAR %2:dsl.val, string("z")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:10-11"]
+  dsl.TUPLE %3:dsl.val, %1, %2  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:9-10"]
+  dsl.TUPLE %4:dsl.val, %0, %3  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:6-7"]
+  dsl.INT_LIT %5:dsl.val, #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:15-16"]
+  dsl.INT_LIT %6:dsl.val, #32'd2, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:19-20"]
+  op.MUL %7:dsl.val, %5, %6  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:17-18"]
+  dsl.INT_LIT %8:dsl.val, #32'd3, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:23-24"]
+  dsl.INT_LIT %9:dsl.val, #32'd4, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:27-28"]
+  op.MUL %10:dsl.val, %8, %9  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:25-26"]
+  op.ADD %11:dsl.val, %7, %10  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:21-22"]
+  dsl.INT_LIT %12:dsl.val, #32'd5, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:30-31"]
+  dsl.INT_LIT %13:dsl.val, #32'd6, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:34-35"]
+  op.MUL %14:dsl.val, %12, %13  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:32-33"]
+  dsl.INT_LIT %15:dsl.val, #32'd7, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:38-39"]
+  dsl.INT_LIT %16:dsl.val, #32'd8, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:42-43"]
+  op.MUL %17:dsl.val, %15, %16  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:40-41"]
+  op.ADD %18:dsl.val, %14, %17  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:36-37"]
+  dsl.TUPLE %19:dsl.val, %11, %18  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:28-29"]
+  dsl.ASSIGN %20:dsl.val, %4, %19  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:13-14"]
+  dsl.LET %20  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/test3.dysl:1:1-4"]
+}
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"dyno_dsl_tuple" end time: Nov 30 02:30 UTC
+"dyno_dsl_tuple" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/10 Testing: dyno_dsl_operators
+4/10 Test: dyno_dsl_operators
+Command: "/workdir/tools/dyno-dsl/dyno-dsl" "--parse" "/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl"
+Directory: /workdir/tools/dyno-dsl
+"dyno_dsl_operators" start time: Nov 30 02:30 UTC
+Output:
+----------------------------------------------------------
+{
+  dsl.VAR %0:dsl.val, string("shifted")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:1:5-12"]
+  dsl.INT_LIT %1:dsl.val, #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:1:15-16"]
+  dsl.INT_LIT %2:dsl.val, #32'd2, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:1:20-21"]
+  op.SLL %3:dsl.val, %1, %2  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:1:17-19"]
+  dsl.ASSIGN %4:dsl.val, %0, %3  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:1:13-14"]
+  dsl.LET %4  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:1:1-4"]
+  dsl.VAR %5:dsl.val, string("shiftedBack")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:2:5-16"]
+  dsl.INT_LIT %6:dsl.val, #32'd8, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:2:19-20"]
+  dsl.INT_LIT %7:dsl.val, #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:2:24-25"]
+  op.SRL %8:dsl.val, %6, %7  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:2:21-23"]
+  dsl.ASSIGN %9:dsl.val, %5, %8  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:2:17-18"]
+  dsl.LET %9  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:2:1-4"]
+  dsl.VAR %10:dsl.val, string("lessOrEqual")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:3:5-16"]
+  dsl.INT_LIT %11:dsl.val, #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:3:19-20"]
+  dsl.INT_LIT %12:dsl.val, #32'd2, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:3:24-25"]
+  op.ICMP_ULE %13:dsl.val, %11, %12  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:3:21-23"]
+  dsl.ASSIGN %14:dsl.val, %10, %13  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:3:17-18"]
+  dsl.LET %14  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:3:1-4"]
+  dsl.VAR %15:dsl.val, string("unequal")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:4:5-12"]
+  dsl.INT_LIT %16:dsl.val, #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:4:15-16"]
+  dsl.INT_LIT %17:dsl.val, #32'd2, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:4:20-21"]
+  op.ICMP_NE %18:dsl.val, %16, %17  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:4:17-19"]
+  dsl.ASSIGN %19:dsl.val, %15, %18  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:4:13-14"]
+  dsl.LET %19  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:4:1-4"]
+  dsl.VAR %20:dsl.val, string("equal")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:5:5-10"]
+  dsl.INT_LIT %21:dsl.val, #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:5:13-14"]
+  dsl.INT_LIT %22:dsl.val, #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:5:18-19"]
+  op.ICMP_EQ %23:dsl.val, %21, %22  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:5:15-17"]
+  dsl.ASSIGN %24:dsl.val, %20, %23  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:5:11-12"]
+  dsl.LET %24  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:5:1-4"]
+  dsl.VAR %25:dsl.val, string("function")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:6:5-13"]
+  dsl.VAR %26:dsl.val, string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:6:16-17"]
+  dsl.FUNC %27:dsl.val, %b1:core.block {
+    op.PARAM %28:dsl.val, %26  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:6:16-17"]
+    dsl.VAR %29:dsl.val, string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:6:21-22"]
+    op.YIELD %29  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:6:18-20"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:6:18-20"]
+  dsl.ASSIGN %30:dsl.val, %25, %27  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:6:14-15"]
+  dsl.LET %30  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:6:1-4"]
+  dsl.VAR %31:dsl.val, string("subtraction")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:7:5-16"]
+  dsl.INT_LIT %32:dsl.val, #32'd8, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:7:19-20"]
+  dsl.INT_LIT %33:dsl.val, #32'd3, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:7:23-24"]
+  op.SUB %34:dsl.val, %32, %33  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:7:21-22"]
+  dsl.INT_LIT %35:dsl.val, #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:7:27-28"]
+  op.SUB %36:dsl.val, %34, %35  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:7:25-26"]
+  dsl.ASSIGN %37:dsl.val, %31, %36  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:7:17-18"]
+  dsl.LET %37  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:7:1-4"]
+  dsl.VAR %38:dsl.val, string("shiftChain")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:8:5-15"]
+  dsl.INT_LIT %39:dsl.val, #32'd16, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:8:18-20"]
+  dsl.INT_LIT %40:dsl.val, #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:8:24-25"]
+  op.SRL %41:dsl.val, %39, %40  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:8:21-23"]
+  dsl.INT_LIT %42:dsl.val, #32'd2, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:8:29-30"]
+  op.SRL %43:dsl.val, %41, %42  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:8:26-28"]
+  dsl.ASSIGN %44:dsl.val, %38, %43  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:8:16-17"]
+  dsl.LET %44  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:8:1-4"]
+  dsl.VAR %45:dsl.val, string("sum")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:9:5-8"]
+  dsl.INT_LIT %46:dsl.val, #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:9:11-12"]
+  dsl.INT_LIT %47:dsl.val, #32'd2, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:9:15-16"]
+  op.ADD %48:dsl.val, %46, %47  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:9:13-14"]
+  dsl.INT_LIT %49:dsl.val, #32'd3, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:9:19-20"]
+  op.ADD %50:dsl.val, %48, %49  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:9:17-18"]
+  dsl.ASSIGN %51:dsl.val, %45, %50  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:9:9-10"]
+  dsl.LET %51  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/operators.dysl:9:1-4"]
+}
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"dyno_dsl_operators" end time: Nov 30 02:30 UTC
+"dyno_dsl_operators" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/10 Testing: dyno_dsl_elaboration
+5/10 Test: dyno_dsl_elaboration
+Command: "/workdir/tools/dyno-dsl/dyno-dsl" "/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl"
+Directory: /workdir/tools/dyno-dsl
+"dyno_dsl_elaboration" start time: Nov 30 02:30 UTC
+Output:
+----------------------------------------------------------
+{
+  dsl.TUPLE %0:dsl.ty, dsl.int(32), dsl.bool  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:6:19-20"]
+  dsl.TUPLE %1:dsl.ty, dsl.int(32), dsl.bool  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:7:22-23"]
+  dsl.TUPLE %2:dsl.ty, dsl.string, dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:7:37-38"]
+  dsl.TUPLE %3:dsl.ty, %1, %2  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:7:30-31"]
+  dsl.FUNC %4:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:21:19-21"]
+  dsl.FUNC %5:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:27:18-20"]
+  dsl.FUNC %6:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:32:21-22"]
+  dsl.FUNC %7:dsl.ty, %6, dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:31:13-15"]
+  dsl.FUNC %8:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:37:35-37"]
+  dsl.FUNC %9:dsl.ty, %8, %4  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:36:15-17"]
+  dsl.FUNC %10:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:40:16-18"]
+  dsl.FUNC %11:dsl.ty, dsl.int(32), dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:42:21-23"]
+  dsl.FUNC %12:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:49:24-26"]
+  dsl.FUNC %13:dsl.ty, dsl.unit, dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:51:23-25"]
+  dsl.FUNC %14:dsl.ty, dsl.unit, dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:53:31-33"]
+  dsl.FUNC %15:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:56:17-19"]
+  dsl.FUNC %16:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:57:15-17"]
+  dsl.FUNC %17:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:66:19-21"]
+  dsl.FUNC %18:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:31:18-20"]
+  dsl.FUNC %19:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:36:20-22"]
+  dsl.INT_LIT %20:dsl.val(dsl.int(32)), #32'd42, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:1:15-17"]
+  dsl.ASSIGN %21:dsl.val(dsl.unit), string("integer"), %20  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:1:13-14"]
+  dsl.LET %21  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:1:1-4"]
+  dsl.INT_LIT %22:dsl.val(dsl.uint(8)), #8'd7, #1'd0, #1'd0  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:2:12-16"]
+  dsl.ASSIGN %23:dsl.val(dsl.unit), string("byte"), %22  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:2:10-11"]
+  dsl.LET %23  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:2:1-4"]
+  dsl.BOOL_LIT %24:dsl.val(dsl.bool), #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:3:13-17"]
+  dsl.ASSIGN %25:dsl.val(dsl.unit), string("truth"), %24  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:3:11-12"]
+  dsl.LET %25  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:3:1-4"]
+  dsl.STRING_LIT %26:dsl.val(dsl.string), string("hello")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:4:12-19"]
+  dsl.ASSIGN %27:dsl.val(dsl.unit), string("text"), %26  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:4:10-11"]
+  dsl.LET %27  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:4:1-4"]
+  dsl.ASSIGN %28:dsl.val(dsl.unit), string("unit"), dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:5:10-11"]
+  dsl.LET %28  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:5:1-4"]
+  dsl.REF %29:dsl.val(dsl.int(32)), %20  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:6:12-19"]
+  dsl.REF %30:dsl.val(dsl.bool), %24  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:6:21-26"]
+  dsl.TUPLE %31:dsl.val(%0), %29, %30  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:6:19-20"]
+  dsl.ASSIGN %32:dsl.val(dsl.unit), string("pair"), %31  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:6:10-11"]
+  dsl.LET %32  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:6:1-4"]
+  dsl.REF %33:dsl.val(dsl.int(32)), %20  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:7:15-22"]
+  dsl.REF %34:dsl.val(dsl.bool), %24  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:7:24-29"]
+  dsl.TUPLE %35:dsl.val(%1), %33, %34  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:7:22-23"]
+  dsl.REF %36:dsl.val(dsl.string), %26  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:7:33-37"]
+  dsl.REF %37:dsl.val(dsl.unit), dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:7:39-43"]
+  dsl.TUPLE %38:dsl.val(%2), %36, %37  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:7:37-38"]
+  dsl.TUPLE %39:dsl.val(%3), %35, %38  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:7:30-31"]
+  dsl.ASSIGN %40:dsl.val(dsl.unit), string("nested"), %39  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:7:12-13"]
+  dsl.LET %40  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:7:1-4"]
+  dsl.REF %41:dsl.val(dsl.int(32)), %20  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:9:11-18"]
+  dsl.INT_LIT %42:dsl.val(dsl.int(32)), #32'd3, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:9:21-22"]
+  dsl.INT_LIT %43:dsl.val(dsl.int(32)), #32'd2, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:9:25-26"]
+  op.MUL %44:dsl.val(dsl.int(32)), %42, %43  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:9:23-24"]
+  op.ADD %45:dsl.val(dsl.int(32)), %41, %44  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:9:19-20"]
+  dsl.ASSIGN %46:dsl.val(dsl.unit), string("sum"), %45  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:9:9-10"]
+  dsl.LET %46  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:9:1-4"]
+  dsl.REF %47:dsl.val(dsl.int(32)), %45  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:10:18-21"]
+  dsl.INT_LIT %48:dsl.val(dsl.int(32)), #32'd4, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:10:24-25"]
+  op.SUB %49:dsl.val(dsl.int(32)), %47, %48  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:10:22-23"]
+  dsl.INT_LIT %50:dsl.val(dsl.int(32)), #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:10:28-29"]
+  op.SUB %51:dsl.val(dsl.int(32)), %49, %50  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:10:26-27"]
+  dsl.ASSIGN %52:dsl.val(dsl.unit), string("difference"), %51  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:10:16-17"]
+  dsl.LET %52  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:10:1-4"]
+  dsl.REF %53:dsl.val(dsl.int(32)), %51  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:11:17-27"]
+  dsl.INT_LIT %54:dsl.val(dsl.int(32)), #32'd0, #1'd1, #1'd0  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:11:16-17"]
+  op.SUB %55:dsl.val(dsl.int(32)), %54, %53  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:11:16-17"]
+  dsl.ASSIGN %56:dsl.val(dsl.unit), string("negative"), %55  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:11:14-15"]
+  dsl.LET %56  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:11:1-4"]
+  dsl.REF %57:dsl.val(dsl.int(32)), %55  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:12:12-20"]
+  dsl.REF %58:dsl.val(dsl.int(32)), %20  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:12:23-30"]
+  op.ICMP_SLT %59:dsl.val(dsl.bool), %57, %58  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:12:21-22"]
+  dsl.ASSIGN %60:dsl.val(dsl.unit), string("less"), %59  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:12:10-11"]
+  dsl.LET %60  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:12:1-4"]
+  dsl.REF %61:dsl.val(dsl.int(32)), %20  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:13:13-20"]
+  dsl.INT_LIT %62:dsl.val(dsl.int(32)), #32'd42, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:13:24-26"]
+  op.ICMP_EQ %63:dsl.val(dsl.bool), %61, %62  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:13:21-23"]
+  dsl.ASSIGN %64:dsl.val(dsl.unit), string("equal"), %63  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:13:11-12"]
+  dsl.LET %64  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:13:1-4"]
+  dsl.REF %65:dsl.val(dsl.bool), %24  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:14:15-20"]
+  dsl.BOOL_LIT %66:dsl.val(dsl.bool), #1'd0  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:14:24-29"]
+  op.ICMP_NE %67:dsl.val(dsl.bool), %65, %66  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:14:21-23"]
+  dsl.ASSIGN %68:dsl.val(dsl.unit), string("unequal"), %67  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:14:13-14"]
+  dsl.LET %68  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:14:1-4"]
+  dsl.REF %69:dsl.val(dsl.bool), %24  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:15:17-22"]
+  op.NOT %70:dsl.val(dsl.bool), %69  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:15:16-17"]
+  dsl.ASSIGN %71:dsl.val(dsl.unit), string("inverted"), %70  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:15:14-15"]
+  dsl.LET %71  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:15:1-4"]
+  dsl.REF %72:dsl.val(dsl.uint(8)), %22  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:16:12-16"]
+  dsl.INT_LIT %73:dsl.val(dsl.uint(8)), #8'd3, #1'd0, #1'd0  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:16:19-23"]
+  op.AND %74:dsl.val(dsl.uint(8)), %72, %73  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:16:17-18"]
+  dsl.INT_LIT %75:dsl.val(dsl.uint(8)), #8'd8, #1'd0, #1'd0  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:16:26-30"]
+  op.OR %76:dsl.val(dsl.uint(8)), %74, %75  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:16:24-25"]
+  dsl.ASSIGN %77:dsl.val(dsl.unit), string("bits"), %76  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:16:10-11"]
+  dsl.LET %77  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:16:1-4"]
+  dsl.REF %78:dsl.val(dsl.uint(8)), %22  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:17:15-19"]
+  dsl.INT_LIT %79:dsl.val(dsl.uint(32)), #32'd1, #1'd0, #1'd0  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:17:23-28"]
+  op.SLL %80:dsl.val(dsl.uint(8)), %78, %79  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:17:20-22"]
+  dsl.ASSIGN %81:dsl.val(dsl.unit), string("shifted"), %80  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:17:13-14"]
+  dsl.LET %81  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:17:1-4"]
+  dsl.REF %82:dsl.val(dsl.int(32)), %55  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:18:19-27"]
+  dsl.INT_LIT %83:dsl.val(dsl.uint(32)), #32'd2, #1'd0, #1'd0  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:18:31-36"]
+  op.SRA %84:dsl.val(dsl.int(32)), %82, %83  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:18:28-30"]
+  dsl.ASSIGN %85:dsl.val(dsl.unit), string("shiftedBack"), %84  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:18:17-18"]
+  dsl.LET %85  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:18:1-4"]
+  dsl.REF %86:dsl.val(dsl.string), %26  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:19:16-20"]
+  dsl.STRING_LIT %87:dsl.val(dsl.string), string(" world")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:19:23-31"]
+  op.ADD %88:dsl.val(dsl.string), %86, %87  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:19:21-22"]
+  dsl.ASSIGN %89:dsl.val(dsl.unit), string("greeting"), %88  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:19:14-15"]
+  dsl.LET %89  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:19:1-4"]
+  dsl.FUNC %90:dsl.val(%4), %b1:core.block {
+    op.PARAM %91:dsl.val(dsl.int(32)), string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:21:17-18"]
+    dsl.REF %92:dsl.val(dsl.int(32)), %91  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:21:22-23"]
+    dsl.INT_LIT %93:dsl.val(dsl.int(32)), #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:21:26-27"]
+    op.ADD %94:dsl.val(dsl.int(32)), %92, %93  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:21:24-25"]
+    op.RETURN %94  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:21:19-21"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:21:19-21"]
+  dsl.ASSIGN %95:dsl.val(dsl.unit), string("increment"), %90  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:21:15-16"]
+  dsl.LET %95  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:21:1-4"]
+  dsl.REF %96:dsl.val(%4), %90  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:22:19-28"]
+  dsl.REF %97:dsl.val(dsl.int(32)), %20  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:22:29-36"]
+  dsl.APPLY %98:dsl.val(dsl.int(32)), %96, %97  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:22:28-29"]
+  dsl.ASSIGN %99:dsl.val(dsl.unit), string("incremented"), %98  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:22:17-18"]
+  dsl.LET %99  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:22:1-4"]
+  dsl.REF %100:dsl.val(%4), %90  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:23:13-22"]
+  dsl.ASSIGN %101:dsl.val(dsl.unit), string("alias"), %100  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:23:11-12"]
+  dsl.LET %101  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:23:1-4"]
+  dsl.REF %102:dsl.val(%4), %100  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:24:24-29"]
+  dsl.REF %103:dsl.val(dsl.int(32)), %98  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:24:30-41"]
+  dsl.APPLY %104:dsl.val(dsl.int(32)), %102, %103  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:24:30-41"]
+  dsl.ASSIGN %105:dsl.val(dsl.unit), string("incrementedAgain"), %104  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:24:22-23"]
+  dsl.LET %105  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:24:1-4"]
+  dsl.FUNC %106:dsl.val(%5), %b2:core.block {
+    op.PARAM %107:dsl.val(dsl.int(32)), string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:27:16-17"]
+    dsl.REF %108:dsl.val(dsl.int(32)), %107  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:27:21-22"]
+    op.RETURN %108  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:27:18-20"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:27:18-20"]
+  dsl.ASSIGN %109:dsl.val(dsl.unit), string("identity"), %106  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:27:14-15"]
+  dsl.LET %109  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:27:1-4"]
+  dsl.REF %110:dsl.val(%5), %106  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:28:21-29"]
+  dsl.INT_LIT %111:dsl.val(dsl.int(32)), #32'd3, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:28:30-31"]
+  dsl.APPLY %112:dsl.val(dsl.int(32)), %110, %111  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:28:29-30"]
+  dsl.ASSIGN %113:dsl.val(dsl.unit), string("firstIdentity"), %112  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:28:19-20"]
+  dsl.LET %113  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:28:1-4"]
+  dsl.REF %114:dsl.val(%5), %106  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:29:22-30"]
+  dsl.INT_LIT %115:dsl.val(dsl.int(32)), #32'd4, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:29:31-32"]
+  dsl.APPLY %116:dsl.val(dsl.int(32)), %114, %115  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:29:30-31"]
+  dsl.ASSIGN %117:dsl.val(dsl.unit), string("secondIdentity"), %116  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:29:20-21"]
+  dsl.LET %117  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:29:1-4"]
+  dsl.FUNC %118:dsl.val(%7), %b3:core.block {
+    op.PARAM %119:dsl.val(dsl.int(32)), string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:31:11-12"]
+    dsl.FUNC %120:dsl.val(%18), %b4:core.block {
+      op.PARAM %121:dsl.val(dsl.int(32)), string("y")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:31:16-17"]
+      dsl.REF %122:dsl.val(dsl.int(32)), %119  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:31:21-22"]
+      dsl.REF %123:dsl.val(dsl.int(32)), %121  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:31:25-26"]
+      op.ADD %124:dsl.val(dsl.int(32)), %122, %123  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:31:23-24"]
+      op.RETURN %124  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:31:18-20"]
+    }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:31:18-20"]
+    op.RETURN %120  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:31:13-15"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:31:13-15"]
+  dsl.ASSIGN %125:dsl.val(dsl.unit), string("add"), %118  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:31:9-10"]
+  dsl.LET %125  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:31:1-4"]
+  dsl.REF %126:dsl.val(%7), %118  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:32:15-18"]
+  dsl.INT_LIT %127:dsl.val(dsl.int(32)), #32'd3, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:32:19-20"]
+  dsl.APPLY %128:dsl.val(%6), %126, %127  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:32:19-20"]
+  dsl.INT_LIT %129:dsl.val(dsl.int(32)), #32'd4, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:32:22-23"]
+  dsl.APPLY %130:dsl.val(dsl.int(32)), %128, %129  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:32:21-22"]
+  dsl.ASSIGN %131:dsl.val(dsl.unit), string("curried"), %130  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:32:13-14"]
+  dsl.LET %131  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:32:1-4"]
+  dsl.REF %132:dsl.val(%7), %118  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:33:16-19"]
+  dsl.INT_LIT %133:dsl.val(dsl.int(32)), #32'd3, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:33:20-21"]
+  dsl.APPLY %134:dsl.val(%6), %132, %133  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:33:19-20"]
+  dsl.ASSIGN %135:dsl.val(dsl.unit), string("addThree"), %134  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:33:14-15"]
+  dsl.LET %135  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:33:1-4"]
+  dsl.REF %136:dsl.val(%6), %134  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:34:24-32"]
+  dsl.INT_LIT %137:dsl.val(dsl.int(32)), #32'd5, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:34:33-34"]
+  dsl.APPLY %138:dsl.val(dsl.int(32)), %136, %137  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:34:32-33"]
+  dsl.ASSIGN %139:dsl.val(dsl.unit), string("partiallyApplied"), %138  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:34:22-23"]
+  dsl.LET %139  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:34:1-4"]
+  dsl.FUNC %140:dsl.val(%9), %b5:core.block {
+    op.PARAM %141:dsl.val(%4), string("f")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:36:13-14"]
+    dsl.FUNC %142:dsl.val(%19), %b6:core.block {
+      op.PARAM %143:dsl.val(dsl.int(32)), string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:36:18-19"]
+      dsl.REF %144:dsl.val(%4), %141  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:36:23-24"]
+      dsl.REF %145:dsl.val(dsl.int(32)), %143  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:36:25-26"]
+      dsl.APPLY %146:dsl.val(dsl.int(32)), %144, %145  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:36:24-25"]
+      op.RETURN %146  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:36:20-22"]
+    }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:36:20-22"]
+    op.RETURN %142  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:36:15-17"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:36:15-17"]
+  dsl.ASSIGN %147:dsl.val(dsl.unit), string("apply"), %140  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:36:11-12"]
+  dsl.LET %147  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:36:1-4"]
+  dsl.REF %148:dsl.val(%9), %140  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:37:19-24"]
+  dsl.REF %149:dsl.val(%4), %90  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:37:25-34"]
+  dsl.APPLY %150:dsl.val(%8), %148, %149  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:37:25-34"]
+  dsl.INT_LIT %151:dsl.val(dsl.int(32)), #32'd10, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:37:35-37"]
+  dsl.APPLY %152:dsl.val(dsl.int(32)), %150, %151  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:37:35-37"]
+  dsl.ASSIGN %153:dsl.val(dsl.unit), string("higherOrder"), %152  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:37:17-18"]
+  dsl.LET %153  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:37:1-4"]
+  dsl.INT_LIT %154:dsl.val(dsl.int(32)), #32'd10, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:39:16-18"]
+  dsl.ASSIGN %155:dsl.val(dsl.unit), string("captured"), %154  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:39:14-15"]
+  dsl.LET %155  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:39:1-4"]
+  dsl.FUNC %156:dsl.val(%10), %b7:core.block {
+    op.PARAM %157:dsl.val(dsl.int(32)), string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:40:14-15"]
+    dsl.REF %158:dsl.val(dsl.int(32)), %157  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:40:19-20"]
+    dsl.REF %159:dsl.val(dsl.int(32)), %154  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:40:23-31"]
+    op.ADD %160:dsl.val(dsl.int(32)), %158, %159  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:40:21-22"]
+    op.RETURN %160  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:40:16-18"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:40:16-18"]
+  dsl.ASSIGN %161:dsl.val(dsl.unit), string("offset"), %156  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:40:12-13"]
+  dsl.LET %161  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:40:1-4"]
+  dsl.REF %162:dsl.val(%10), %156  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:41:19-25"]
+  dsl.INT_LIT %163:dsl.val(dsl.int(32)), #32'd5, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:41:26-27"]
+  dsl.APPLY %164:dsl.val(dsl.int(32)), %162, %163  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:41:25-26"]
+  dsl.ASSIGN %165:dsl.val(dsl.unit), string("withCapture"), %164  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:41:17-18"]
+  dsl.LET %165  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:41:1-4"]
+  dsl.FUNC %166:dsl.val(%11), %b8:core.block {
+    op.PARAM %167:dsl.val(dsl.unit), dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:42:21-23"]
+    dsl.REF %168:dsl.val(dsl.int(32)), %154  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:43:20-28"]
+    dsl.INT_LIT %169:dsl.val(dsl.int(32)), #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:43:31-32"]
+    op.ADD %170:dsl.val(dsl.int(32)), %168, %169  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:43:29-30"]
+    dsl.ASSIGN %171:dsl.val(dsl.unit), string("captured"), %170  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:43:18-19"]
+    dsl.LET %171  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:43:5-8"]
+    dsl.REF %172:dsl.val(dsl.int(32)), %170  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:44:19-27"]
+    dsl.INT_LIT %173:dsl.val(dsl.int(32)), #32'd2, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:44:30-31"]
+    op.MUL %174:dsl.val(dsl.int(32)), %172, %173  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:44:28-29"]
+    dsl.ASSIGN %175:dsl.val(dsl.unit), string("doubled"), %174  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:44:17-18"]
+    dsl.LET %175  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:44:5-8"]
+    dsl.REF %176:dsl.val(dsl.int(32)), %174  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:45:5-12"]
+    op.RETURN %176  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:45:5-12"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:42:21-23"]
+  dsl.ASSIGN %177:dsl.val(dsl.unit), string("localScope"), %166  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:42:16-17"]
+  dsl.LET %177  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:42:1-4"]
+  dsl.REF %178:dsl.val(%11), %166  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:47:21-31"]
+  dsl.APPLY %179:dsl.val(dsl.int(32)), %178, dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:47:31-32"]
+  dsl.ASSIGN %180:dsl.val(dsl.unit), string("withShadowing"), %179  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:47:19-20"]
+  dsl.LET %180  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:47:1-4"]
+  dsl.FUNC %181:dsl.val(%12), %b9:core.block {
+    op.PARAM %182:dsl.val(dsl.int(32)), string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:49:22-23"]
+    dsl.REF %183:dsl.val(dsl.int(32)), %182  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:49:36-37"]
+    dsl.INT_LIT %184:dsl.val(dsl.int(32)), #32'd2, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:49:40-41"]
+    op.ADD %185:dsl.val(dsl.int(32)), %183, %184  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:49:38-39"]
+    op.RETURN %185  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:49:29-35"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:49:24-26"]
+  dsl.ASSIGN %186:dsl.val(dsl.unit), string("explicitReturn"), %181  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:49:20-21"]
+  dsl.LET %186  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:49:1-4"]
+  dsl.REF %187:dsl.val(%12), %181  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:50:16-30"]
+  dsl.INT_LIT %188:dsl.val(dsl.int(32)), #32'd3, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:50:31-32"]
+  dsl.APPLY %189:dsl.val(dsl.int(32)), %187, %188  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:50:30-31"]
+  dsl.ASSIGN %190:dsl.val(dsl.unit), string("returned"), %189  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:50:14-15"]
+  dsl.LET %190  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:50:1-4"]
+  dsl.FUNC %191:dsl.val(%13), %b10:core.block {
+    op.PARAM %192:dsl.val(dsl.unit), dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:51:23-25"]
+    op.RETURN dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:51:28-34"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:51:23-25"]
+  dsl.ASSIGN %193:dsl.val(dsl.unit), string("unitFunction"), %191  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:51:18-19"]
+  dsl.LET %193  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:51:1-4"]
+  dsl.REF %194:dsl.val(%13), %191  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:52:20-32"]
+  dsl.APPLY %195:dsl.val(dsl.unit), %194, dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:52:32-33"]
+  dsl.ASSIGN %196:dsl.val(dsl.unit), string("returnedUnit"), %195  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:52:18-19"]
+  dsl.LET %196  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:52:1-4"]
+  dsl.FUNC %197:dsl.val(%14), %b11:core.block {
+    op.PARAM %198:dsl.val(dsl.unit), dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:53:31-33"]
+    dsl.BOOL_LIT %199:dsl.val(dsl.bool), #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:53:48-52"]
+    dsl.ASSIGN %200:dsl.val(dsl.unit), string("local"), %199  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:53:46-47"]
+    dsl.LET %200  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:53:36-39"]
+    op.RETURN dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:53:34-35"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:53:31-33"]
+  dsl.ASSIGN %201:dsl.val(dsl.unit), string("implicitUnitFunction"), %197  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:53:26-27"]
+  dsl.LET %201  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:53:1-4"]
+  dsl.REF %202:dsl.val(%14), %197  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:54:20-40"]
+  dsl.APPLY %203:dsl.val(dsl.unit), %202, dsl.unit  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:54:40-41"]
+  dsl.ASSIGN %204:dsl.val(dsl.unit), string("implicitUnit"), %203  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:54:18-19"]
+  dsl.LET %204  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:54:1-4"]
+  dsl.FUNC %205:dsl.val(%15), %b12:core.block {
+    op.PARAM %206:dsl.val(dsl.int(32)), string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:56:15-16"]
+    dsl.REF %207:dsl.val(%16), %208:?dsl.val(%16)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:56:20-25"]
+    dsl.REF %209:dsl.val(dsl.int(32)), %206  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:56:26-27"]
+    dsl.APPLY %210:dsl.val(dsl.int(32)), %207, %209  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:56:25-26"]
+    op.RETURN %210  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:56:17-19"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:56:17-19"]
+  dsl.ASSIGN %211:dsl.val(dsl.unit), string("forward"), %205  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:56:13-14"]
+  dsl.LET %211  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:56:1-4"]
+  dsl.FUNC %208:, %b13:core.block {
+    op.PARAM %212:dsl.val(dsl.int(32)), string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:57:13-14"]
+    dsl.REF %213:dsl.val(dsl.int(32)), %212  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:57:18-19"]
+    dsl.INT_LIT %214:dsl.val(dsl.int(32)), #32'd2, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:57:22-23"]
+    op.MUL %215:dsl.val(dsl.int(32)), %213, %214  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:57:20-21"]
+    op.RETURN %215  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:57:15-17"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:57:15-17"]
+  dsl.ASSIGN %216:dsl.val(dsl.unit), string("later"), %208  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:57:11-12"]
+  dsl.LET %216  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:57:1-4"]
+  dsl.REF %217:dsl.val(%15), %205  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:58:21-28"]
+  dsl.INT_LIT %218:dsl.val(dsl.int(32)), #32'd6, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:58:29-30"]
+  dsl.APPLY %219:dsl.val(dsl.int(32)), %217, %218  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:58:28-29"]
+  dsl.ASSIGN %220:dsl.val(dsl.unit), string("forwardResult"), %219  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:58:19-20"]
+  dsl.LET %220  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:58:1-4"]
+  dsl.ASSIGN %221:dsl.val(dsl.unit), string("integerType"), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:60:17-18"]
+  dsl.LET %221  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:60:1-4"]
+  dsl.ASSIGN %222:dsl.val(dsl.unit), string("byteType"), dsl.uint(8)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:61:14-15"]
+  dsl.LET %222  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:61:1-4"]
+  dsl.ASSIGN %223:dsl.val(dsl.unit), string("boolType"), dsl.bool  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:62:14-15"]
+  dsl.LET %223  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:62:1-4"]
+  dsl.ASSIGN %224:dsl.val(dsl.unit), string("stringType"), dsl.string  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:63:16-17"]
+  dsl.LET %224  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:63:1-4"]
+  dsl.ASSIGN %225:dsl.val(dsl.unit), string("metatype"), dsl.typename  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:64:14-15"]
+  dsl.LET %225  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:64:1-4"]
+  dsl.FUNC %226:dsl.val(%17), %b14:core.block {
+    op.PARAM %227:dsl.val(dsl.int(32)), string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:66:17-18"]
+    dsl.REF %228:dsl.val(%17), %226  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:66:24-33"]
+    dsl.REF %229:dsl.val(dsl.int(32)), %227  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:66:34-35"]
+    dsl.APPLY %230:dsl.val(dsl.int(32)), %228, %229  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:66:33-34"]
+    dsl.DEF %230  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:66:24-33"]
+    dsl.REF %231:dsl.val(dsl.int(32)), %227  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:66:38-39"]
+    dsl.INT_LIT %232:dsl.val(dsl.int(32)), #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:66:42-43"]
+    op.ADD %233:dsl.val(dsl.int(32)), %231, %232  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:66:40-41"]
+    op.RETURN %233  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:66:38-39"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:66:19-21"]
+  dsl.ASSIGN %234:dsl.val(dsl.unit), string("recursive"), %226  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:66:15-16"]
+  dsl.LET %234  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:66:1-4"]
+  dsl.REF %235:dsl.val(%17), %226  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:67:23-32"]
+  dsl.INT_LIT %236:dsl.val(dsl.int(32)), #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:67:33-34"]
+  dsl.APPLY %237:dsl.val(dsl.int(32)), %235, %236  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:67:32-33"]
+  dsl.ASSIGN %238:dsl.val(dsl.unit), string("recursiveResult"), %237  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:67:21-22"]
+  dsl.LET %238  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/elaboration.dysl:67:1-4"]
+}
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"dyno_dsl_elaboration" end time: Nov 30 02:30 UTC
+"dyno_dsl_elaboration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/10 Testing: dyno_dsl_wait_on
+6/10 Test: dyno_dsl_wait_on
+Command: "/workdir/tools/dyno-dsl/dyno-dsl" "/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl"
+Directory: /workdir/tools/dyno-dsl
+"dyno_dsl_wait_on" start time: Nov 30 02:30 UTC
+Output:
+----------------------------------------------------------
+{
+  dsl.FUNC %0:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:1:17-19"]
+  dsl.FUNC %1:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:2:14-16"]
+  dsl.FUNC %2:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:3:15-17"]
+  dsl.FUNC %3:dsl.ty, dsl.int(32), dsl.int(32)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:4:21-23"]
+  dsl.FUNC %4:dsl.val(%0), %b1:core.block {
+    op.PARAM %5:dsl.val(dsl.int(32)), string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:1:15-16"]
+    dsl.REF %6:dsl.val(%1), %7:?dsl.val(%1)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:1:20-24"]
+    dsl.REF %8:dsl.val(dsl.int(32)), %5  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:1:25-26"]
+    dsl.APPLY %9:dsl.val(dsl.int(32)), %6, %8  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:1:24-25"]
+    dsl.REF %10:dsl.val(%2), %11:?dsl.val(%2)  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:1:30-35"]
+    dsl.REF %12:dsl.val(dsl.int(32)), %5  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:1:36-37"]
+    dsl.APPLY %13:dsl.val(dsl.int(32)), %10, %12  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:1:35-36"]
+    op.ADD %14:dsl.val(dsl.int(32)), %9, %13  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:1:28-29"]
+    op.RETURN %14  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:1:17-19"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:1:17-19"]
+  dsl.ASSIGN %15:dsl.val(dsl.unit), string("combine"), %4  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:1:13-14"]
+  dsl.LET %15  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:1:1-4"]
+  dsl.FUNC %7:, %b2:core.block {
+    op.PARAM %16:dsl.val(dsl.int(32)), string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:2:12-13"]
+    dsl.REF %17:dsl.val(dsl.int(32)), %16  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:2:17-18"]
+    dsl.INT_LIT %18:dsl.val(dsl.int(32)), #32'd1, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:2:21-22"]
+    op.ADD %19:dsl.val(dsl.int(32)), %17, %18  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:2:19-20"]
+    op.RETURN %19  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:2:14-16"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:2:14-16"]
+  dsl.ASSIGN %20:dsl.val(dsl.unit), string("left"), %7  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:2:10-11"]
+  dsl.LET %20  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:2:1-4"]
+  dsl.FUNC %11:, %b3:core.block {
+    op.PARAM %21:dsl.val(dsl.int(32)), string("x")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:3:13-14"]
+    dsl.FUNC %22:dsl.val(%3), %b4:core.block {
+      op.PARAM %23:dsl.val(dsl.int(32)), string("y")  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:4:19-20"]
+      dsl.REF %24:dsl.val(dsl.int(32)), %23  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:4:24-25"]
+      dsl.INT_LIT %25:dsl.val(dsl.int(32)), #32'd2, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:4:28-29"]
+      op.MUL %26:dsl.val(dsl.int(32)), %24, %25  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:4:26-27"]
+      op.RETURN %26  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:4:21-23"]
+    }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:4:21-23"]
+    dsl.ASSIGN %27:dsl.val(dsl.unit), string("delayed"), %22  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:4:17-18"]
+    dsl.LET %27  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:4:5-8"]
+    dsl.REF %28:dsl.val(%3), %22  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:5:5-12"]
+    dsl.REF %29:dsl.val(dsl.int(32)), %21  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:5:13-14"]
+    dsl.APPLY %30:dsl.val(dsl.int(32)), %28, %29  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:5:12-13"]
+    op.RETURN %30  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:5:5-12"]
+  }  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:3:15-17"]
+  dsl.ASSIGN %31:dsl.val(dsl.unit), string("right"), %11  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:3:11-12"]
+  dsl.LET %31  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:3:1-4"]
+  dsl.REF %32:dsl.val(%0), %4  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:7:14-21"]
+  dsl.INT_LIT %33:dsl.val(dsl.int(32)), #32'd3, #1'd1, #1'd1  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:7:22-23"]
+  dsl.APPLY %34:dsl.val(dsl.int(32)), %32, %33  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:7:22-23"]
+  dsl.ASSIGN %35:dsl.val(dsl.unit), string("result"), %34  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:7:12-13"]
+  dsl.LET %35  ["/home/m/Builds/dyno-bench-checkout/test/tools/dyno-dsl/wait-on.dysl:7:1-4"]
+}
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"dyno_dsl_wait_on" end time: Nov 30 02:30 UTC
+"dyno_dsl_wait_on" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/10 Testing: dyno_sv_test_picorv32
+7/10 Test: dyno_sv_test_picorv32
+Command: "/usr/bin/python3" "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/driver.py" "--targets" "picorv32" "--out" "/workdir/bench_picorv32.json"
+Directory: /home/m/Builds/dyno-bench-checkout
+"dyno_sv_test_picorv32" start time: Nov 30 02:30 UTC
+Output:
+----------------------------------------------------------
+=== picorv32 ===
+synth xilinx: 0.8s, 2010 cells
+RTL elaboration: 0.1s
+sim build: 9.1s
+sim programs: 4/41 rv32ui-andi: [32mpassed[0m, 0.1s
+sim programs: 2/41 rv32ui-addi: [32mpassed[0m, 0.1s
+sim programs: 5/41 rv32ui-auipc: [32mpassed[0m, 0.0s
+sim programs: 3/41 rv32ui-and: [32mpassed[0m, 0.1s
+sim programs: 1/41 rv32ui-add: [32mpassed[0m, 0.1s
+sim programs: 6/41 rv32ui-beq: [32mpassed[0m, 0.1s
+sim programs: 7/41 rv32ui-bge: [32mpassed[0m, 0.1s
+sim programs: 8/41 rv32ui-bgeu: [32mpassed[0m, 0.1s
+sim programs: 9/41 rv32ui-blt: [32mpassed[0m, 0.1s
+sim programs: 10/41 rv32ui-bltu: [32mpassed[0m, 0.1s
+sim programs: 12/41 rv32ui-jal: [32mpassed[0m, 0.0s
+sim programs: 11/41 rv32ui-bne: [32mpassed[0m, 0.1s
+sim programs: 13/41 rv32ui-jalr: [32mpassed[0m, 0.0s
+sim programs: 14/41 rv32ui-lb: [32mpassed[0m, 0.1s
+sim programs: 15/41 rv32ui-lbu: [32mpassed[0m, 0.1s
+sim programs: 19/41 rv32ui-lui: [32mpassed[0m, 0.0s
+sim programs: 17/41 rv32ui-lh: [32mpassed[0m, 0.1s
+sim programs: 18/41 rv32ui-lhu: [32mpassed[0m, 0.1s
+sim programs: 20/41 rv32ui-lw: [32mpassed[0m, 0.1s
+sim programs: 22/41 rv32ui-ori: [32mpassed[0m, 0.1s
+sim programs: 21/41 rv32ui-or: [32mpassed[0m, 0.1s
+sim programs: 25/41 rv32ui-simple: [32mpassed[0m, 0.0s
+sim programs: 16/41 rv32ui-ld_st: [32mpassed[0m, 0.2s
+sim programs: 23/41 rv32ui-sb: [32mpassed[0m, 0.1s
+sim programs: 27/41 rv32ui-slli: [32mpassed[0m, 0.1s
+sim programs: 24/41 rv32ui-sh: [32mpassed[0m, 0.1s
+sim programs: 26/41 rv32ui-sll: [32mpassed[0m, 0.1s
+sim programs: 29/41 rv32ui-slti: [32mpassed[0m, 0.1s
+sim programs: 30/41 rv32ui-sltiu: [32mpassed[0m, 0.1s
+sim programs: 28/41 rv32ui-slt: [32mpassed[0m, 0.1s
+sim programs: 33/41 rv32ui-srai: [32mpassed[0m, 0.1s
+sim programs: 31/41 rv32ui-sltu: [32mpassed[0m, 0.1s
+sim programs: 32/41 rv32ui-sra: [32mpassed[0m, 0.1s
+sim programs: 34/41 rv32ui-srl: [32mpassed[0m, 0.1s
+sim programs: 35/41 rv32ui-srli: [32mpassed[0m, 0.1s
+sim programs: 36/41 rv32ui-st_ld: [32mpassed[0m, 0.1s
+sim programs: 37/41 rv32ui-sub: [32mpassed[0m, 0.1s
+sim programs: 38/41 rv32ui-sw: [32mpassed[0m, 0.1s
+sim programs: 39/41 rv32ui-xor: [32mpassed[0m, 0.1s
+sim programs: 40/41 rv32ui-xori: [32mpassed[0m, 0.1s
+sim programs: 41/41 coremark: [32mpassed[0m, 136.6s
+GL checkpoint/harness: 0.2s
+gl build: 9.7s
+gl programs: 4/41 rv32ui-andi: [32mpassed[0m, 0.4s
+gl programs: 2/41 rv32ui-addi: [32mpassed[0m, 0.4s
+gl programs: 5/41 rv32ui-auipc: [32mpassed[0m, 0.2s
+gl programs: 1/41 rv32ui-add: [32mpassed[0m, 0.7s
+gl programs: 3/41 rv32ui-and: [32mpassed[0m, 0.8s
+gl programs: 6/41 rv32ui-beq: [32mpassed[0m, 0.5s
+gl programs: 7/41 rv32ui-bge: [32mpassed[0m, 0.5s
+gl programs: 8/41 rv32ui-bgeu: [32mpassed[0m, 0.6s
+gl programs: 9/41 rv32ui-blt: [32mpassed[0m, 0.5s
+gl programs: 12/41 rv32ui-jal: [32mpassed[0m, 0.1s
+gl programs: 10/41 rv32ui-bltu: [32mpassed[0m, 0.6s
+gl programs: 13/41 rv32ui-jalr: [32mpassed[0m, 0.2s
+gl programs: 11/41 rv32ui-bne: [32mpassed[0m, 0.5s
+gl programs: 14/41 rv32ui-lb: [32mpassed[0m, 0.4s
+gl programs: 15/41 rv32ui-lbu: [32mpassed[0m, 0.5s
+gl programs: 17/41 rv32ui-lh: [32mpassed[0m, 0.5s
+gl programs: 19/41 rv32ui-lui: [32mpassed[0m, 0.1s
+gl programs: 18/41 rv32ui-lhu: [32mpassed[0m, 0.5s
+gl programs: 20/41 rv32ui-lw: [32mpassed[0m, 0.5s
+gl programs: 22/41 rv32ui-ori: [32mpassed[0m, 0.4s
+gl programs: 21/41 rv32ui-or: [32mpassed[0m, 0.8s
+gl programs: 25/41 rv32ui-simple: [32mpassed[0m, 0.1s
+gl programs: 23/41 rv32ui-sb: [32mpassed[0m, 0.8s
+gl programs: 16/41 rv32ui-ld_st: [32mpassed[0m, 1.9s
+gl programs: 24/41 rv32ui-sh: [32mpassed[0m, 0.9s
+gl programs: 27/41 rv32ui-slli: [32mpassed[0m, 0.5s
+gl programs: 26/41 rv32ui-sll: [32mpassed[0m, 0.9s
+gl programs: 29/41 rv32ui-slti: [32mpassed[0m, 0.4s
+gl programs: 28/41 rv32ui-slt: [32mpassed[0m, 0.7s
+gl programs: 30/41 rv32ui-sltiu: [32mpassed[0m, 0.4s
+gl programs: 31/41 rv32ui-sltu: [32mpassed[0m, 0.7s
+gl programs: 33/41 rv32ui-srai: [32mpassed[0m, 0.5s
+gl programs: 32/41 rv32ui-sra: [32mpassed[0m, 0.9s
+gl programs: 35/41 rv32ui-srli: [32mpassed[0m, 0.5s
+gl programs: 34/41 rv32ui-srl: [32mpassed[0m, 0.9s
+gl programs: 36/41 rv32ui-st_ld: [32mpassed[0m, 0.9s
+gl programs: 37/41 rv32ui-sub: [32mpassed[0m, 0.7s
+gl programs: 38/41 rv32ui-sw: [32mpassed[0m, 0.9s
+gl programs: 39/41 rv32ui-xor: [32mpassed[0m, 0.8s
+gl programs: 40/41 rv32ui-xori: [32mpassed[0m, 0.4s
+gl programs: 41/41 coremark: [33mpartial[0m, 22.9s
+result: [32mpassed[0m
+<end of output>
+Test time = 187.00 sec
+----------------------------------------------------------
+Test Passed.
+"dyno_sv_test_picorv32" end time: Nov 30 02:33 UTC
+"dyno_sv_test_picorv32" time elapsed: 00:03:06
+----------------------------------------------------------
+
+8/10 Testing: dyno_sv_test_cv32e40p
+8/10 Test: dyno_sv_test_cv32e40p
+Command: "/usr/bin/python3" "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/driver.py" "--targets" "cv32e40p" "--out" "/workdir/bench_cv32e40p.json"
+Directory: /home/m/Builds/dyno-bench-checkout
+"dyno_sv_test_cv32e40p" start time: Nov 30 02:33 UTC
+Output:
+----------------------------------------------------------
+=== cv32e40p ===
+synth xilinx: 13.2s, 11312 cells
+RTL elaboration: 0.3s
+sim build: 9.5s
+sim programs: 2/51 rv32ui-addi: [32mpassed[0m, 0.1s
+sim programs: 4/51 rv32ui-andi: [32mpassed[0m, 0.1s
+sim programs: 1/51 rv32ui-add: [32mpassed[0m, 0.2s
+sim programs: 5/51 rv32ui-auipc: [32mpassed[0m, 0.1s
+sim programs: 3/51 rv32ui-and: [32mpassed[0m, 0.2s
+sim programs: 6/51 rv32ui-beq: [32mpassed[0m, 0.1s
+sim programs: 7/51 rv32ui-bge: [32mpassed[0m, 0.1s
+sim programs: 9/51 rv32ui-blt: [32mpassed[0m, 0.1s
+sim programs: 8/51 rv32ui-bgeu: [32mpassed[0m, 0.2s
+sim programs: 10/51 rv32ui-bltu: [32mpassed[0m, 0.1s
+sim programs: 13/51 rv32ui-jal: [32mpassed[0m, 0.0s
+sim programs: 11/51 rv32ui-bne: [32mpassed[0m, 0.1s
+sim programs: 14/51 rv32ui-jalr: [32mpassed[0m, 0.1s
+sim programs: 15/51 rv32ui-lb: [32mpassed[0m, 0.1s
+sim programs: 12/51 rv32ui-fence_i: [32mpassed[0m, 0.2s
+sim programs: 16/51 rv32ui-lbu: [32mpassed[0m, 0.1s
+sim programs: 20/51 rv32ui-lui: [32mpassed[0m, 0.1s
+sim programs: 18/51 rv32ui-lh: [32mpassed[0m, 0.1s
+sim programs: 19/51 rv32ui-lhu: [32mpassed[0m, 0.1s
+sim programs: 21/51 rv32ui-lw: [32mpassed[0m, 0.1s
+sim programs: 23/51 rv32ui-ori: [32mpassed[0m, 0.1s
+sim programs: 17/51 rv32ui-ld_st: [32mpassed[0m, 0.4s
+sim programs: 26/51 rv32ui-simple: [32mpassed[0m, 0.0s
+sim programs: 22/51 rv32ui-or: [32mpassed[0m, 0.2s
+sim programs: 24/51 rv32ui-sb: [32mpassed[0m, 0.2s
+sim programs: 28/51 rv32ui-slli: [32mpassed[0m, 0.1s
+sim programs: 25/51 rv32ui-sh: [32mpassed[0m, 0.2s
+sim programs: 27/51 rv32ui-sll: [32mpassed[0m, 0.2s
+sim programs: 30/51 rv32ui-slti: [32mpassed[0m, 0.1s
+sim programs: 31/51 rv32ui-sltiu: [32mpassed[0m, 0.1s
+sim programs: 29/51 rv32ui-slt: [32mpassed[0m, 0.2s
+sim programs: 32/51 rv32ui-sltu: [32mpassed[0m, 0.2s
+sim programs: 34/51 rv32ui-srai: [32mpassed[0m, 0.1s
+sim programs: 35/51 rv32ui-srl: [32mpassed[0m, 0.2s
+sim programs: 36/51 rv32ui-srli: [32mpassed[0m, 0.1s
+sim programs: 33/51 rv32ui-sra: [32mpassed[0m, 0.2s
+sim programs: 37/51 rv32ui-st_ld: [32mpassed[0m, 0.2s
+sim programs: 38/51 rv32ui-sub: [32mpassed[0m, 0.2s
+sim programs: 42/51 rv32um-div: [32mpassed[0m, 0.1s
+sim programs: 39/51 rv32ui-sw: [32mpassed[0m, 0.2s
+sim programs: 40/51 rv32ui-xor: [32mpassed[0m, 0.2s
+sim programs: 41/51 rv32ui-xori: [32mpassed[0m, 0.1s
+sim programs: 43/51 rv32um-divu: [32mpassed[0m, 0.1s
+sim programs: 44/51 rv32um-mul: [32mpassed[0m, 0.2s
+sim programs: 45/51 rv32um-mulh: [32mpassed[0m, 0.2s
+sim programs: 46/51 rv32um-mulhsu: [32mpassed[0m, 0.2s
+sim programs: 47/51 rv32um-mulhu: [32mpassed[0m, 0.2s
+sim programs: 48/51 rv32um-rem: [32mpassed[0m, 0.1s
+sim programs: 49/51 rv32um-remu: [32mpassed[0m, 0.1s
+sim programs: 50/51 rv32uc-rvc: [32mpassed[0m, 0.1s
+sim programs: 51/51 coremark: [32mpassed[0m, 113.9s
+GL checkpoint/harness: 1.1s
+gl build: 14.5s
+gl programs: 4/48 rv32ui-andi: [32mpassed[0m, 1.7s
+gl programs: 2/48 rv32ui-addi: [32mpassed[0m, 1.8s
+gl programs: 5/48 rv32ui-auipc: [32mpassed[0m, 0.7s
+gl programs: 1/48 rv32ui-add: [32mpassed[0m, 3.3s
+gl programs: 3/48 rv32ui-and: [32mpassed[0m, 4.0s
+gl programs: 6/48 rv32ui-beq: [32mpassed[0m, 2.3s
+gl programs: 7/48 rv32ui-bge: [32mpassed[0m, 2.4s
+gl programs: 9/48 rv32ui-blt: [32mpassed[0m, 2.3s
+gl programs: 8/48 rv32ui-bgeu: [32mpassed[0m, 3.0s
+gl programs: 13/48 rv32ui-jal: [32mpassed[0m, 0.5s
+gl programs: 10/48 rv32ui-bltu: [32mpassed[0m, 2.7s
+gl programs: 11/48 rv32ui-bne: [32mpassed[0m, 2.2s
+gl programs: 14/48 rv32ui-jalr: [32mpassed[0m, 1.2s
+gl programs: 15/48 rv32ui-lb: [32mpassed[0m, 1.9s
+gl programs: 16/48 rv32ui-lbu: [32mpassed[0m, 2.1s
+gl programs: 12/48 rv32ui-fence_i: [32mpassed[0m, 3.8s
+gl programs: 20/48 rv32ui-lui: [32mpassed[0m, 0.6s
+gl programs: 18/48 rv32ui-lh: [32mpassed[0m, 2.1s
+gl programs: 19/48 rv32ui-lhu: [32mpassed[0m, 2.2s
+gl programs: 23/48 rv32ui-ori: [32mpassed[0m, 1.7s
+gl programs: 21/48 rv32ui-lw: [32mpassed[0m, 2.3s
+gl programs: 22/48 rv32ui-or: [32mpassed[0m, 4.0s
+gl programs: 26/48 rv32ui-simple: [32mpassed[0m, 0.5s
+gl programs: 17/48 rv32ui-ld_st: [32mpassed[0m, 8.2s
+gl programs: 24/48 rv32ui-sb: [32mpassed[0m, 3.9s
+gl programs: 25/48 rv32ui-sh: [32mpassed[0m, 4.3s
+gl programs: 28/48 rv32ui-slli: [32mpassed[0m, 2.0s
+gl programs: 27/48 rv32ui-sll: [32mpassed[0m, 3.7s
+gl programs: 30/48 rv32ui-slti: [32mpassed[0m, 1.9s
+gl programs: 31/48 rv32ui-sltiu: [32mpassed[0m, 1.9s
+gl programs: 29/48 rv32ui-slt: [32mpassed[0m, 3.3s
+gl programs: 34/48 rv32ui-srai: [32mpassed[0m, 2.1s
+gl programs: 32/48 rv32ui-sltu: [32mpassed[0m, 3.2s
+gl programs: 33/48 rv32ui-sra: [32mpassed[0m, 4.1s
+gl programs: 35/48 rv32ui-srl: [32mpassed[0m, 4.1s
+gl programs: 36/48 rv32ui-srli: [32mpassed[0m, 2.1s
+gl programs: 37/48 rv32ui-st_ld: [32mpassed[0m, 4.0s
+gl programs: 38/48 rv32ui-sub: [32mpassed[0m, 3.2s
+gl programs: 41/48 rv32ui-xori: [32mpassed[0m, 1.8s
+gl programs: 40/48 rv32ui-xor: [32mpassed[0m, 4.0s
+gl programs: 42/48 rv32um-div: [32mpassed[0m, 1.9s
+gl programs: 39/48 rv32ui-sw: [32mpassed[0m, 4.3s
+gl programs: 43/48 rv32um-divu: [32mpassed[0m, 1.6s
+gl programs: 46/48 rv32um-remu: [32mpassed[0m, 1.6s
+gl programs: 45/48 rv32um-rem: [32mpassed[0m, 2.0s
+gl programs: 47/48 rv32uc-rvc: [32mpassed[0m, 1.8s
+gl programs: 44/48 rv32um-mul: [32mpassed[0m, 3.3s
+gl programs: 48/48 coremark: [33mpartial[0m, 188.9s
+result: [32mpassed[0m
+<end of output>
+Test time = 374.46 sec
+----------------------------------------------------------
+Test Passed.
+"dyno_sv_test_cv32e40p" end time: Nov 30 02:39 UTC
+"dyno_sv_test_cv32e40p" time elapsed: 00:06:14
+----------------------------------------------------------
+
+9/10 Testing: dyno_sv_test_serv
+9/10 Test: dyno_sv_test_serv
+Command: "/usr/bin/python3" "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/driver.py" "--targets" "serv" "--out" "/workdir/bench_serv.json"
+Directory: /home/m/Builds/dyno-bench-checkout
+"dyno_sv_test_serv" start time: Nov 30 02:39 UTC
+Output:
+----------------------------------------------------------
+=== serv ===
+synth xilinx: 0.3s, 529 cells
+RTL elaboration: 0.1s
+sim build: 9.3s
+sim programs: 2/41 rv32ui-addi: [32mpassed[0m, 0.2s
+sim programs: 4/41 rv32ui-andi: [32mpassed[0m, 0.2s
+sim programs: 5/41 rv32ui-auipc: [32mpassed[0m, 0.1s
+sim programs: 1/41 rv32ui-add: [32mpassed[0m, 0.4s
+sim programs: 3/41 rv32ui-and: [32mpassed[0m, 0.5s
+sim programs: 6/41 rv32ui-beq: [32mpassed[0m, 0.3s
+sim programs: 7/41 rv32ui-bge: [32mpassed[0m, 0.3s
+sim programs: 8/41 rv32ui-bgeu: [32mpassed[0m, 0.3s
+sim programs: 9/41 rv32ui-blt: [32mpassed[0m, 0.3s
+sim programs: 12/41 rv32ui-jal: [32mpassed[0m, 0.1s
+sim programs: 10/41 rv32ui-bltu: [32mpassed[0m, 0.3s
+sim programs: 13/41 rv32ui-jalr: [32mpassed[0m, 0.1s
+sim programs: 11/41 rv32ui-bne: [32mpassed[0m, 0.3s
+sim programs: 14/41 rv32ui-lb: [32mpassed[0m, 0.3s
+sim programs: 15/41 rv32ui-lbu: [32mpassed[0m, 0.3s
+sim programs: 17/41 rv32ui-lh: [32mpassed[0m, 0.3s
+sim programs: 19/41 rv32ui-lui: [32mpassed[0m, 0.1s
+sim programs: 18/41 rv32ui-lhu: [32mpassed[0m, 0.3s
+sim programs: 20/41 rv32ui-lw: [32mpassed[0m, 0.3s
+sim programs: 22/41 rv32ui-ori: [32mpassed[0m, 0.2s
+sim programs: 21/41 rv32ui-or: [32mpassed[0m, 0.5s
+sim programs: 25/41 rv32ui-simple: [32mpassed[0m, 0.1s
+sim programs: 23/41 rv32ui-sb: [32mpassed[0m, 0.4s
+sim programs: 24/41 rv32ui-sh: [32mpassed[0m, 0.5s
+sim programs: 16/41 rv32ui-ld_st: [32mpassed[0m, 1.2s
+sim programs: 27/41 rv32ui-slli: [32mpassed[0m, 0.3s
+sim programs: 26/41 rv32ui-sll: [32mpassed[0m, 0.5s
+sim programs: 29/41 rv32ui-slti: [32mpassed[0m, 0.3s
+sim programs: 30/41 rv32ui-sltiu: [32mpassed[0m, 0.3s
+sim programs: 28/41 rv32ui-slt: [32mpassed[0m, 0.4s
+sim programs: 31/41 rv32ui-sltu: [32mpassed[0m, 0.4s
+sim programs: 33/41 rv32ui-srai: [32mpassed[0m, 0.3s
+sim programs: 32/41 rv32ui-sra: [32mpassed[0m, 0.5s
+sim programs: 35/41 rv32ui-srli: [32mpassed[0m, 0.3s
+sim programs: 34/41 rv32ui-srl: [32mpassed[0m, 0.5s
+sim programs: 37/41 rv32ui-sub: [32mpassed[0m, 0.4s
+sim programs: 36/41 rv32ui-st_ld: [32mpassed[0m, 0.5s
+sim programs: 39/41 rv32ui-xor: [32mpassed[0m, 0.4s
+sim programs: 38/41 rv32ui-sw: [32mpassed[0m, 0.5s
+sim programs: 40/41 rv32ui-xori: [32mpassed[0m, 0.2s
+sim programs: 41/41 coremark: [33mpartial[0m, 1.0s
+GL checkpoint/harness: 0.1s
+gl build: 9.3s
+gl programs: 4/40 rv32ui-andi: [32mpassed[0m, 1.5s
+gl programs: 2/40 rv32ui-addi: [32mpassed[0m, 1.7s
+gl programs: 5/40 rv32ui-auipc: [32mpassed[0m, 0.6s
+gl programs: 1/40 rv32ui-add: [32mpassed[0m, 3.0s
+gl programs: 3/40 rv32ui-and: [32mpassed[0m, 3.4s
+gl programs: 6/40 rv32ui-beq: [32mpassed[0m, 2.2s
+gl programs: 7/40 rv32ui-bge: [32mpassed[0m, 2.3s
+gl programs: 9/40 rv32ui-blt: [32mpassed[0m, 2.2s
+gl programs: 8/40 rv32ui-bgeu: [32mpassed[0m, 2.6s
+gl programs: 12/40 rv32ui-jal: [32mpassed[0m, 0.5s
+gl programs: 10/40 rv32ui-bltu: [32mpassed[0m, 2.4s
+gl programs: 11/40 rv32ui-bne: [32mpassed[0m, 2.1s
+gl programs: 13/40 rv32ui-jalr: [32mpassed[0m, 0.9s
+gl programs: 14/40 rv32ui-lb: [32mpassed[0m, 1.9s
+gl programs: 15/40 rv32ui-lbu: [32mpassed[0m, 1.9s
+gl programs: 16/40 rv32ui-lh: [32mpassed[0m, 2.0s
+gl programs: 18/40 rv32ui-lui: [32mpassed[0m, 0.5s
+gl programs: 17/40 rv32ui-lhu: [32mpassed[0m, 2.1s
+gl programs: 21/40 rv32ui-ori: [32mpassed[0m, 1.5s
+gl programs: 19/40 rv32ui-lw: [32mpassed[0m, 2.2s
+gl programs: 24/40 rv32ui-simple: [32mpassed[0m, 0.5s
+gl programs: 20/40 rv32ui-or: [32mpassed[0m, 3.4s
+gl programs: 22/40 rv32ui-sb: [32mpassed[0m, 3.5s
+gl programs: 26/40 rv32ui-slli: [32mpassed[0m, 1.9s
+gl programs: 23/40 rv32ui-sh: [32mpassed[0m, 3.9s
+gl programs: 25/40 rv32ui-sll: [32mpassed[0m, 3.6s
+gl programs: 27/40 rv32ui-slt: [32mpassed[0m, 3.3s
+gl programs: 28/40 rv32ui-slti: [32mpassed[0m, 1.9s
+gl programs: 29/40 rv32ui-sltiu: [32mpassed[0m, 1.9s
+gl programs: 32/40 rv32ui-srai: [32mpassed[0m, 2.1s
+gl programs: 30/40 rv32ui-sltu: [32mpassed[0m, 3.3s
+gl programs: 31/40 rv32ui-sra: [32mpassed[0m, 3.9s
+gl programs: 33/40 rv32ui-srl: [32mpassed[0m, 3.8s
+gl programs: 34/40 rv32ui-srli: [32mpassed[0m, 2.1s
+gl programs: 35/40 rv32ui-st_ld: [32mpassed[0m, 4.1s
+gl programs: 36/40 rv32ui-sub: [32mpassed[0m, 3.0s
+gl programs: 38/40 rv32ui-xor: [32mpassed[0m, 3.5s
+gl programs: 39/40 rv32ui-xori: [32mpassed[0m, 1.6s
+gl programs: 37/40 rv32ui-sw: [32mpassed[0m, 4.1s
+gl programs: 40/40 coremark: [33mpartial[0m, 9.3s
+result: [32mpassed[0m
+<end of output>
+Test time =  55.76 sec
+----------------------------------------------------------
+Test Passed.
+"dyno_sv_test_serv" end time: Nov 30 02:40 UTC
+"dyno_sv_test_serv" time elapsed: 00:00:55
+----------------------------------------------------------
+
+10/10 Testing: dyno_sv_test_soomrv
+10/10 Test: dyno_sv_test_soomrv
+Command: "/usr/bin/python3" "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/driver.py" "--targets" "soomrv" "--out" "/workdir/bench_soomrv.json"
+Directory: /home/m/Builds/dyno-bench-checkout
+"dyno_sv_test_soomrv" start time: Nov 30 02:40 UTC
+Output:
+----------------------------------------------------------
+=== soomrv ===
+synth xilinx: 126.7s, 152906 cells
+RTL golden elaboration: 4.2s
+GL checkpoint/harness: 4.3s
+riscv-isa-sim build: 20.2s
+cosim build: 128.8s
+riscv-tests build: 31 tests, 0.2s
+sim programs: 4/32 rv32mi-p-lh-misaligned: [32mpassed[0m, 30.4s
+sim programs: 1/32 rv32mi-p-breakpoint: [32mpassed[0m, 30.7s
+sim programs: 2/32 rv32mi-p-csr: [32mpassed[0m, 35.0s
+sim programs: 3/32 rv32mi-p-illegal: [32mpassed[0m, 44.0s
+sim programs: 5/32 rv32mi-p-lw-misaligned: [32mpassed[0m, 31.7s
+sim programs: 6/32 rv32mi-p-ma_addr: [32mpassed[0m, 35.0s
+sim programs: 7/32 rv32mi-p-ma_fetch: [32mpassed[0m, 31.2s
+sim programs: 8/32 rv32mi-p-mcsr: [32mpassed[0m, 29.8s
+sim programs: 9/32 rv32mi-p-sbreak: [32mpassed[0m, 28.6s
+sim programs: 10/32 rv32mi-p-scall: [32mpassed[0m, 28.7s
+sim programs: 11/32 rv32mi-p-sh-misaligned: [32mpassed[0m, 29.8s
+sim programs: 12/32 rv32mi-p-shamt: [32mpassed[0m, 29.6s
+sim programs: 13/32 rv32mi-p-sw-misaligned: [32mpassed[0m, 31.6s
+sim programs: 14/32 rv32mi-p-zicntr: [32mpassed[0m, 30.6s
+sim programs: 15/32 rv32si-p-csr: [32mpassed[0m, 32.4s
+sim programs: 16/32 rv32si-p-dirty: [32mpassed[0m, 35.5s
+sim programs: 17/32 rv32si-p-ma_fetch: [32mpassed[0m, 29.8s
+sim programs: 18/32 rv32si-p-sbreak: [32mpassed[0m, 29.2s
+sim programs: 19/32 rv32si-p-scall: [32mpassed[0m, 29.6s
+sim programs: 20/32 rv32si-p-wfi: [32mpassed[0m, 33.1s
+sim programs: 21/32 rv32ua-p-amoadd_w: [32mpassed[0m, 29.0s
+sim programs: 22/32 rv32ua-p-amoand_w: [32mpassed[0m, 29.8s
+sim programs: 23/32 rv32ua-p-amomax_w: [32mpassed[0m, 29.7s
+sim programs: 24/32 rv32ua-p-amomaxu_w: [32mpassed[0m, 30.3s
+sim programs: 25/32 rv32ua-p-amomin_w: [32mpassed[0m, 29.1s
+sim programs: 26/32 rv32ua-p-amominu_w: [32mpassed[0m, 29.5s
+sim programs: 27/32 rv32ua-p-amoor_w: [32mpassed[0m, 29.8s
+sim programs: 28/32 rv32ua-p-amoswap_w: [32mpassed[0m, 30.1s
+sim programs: 29/32 rv32ua-p-amoxor_w: [32mpassed[0m, 29.2s
+sim programs: 31/32 rv32uc-p-rvc: [32mpassed[0m, 35.2s
+sim programs: 32/32 virtual_mem: [32mpassed[0m, instret=541, 87.2s
+sim programs: 30/32 rv32ua-p-lrsc: [32mpassed[0m, 253.8s
+result: [32mpassed[0m
+<end of output>
+Test time = 752.02 sec
+----------------------------------------------------------
+Test Passed.
+"dyno_sv_test_soomrv" end time: Nov 30 02:52 UTC
+"dyno_sv_test_soomrv" time elapsed: 00:12:32
+----------------------------------------------------------
+
+End testing: Nov 30 02:52 UTC
