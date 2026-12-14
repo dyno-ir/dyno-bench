@@ -1,0 +1,397 @@
+{
+  "targets": {
+    "soomrv": {
+      "name": "soomrv",
+      "synth": {
+        "xilinx": {
+          "status": "ok",
+          "returncode": 0,
+          "elapsed_s": 158.0808996380074,
+          "log": "/workdir/work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+          "error": null,
+          "tech": "xilinx",
+          "netlist": "/workdir/work/soomrv/synth/xilinx/xilinx.v",
+          "cells": {
+            "LUT2": 13145,
+            "LUT3": 15454,
+            "LUT4": 25090,
+            "LUT5": 24390,
+            "LUT6": 41130,
+            "FDCE": 28867,
+            "LUT1": 22,
+            "FDRE": 3887,
+            "FDSE": 533,
+            "RAM32X4D_C": 197,
+            "RAM64X1S_C": 6,
+            "RAM64X4D_C": 110,
+            "RAMB18_TDP": 158,
+            "RAM64X1D_C": 265,
+            "RAM64X1D_2x": 84,
+            "RAM64X1D_4x": 35
+          },
+          "cell_count": 153373
+        }
+      },
+      "sim": {
+        "status": "ok",
+        "programs": [
+          {
+            "name": "rv32mi-p-breakpoint",
+            "index": 1,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-breakpoint.log",
+            "elapsed_s": 26.308146903000306,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32mi-p-csr",
+            "index": 2,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-csr.log",
+            "elapsed_s": 28.561924477049615,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32mi-p-illegal",
+            "index": 3,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-illegal.log",
+            "elapsed_s": 37.653447977034375,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32mi-p-lh-misaligned",
+            "index": 4,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-lh-misaligned.log",
+            "elapsed_s": 26.157649115019012,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32mi-p-lw-misaligned",
+            "index": 5,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-lw-misaligned.log",
+            "elapsed_s": 27.61212866898859,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32mi-p-ma_addr",
+            "index": 6,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-ma_addr.log",
+            "elapsed_s": 30.817463577957824,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32mi-p-ma_fetch",
+            "index": 7,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-ma_fetch.log",
+            "elapsed_s": 26.109524326981045,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32mi-p-mcsr",
+            "index": 8,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-mcsr.log",
+            "elapsed_s": 25.04145028599305,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32mi-p-sbreak",
+            "index": 9,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-sbreak.log",
+            "elapsed_s": 25.104784664988983,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32mi-p-scall",
+            "index": 10,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-scall.log",
+            "elapsed_s": 26.307341087958775,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32mi-p-sh-misaligned",
+            "index": 11,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-sh-misaligned.log",
+            "elapsed_s": 26.808547277003527,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32mi-p-shamt",
+            "index": 12,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-shamt.log",
+            "elapsed_s": 25.834724462998565,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32mi-p-sw-misaligned",
+            "index": 13,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-sw-misaligned.log",
+            "elapsed_s": 27.16289990703808,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32mi-p-zicntr",
+            "index": 14,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32mi-p-zicntr.log",
+            "elapsed_s": 26.26083753799321,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32si-p-csr",
+            "index": 15,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32si-p-csr.log",
+            "elapsed_s": 26.961965881986544,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32si-p-dirty",
+            "index": 16,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32si-p-dirty.log",
+            "elapsed_s": 28.44588539900724,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32si-p-ma_fetch",
+            "index": 17,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32si-p-ma_fetch.log",
+            "elapsed_s": 25.55765078199329,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32si-p-sbreak",
+            "index": 18,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32si-p-sbreak.log",
+            "elapsed_s": 25.80821838695556,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32si-p-scall",
+            "index": 19,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32si-p-scall.log",
+            "elapsed_s": 25.857647069031373,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32si-p-wfi",
+            "index": 20,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32si-p-wfi.log",
+            "elapsed_s": 30.046199808013625,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32ua-p-amoadd_w",
+            "index": 21,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32ua-p-amoadd_w.log",
+            "elapsed_s": 25.35717868100619,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32ua-p-amoand_w",
+            "index": 22,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32ua-p-amoand_w.log",
+            "elapsed_s": 25.607549062988255,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32ua-p-amomax_w",
+            "index": 23,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32ua-p-amomax_w.log",
+            "elapsed_s": 25.557960560021456,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32ua-p-amomaxu_w",
+            "index": 24,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32ua-p-amomaxu_w.log",
+            "elapsed_s": 25.691157725988887,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32ua-p-amomin_w",
+            "index": 25,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32ua-p-amomin_w.log",
+            "elapsed_s": 25.358694082999136,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32ua-p-amominu_w",
+            "index": 26,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32ua-p-amominu_w.log",
+            "elapsed_s": 25.559261480055284,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32ua-p-amoor_w",
+            "index": 27,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32ua-p-amoor_w.log",
+            "elapsed_s": 25.35940605599899,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32ua-p-amoswap_w",
+            "index": 28,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32ua-p-amoswap_w.log",
+            "elapsed_s": 25.10266404604772,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32ua-p-amoxor_w",
+            "index": 29,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32ua-p-amoxor_w.log",
+            "elapsed_s": 25.557166722021066,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32ua-p-lrsc",
+            "index": 30,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32ua-p-lrsc.log",
+            "elapsed_s": 306.428475617955,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "rv32uc-p-rvc",
+            "index": 31,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_rv32uc-p-rvc.log",
+            "elapsed_s": 27.614811092964374,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0
+          },
+          {
+            "name": "virtual_mem",
+            "index": 32,
+            "status": "ok",
+            "returncode": 0,
+            "log": "/workdir/work/soomrv/test_virtual_mem.log",
+            "elapsed_s": 42.39054115698673,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "instret": 541
+          }
+        ],
+        "summary": "32/32 programs passed",
+        "mismatch_lines": 0
+      }
+    }
+  }
+}
