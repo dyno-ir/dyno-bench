@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="Dyno Compile Time">
-  <rect width="960" height="240" fill="#ffffff"/>
-  <text x="82" y="42" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#111827">Dyno Compile Time</text>
-  <text x="82" y="66" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#6b7280">CMake configure + build time of the dyno checkout itself.</text>
-  <text x="480.0" y="136" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#6b7280">No data recorded yet. It will appear after the next benchmark run.</text>
-</svg>

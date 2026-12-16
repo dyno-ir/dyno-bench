@@ -3,22 +3,60 @@
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
 Latest run: `3893e4d` at `2026-12-14T10:25:24Z`.
 
-## QoR (Cell Count)
-_Gate-level cell count after synthesis._
+## Cell Count
 
-![QoR cell counts](results/qor.svg)
+### cv32e40p
+
+![cv32e40p cell count](results/plots/cell_count_cv32e40p.svg)
+
+### picorv32
+
+![picorv32 cell count](results/plots/cell_count_picorv32.svg)
+
+### serv
+
+![serv cell count](results/plots/cell_count_serv.svg)
+
+### soomrv
+
+![soomrv cell count](results/plots/cell_count_soomrv.svg)
 
 ## Synthesis Time
-_Time spent in dyno-opt synthesis for each target._
 
-![Synthesis time](results/synth_time.svg)
+### cv32e40p
+
+![cv32e40p synthesis time](results/plots/synth_time_cv32e40p.svg)
+
+### picorv32
+
+![picorv32 synthesis time](results/plots/synth_time_picorv32.svg)
+
+### serv
+
+![serv synthesis time](results/plots/synth_time_serv.svg)
+
+### soomrv
+
+![soomrv synthesis time](results/plots/synth_time_soomrv.svg)
 
 ## Simulation Time
-_Elaboration + compile + all simulation tests._
 
-![Simulation time](results/sim_time.svg)
+### cv32e40p
+
+![cv32e40p simulation time](results/plots/sim_time_cv32e40p.svg)
+
+### picorv32
+
+![picorv32 simulation time](results/plots/sim_time_picorv32.svg)
+
+### serv
+
+![serv simulation time](results/plots/sim_time_serv.svg)
+
+### soomrv
+
+![soomrv simulation time](results/plots/sim_time_soomrv.svg)
 
 ## Dyno Compile Time
-_CMake configure + build time of the dyno checkout itself._
 
-![Dyno compile time](results/compile_time.svg)
+![Dyno compile time](results/plots/compile_time.svg)
