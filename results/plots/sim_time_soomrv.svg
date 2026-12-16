@@ -1,97 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-label="Simulation Time">
-  <rect width="960" height="380" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-label="Simulation Time">
+  <rect width="960" height="440" fill="#ffffff"/>
   <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
-    <text x="82" y="30" font-size="20" font-weight="600" fill="#111827">Simulation Time</text>
-    <line x1="82" y1="308.00" x2="932" y2="308.00" stroke="#e5e7eb" stroke-width="1"/>
-    <text x="74" y="312.00" text-anchor="end" font-size="11" fill="#4b5563">0.00s</text>
-    <line x1="82" y1="245.50" x2="932" y2="245.50" stroke="#e5e7eb" stroke-width="1"/>
-    <text x="74" y="249.50" text-anchor="end" font-size="11" fill="#4b5563">12.5m</text>
-    <line x1="82" y1="183.00" x2="932" y2="183.00" stroke="#e5e7eb" stroke-width="1"/>
-    <text x="74" y="187.00" text-anchor="end" font-size="11" fill="#4b5563">25.0m</text>
-    <line x1="82" y1="120.50" x2="932" y2="120.50" stroke="#e5e7eb" stroke-width="1"/>
-    <text x="74" y="124.50" text-anchor="end" font-size="11" fill="#4b5563">37.5m</text>
-    <line x1="82" y1="58.00" x2="932" y2="58.00" stroke="#e5e7eb" stroke-width="1"/>
-    <text x="74" y="62.00" text-anchor="end" font-size="11" fill="#4b5563">50.0m</text>
-    <line x1="82" y1="308" x2="932" y2="308" stroke="#374151" stroke-width="1"/>
-    <text x="22" y="183.0" text-anchor="middle" font-size="12" fill="#374151" transform="rotate(-90 22 183.0)">Time (s)</text>
-    <line x1="82.00" y1="308" x2="82.00" y2="312" stroke="#374151" stroke-width="1"/>
-    <text x="82.00" y="327" text-anchor="middle" font-size="10" fill="#374151">d4779b1</text>
-    <text x="82.00" y="341" text-anchor="middle" font-size="9" fill="#9ca3af">11-30</text>
-    <line x1="167.00" y1="308" x2="167.00" y2="312" stroke="#374151" stroke-width="1"/>
-    <text x="167.00" y="327" text-anchor="middle" font-size="10" fill="#374151">9f6c3ac</text>
-    <text x="167.00" y="341" text-anchor="middle" font-size="9" fill="#9ca3af">12-02</text>
-    <line x1="252.00" y1="308" x2="252.00" y2="312" stroke="#374151" stroke-width="1"/>
-    <text x="252.00" y="327" text-anchor="middle" font-size="10" fill="#374151">c845e70</text>
-    <text x="252.00" y="341" text-anchor="middle" font-size="9" fill="#9ca3af">12-02</text>
-    <line x1="337.00" y1="308" x2="337.00" y2="312" stroke="#374151" stroke-width="1"/>
-    <text x="337.00" y="327" text-anchor="middle" font-size="10" fill="#374151">5e7282a</text>
-    <text x="337.00" y="341" text-anchor="middle" font-size="9" fill="#9ca3af">12-14</text>
-    <line x1="422.00" y1="308" x2="422.00" y2="312" stroke="#374151" stroke-width="1"/>
-    <text x="422.00" y="327" text-anchor="middle" font-size="10" fill="#374151">724560f</text>
-    <text x="422.00" y="341" text-anchor="middle" font-size="9" fill="#9ca3af">12-14</text>
-    <line x1="507.00" y1="308" x2="507.00" y2="312" stroke="#374151" stroke-width="1"/>
-    <text x="507.00" y="327" text-anchor="middle" font-size="10" fill="#374151">8cb754d</text>
-    <text x="507.00" y="341" text-anchor="middle" font-size="9" fill="#9ca3af">12-14</text>
-    <line x1="592.00" y1="308" x2="592.00" y2="312" stroke="#374151" stroke-width="1"/>
-    <text x="592.00" y="327" text-anchor="middle" font-size="10" fill="#374151">aa6585d</text>
-    <text x="592.00" y="341" text-anchor="middle" font-size="9" fill="#9ca3af">12-14</text>
-    <line x1="677.00" y1="308" x2="677.00" y2="312" stroke="#374151" stroke-width="1"/>
-    <text x="677.00" y="327" text-anchor="middle" font-size="10" fill="#374151">bd6a9f4</text>
-    <text x="677.00" y="341" text-anchor="middle" font-size="9" fill="#9ca3af">12-14</text>
-    <line x1="762.00" y1="308" x2="762.00" y2="312" stroke="#374151" stroke-width="1"/>
-    <text x="762.00" y="327" text-anchor="middle" font-size="10" fill="#374151">9466723</text>
-    <text x="762.00" y="341" text-anchor="middle" font-size="9" fill="#9ca3af">12-14</text>
-    <line x1="847.00" y1="308" x2="847.00" y2="312" stroke="#374151" stroke-width="1"/>
-    <text x="847.00" y="327" text-anchor="middle" font-size="10" fill="#374151">3a00fdb</text>
-    <text x="847.00" y="341" text-anchor="middle" font-size="9" fill="#9ca3af">12-14</text>
-    <line x1="932.00" y1="308" x2="932.00" y2="312" stroke="#374151" stroke-width="1"/>
-    <text x="932.00" y="327" text-anchor="middle" font-size="10" fill="#374151">3893e4d</text>
-    <text x="932.00" y="341" text-anchor="middle" font-size="9" fill="#9ca3af">12-14</text>
-    <text x="507.0" y="364" text-anchor="middle" font-size="11" fill="#4b5563">Source commit</text>
-    <polyline points="82.00,188.28 167.00,188.34 252.00,190.44 337.00,185.51 422.00,202.15 507.00,200.31 592.00,89.88 677.00,84.79 762.00,94.38 847.00,93.41 932.00,95.35" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="82.00" cy="188.28" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>d4779b12defe255453232cf46ee53975457c625d
+    <text x="90" y="30" font-size="20" font-weight="600" fill="#111827">Simulation Time</text>
+    <line x1="90" y1="324.30" x2="870" y2="324.30" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="82" y="328.30" text-anchor="end" font-size="11" fill="#4b5563">1000s</text>
+    <line x1="90" y1="258.75" x2="870" y2="258.75" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="82" y="262.75" text-anchor="end" font-size="11" fill="#4b5563">1500s</text>
+    <line x1="90" y1="193.20" x2="870" y2="193.20" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="82" y="197.20" text-anchor="end" font-size="11" fill="#4b5563">2000s</text>
+    <line x1="90" y1="127.65" x2="870" y2="127.65" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="82" y="131.65" text-anchor="end" font-size="11" fill="#4b5563">2500s</text>
+    <line x1="90" y1="62.10" x2="870" y2="62.10" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="82" y="66.10" text-anchor="end" font-size="11" fill="#4b5563">3000s</text>
+    <line x1="90" y1="335" x2="870" y2="335" stroke="#374151" stroke-width="1"/>
+    <text x="22" y="196.5" text-anchor="middle" font-size="12" fill="#374151" transform="rotate(-90 22 196.5)">Time (s)</text>
+    <line x1="90.00" y1="335" x2="90.00" y2="339" stroke="#374151" stroke-width="1"/>
+    <text x="90.00" y="353" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-35 90.00 353)">bump dyno-sv-test</text>
+    <line x1="168.00" y1="335" x2="168.00" y2="339" stroke="#374151" stroke-width="1"/>
+    <text x="168.00" y="353" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-35 168.00 353)">SIMD Lexer (#15)</text>
+    <line x1="246.00" y1="335" x2="246.00" y2="339" stroke="#374151" stroke-width="1"/>
+    <text x="246.00" y="353" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-35 246.00 353)">auto update dyno-explorer</text>
+    <line x1="324.00" y1="335" x2="324.00" y2="339" stroke="#374151" stroke-width="1"/>
+    <text x="324.00" y="353" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-35 324.00 353)">CSE in InstCombine (#16)</text>
+    <line x1="402.00" y1="335" x2="402.00" y2="339" stroke="#374151" stroke-width="1"/>
+    <text x="402.00" y="353" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-35 402.00 353)">Clean comb process scheduling seman...</text>
+    <line x1="480.00" y1="335" x2="480.00" y2="339" stroke="#374151" stroke-width="1"/>
+    <text x="480.00" y="353" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-35 480.00 353)">Use SparseObjMap for SSAConstruct (...</text>
+    <line x1="558.00" y1="335" x2="558.00" y2="339" stroke="#374151" stroke-width="1"/>
+    <text x="558.00" y="353" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-35 558.00 353)">Optimize ctest runtime (#19)</text>
+    <line x1="636.00" y1="335" x2="636.00" y2="339" stroke="#374151" stroke-width="1"/>
+    <text x="636.00" y="353" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-35 636.00 353)">clean up flow.dyno</text>
+    <line x1="714.00" y1="335" x2="714.00" y2="339" stroke="#374151" stroke-width="1"/>
+    <text x="714.00" y="353" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-35 714.00 353)">[DSL] Elaboration 2</text>
+    <line x1="792.00" y1="335" x2="792.00" y2="339" stroke="#374151" stroke-width="1"/>
+    <text x="792.00" y="353" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-35 792.00 353)">Merge DSLLexer into DynoLexer</text>
+    <line x1="870.00" y1="335" x2="870.00" y2="339" stroke="#374151" stroke-width="1"/>
+    <text x="870.00" y="353" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-35 870.00 353)">[DSL] IR pattern parsing</text>
+    <polyline points="90.00,267.02 168.00,267.11 246.00,270.41 324.00,262.65 402.00,288.83 480.00,285.94 558.00,112.18 636.00,104.17 714.00,119.27 792.00,117.74 870.00,120.79" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="90.00" cy="267.02" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>bump dyno-sv-test
+commit d4779b12defe255453232cf46ee53975457c625d
 2026-11-30T02:52:54Z
 Simulation Time: 1436.9 s (23.9 min)</title></circle>
-    <text x="82.00" y="180.28" text-anchor="middle" font-size="10" fill="#374151">1436.9s</text>
-    <circle cx="167.00" cy="188.34" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>9f6c3ac50c6be13f7568d88dd2fcd0505918ca4b
+    <text x="96.00" y="259.02" text-anchor="start" font-size="10" fill="#374151">1436.9s</text>
+    <circle cx="168.00" cy="267.11" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>SIMD Lexer (#15)
+commit 9f6c3ac50c6be13f7568d88dd2fcd0505918ca4b
 2026-12-02T18:24:58Z
 Simulation Time: 1436.2 s (23.9 min)</title></circle>
-    <text x="167.00" y="180.34" text-anchor="middle" font-size="10" fill="#374151">1436.2s</text>
-    <circle cx="252.00" cy="190.44" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>c845e702e6dc82a28bf1822520e1dbfba20fa41c
+    <text x="168.00" y="259.11" text-anchor="middle" font-size="10" fill="#374151">1436.2s</text>
+    <circle cx="246.00" cy="270.41" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>auto update dyno-explorer
+commit c845e702e6dc82a28bf1822520e1dbfba20fa41c
 2026-12-02T18:48:54Z
 Simulation Time: 1411.0 s (23.5 min)</title></circle>
-    <text x="252.00" y="182.44" text-anchor="middle" font-size="10" fill="#374151">1411.0s</text>
-    <circle cx="337.00" cy="185.51" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>5e7282a12fd87dfa3e724cdeeb0005b7743f5c4c
+    <text x="246.00" y="262.41" text-anchor="middle" font-size="10" fill="#374151">1411.0s</text>
+    <circle cx="324.00" cy="262.65" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>CSE in InstCombine (#16)
+commit 5e7282a12fd87dfa3e724cdeeb0005b7743f5c4c
 2026-12-14T08:29:32Z
 Simulation Time: 1470.3 s (24.5 min)</title></circle>
-    <text x="337.00" y="177.51" text-anchor="middle" font-size="10" fill="#374151">1470.3s</text>
-    <circle cx="422.00" cy="202.15" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>724560fcd7fc26a86480ba8a829caaa1f10b5703
+    <text x="324.00" y="254.65" text-anchor="middle" font-size="10" fill="#374151">1470.3s</text>
+    <circle cx="402.00" cy="288.83" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>Clean comb process scheduling semantics  (#17)
+commit 724560fcd7fc26a86480ba8a829caaa1f10b5703
 2026-12-14T08:55:57Z
 Simulation Time: 1270.5 s (21.2 min)</title></circle>
-    <text x="422.00" y="194.15" text-anchor="middle" font-size="10" fill="#374151">1270.5s</text>
-    <circle cx="507.00" cy="200.31" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>8cb754d2eb2a6d550d89c8c62e61a57f928dbe82
+    <text x="402.00" y="280.83" text-anchor="middle" font-size="10" fill="#374151">1270.5s</text>
+    <circle cx="480.00" cy="285.94" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>Use SparseObjMap for SSAConstruct (#18)
+commit 8cb754d2eb2a6d550d89c8c62e61a57f928dbe82
 2026-12-14T09:22:38Z
 Simulation Time: 1292.6 s (21.5 min)</title></circle>
-    <text x="507.00" y="192.31" text-anchor="middle" font-size="10" fill="#374151">1292.6s</text>
-    <circle cx="592.00" cy="89.88" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>aa6585d76c1b512e93456ee5571fef869a9e6843
+    <text x="480.00" y="277.94" text-anchor="middle" font-size="10" fill="#374151">1292.6s</text>
+    <circle cx="558.00" cy="112.18" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>Optimize ctest runtime (#19)
+commit aa6585d76c1b512e93456ee5571fef869a9e6843
 2026-12-14T09:35:28Z
 Simulation Time: 2618.0 s (43.6 min)</title></circle>
-    <text x="592.00" y="81.88" text-anchor="middle" font-size="10" fill="#374151">2618.0s</text>
-    <circle cx="677.00" cy="84.79" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>bd6a9f4d178f9c5645156c5cf7f971c8593472a9
+    <text x="558.00" y="104.18" text-anchor="middle" font-size="10" fill="#374151">2618.0s</text>
+    <circle cx="636.00" cy="104.17" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>clean up flow.dyno
+commit bd6a9f4d178f9c5645156c5cf7f971c8593472a9
 2026-12-14T09:48:00Z
 Simulation Time: 2679.1 s (44.7 min)</title></circle>
-    <text x="677.00" y="76.79" text-anchor="middle" font-size="10" fill="#374151">2679.1s</text>
-    <circle cx="762.00" cy="94.38" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>9466723fff3830a181188a18a5a56b80102b7634
+    <text x="636.00" y="96.17" text-anchor="middle" font-size="10" fill="#374151">2679.1s</text>
+    <circle cx="714.00" cy="119.27" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>[DSL] Elaboration 2
+commit 9466723fff3830a181188a18a5a56b80102b7634
 2026-12-14T10:00:28Z
 Simulation Time: 2563.9 s (42.7 min)</title></circle>
-    <text x="762.00" y="86.38" text-anchor="middle" font-size="10" fill="#374151">2563.9s</text>
-    <circle cx="847.00" cy="93.41" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>3a00fdb7de3363aaaaa652a0967bd51475e73731
+    <text x="714.00" y="111.27" text-anchor="middle" font-size="10" fill="#374151">2563.9s</text>
+    <circle cx="792.00" cy="117.74" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>Merge DSLLexer into DynoLexer
+commit 3a00fdb7de3363aaaaa652a0967bd51475e73731
 2026-12-14T10:12:52Z
 Simulation Time: 2575.6 s (42.9 min)</title></circle>
-    <text x="847.00" y="85.41" text-anchor="middle" font-size="10" fill="#374151">2575.6s</text>
-    <circle cx="932.00" cy="95.35" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>3893e4db52b5fe0aff23a0406e18b4c5bdd12856
+    <text x="792.00" y="109.74" text-anchor="middle" font-size="10" fill="#374151">2575.6s</text>
+    <circle cx="870.00" cy="120.79" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>[DSL] IR pattern parsing
+commit 3893e4db52b5fe0aff23a0406e18b4c5bdd12856
 2026-12-14T10:25:24Z
 Simulation Time: 2552.3 s (42.5 min)</title></circle>
-    <text x="932.00" y="87.35" text-anchor="middle" font-size="10" fill="#374151">2552.3s</text>
+    <text x="864.00" y="112.79" text-anchor="end" font-size="10" fill="#374151">2552.3s</text>
   </g>
 </svg>

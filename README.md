@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `3893e4d` at `2026-12-14T10:25:24Z`.
+Latest run: `3893e4d` — [DSL] IR pattern parsing at `2026-12-14T10:25:24Z`.
 
 ## Cell Count
 
