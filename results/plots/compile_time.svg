@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-label="Dyno Compile Time">
-  <rect width="960" height="220" fill="#ffffff"/>
-  <text x="82" y="42" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#111827">Dyno Compile Time</text>
-  <text x="480.0" y="126" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#6b7280">No data recorded yet. It will appear after the next benchmark run.</text>
-</svg>
