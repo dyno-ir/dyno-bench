@@ -516,5 +516,46 @@
       }
     ],
     "compile_s": 70.29392225493211
+  },
+  {
+    "timestamp": "2026-12-18T07:33:21Z",
+    "commit": "a56c536aae45841e1d72f3032517863c3d72b54d",
+    "duration_s": 2212.3520179670304,
+    "status": "passed",
+    "tests": [
+      {
+        "id": "run_dyno_test",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_sv_sim_penc",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_dsl_tuple",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_dsl_operators",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_dsl_elaboration",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_dsl_wait_on",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_dsl_irpattern",
+        "status": "passed"
+      },
+      {
+        "id": "dyno_sv_test",
+        "status": "passed"
+      }
+    ],
+    "compile_s": 70.74733024998568
   }
 ]

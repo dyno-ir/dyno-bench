@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `2b805a1` — AIG refactor (#20) at `2026-12-18T06:55:05Z`.
+Latest run: `a56c536` — Remove example usage from README.md at `2026-12-18T07:33:21Z`.
 
 ## Cell Count
 

@@ -11,135 +11,151 @@
     <line x1="90" y1="338" x2="870" y2="338" stroke="#374151" stroke-width="1"/>
     <text x="22" y="198.0" text-anchor="middle" font-size="12" fill="#374151" transform="rotate(-90 22 198.0)">Time (s)</text>
     <line x1="90.00" y1="338" x2="90.00" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="90.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">bump</text>
-    <text x="90.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">dyno-sv-test</text>
+    <text x="90.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">bump dyno-s</text>
+    <text x="90.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">v-test</text>
     <text x="90.00" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">d4779b1</text>
     <text x="90.00" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-11-30</text>
-    <line x1="160.91" y1="338" x2="160.91" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="160.91" y="353.00" text-anchor="middle" font-size="9" fill="#374151">SIMD Lexer</text>
-    <text x="160.91" y="364.00" text-anchor="middle" font-size="9" fill="#374151">(#15)</text>
-    <text x="160.91" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">9f6c3ac</text>
-    <text x="160.91" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-02</text>
-    <line x1="231.82" y1="338" x2="231.82" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="231.82" y="353.00" text-anchor="middle" font-size="9" fill="#374151">auto update</text>
-    <text x="231.82" y="364.00" text-anchor="middle" font-size="9" fill="#374151">dyno-explorer</text>
-    <text x="231.82" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">c845e70</text>
-    <text x="231.82" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-02</text>
-    <line x1="302.73" y1="338" x2="302.73" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="302.73" y="353.00" text-anchor="middle" font-size="9" fill="#374151">CSE in</text>
-    <text x="302.73" y="364.00" text-anchor="middle" font-size="9" fill="#374151">InstCombine</text>
-    <text x="302.73" y="375.00" text-anchor="middle" font-size="9" fill="#374151">(#16)</text>
-    <text x="302.73" y="386.00" text-anchor="middle" font-size="8" fill="#6b7280">5e7282a</text>
-    <text x="302.73" y="396.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-14</text>
-    <line x1="373.64" y1="338" x2="373.64" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="373.64" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Clean comb</text>
-    <text x="373.64" y="364.00" text-anchor="middle" font-size="9" fill="#374151">process</text>
-    <text x="373.64" y="375.00" text-anchor="middle" font-size="9" fill="#374151">scheduling</text>
-    <text x="373.64" y="386.00" text-anchor="middle" font-size="9" fill="#374151">semantics</text>
-    <text x="373.64" y="397.00" text-anchor="middle" font-size="9" fill="#374151">(#17)</text>
-    <text x="373.64" y="408.00" text-anchor="middle" font-size="8" fill="#6b7280">724560f</text>
-    <text x="373.64" y="418.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-14</text>
-    <line x1="444.55" y1="338" x2="444.55" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="444.55" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Use</text>
-    <text x="444.55" y="364.00" text-anchor="middle" font-size="9" fill="#374151">SparseObjMap</text>
-    <text x="444.55" y="375.00" text-anchor="middle" font-size="9" fill="#374151">for</text>
-    <text x="444.55" y="386.00" text-anchor="middle" font-size="9" fill="#374151">SSAConstruct</text>
-    <text x="444.55" y="397.00" text-anchor="middle" font-size="9" fill="#374151">(#18)</text>
-    <text x="444.55" y="408.00" text-anchor="middle" font-size="8" fill="#6b7280">8cb754d</text>
-    <text x="444.55" y="418.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-14</text>
-    <line x1="515.45" y1="338" x2="515.45" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="515.45" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Optimize</text>
-    <text x="515.45" y="364.00" text-anchor="middle" font-size="9" fill="#374151">ctest runtime</text>
-    <text x="515.45" y="375.00" text-anchor="middle" font-size="9" fill="#374151">(#19)</text>
-    <text x="515.45" y="386.00" text-anchor="middle" font-size="8" fill="#6b7280">aa6585d</text>
-    <text x="515.45" y="396.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
-    <line x1="586.36" y1="338" x2="586.36" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="586.36" y="353.00" text-anchor="middle" font-size="9" fill="#374151">clean up</text>
-    <text x="586.36" y="364.00" text-anchor="middle" font-size="9" fill="#374151">flow.dyno</text>
-    <text x="586.36" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">bd6a9f4</text>
-    <text x="586.36" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
-    <line x1="657.27" y1="338" x2="657.27" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="657.27" y="353.00" text-anchor="middle" font-size="9" fill="#374151">[DSL]</text>
-    <text x="657.27" y="364.00" text-anchor="middle" font-size="9" fill="#374151">Elaboration 2</text>
-    <text x="657.27" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">9466723</text>
-    <text x="657.27" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
-    <line x1="728.18" y1="338" x2="728.18" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="728.18" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Merge</text>
-    <text x="728.18" y="364.00" text-anchor="middle" font-size="9" fill="#374151">DSLLexer into</text>
-    <text x="728.18" y="375.00" text-anchor="middle" font-size="9" fill="#374151">DynoLexer</text>
-    <text x="728.18" y="386.00" text-anchor="middle" font-size="8" fill="#6b7280">3a00fdb</text>
-    <text x="728.18" y="396.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
-    <line x1="799.09" y1="338" x2="799.09" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="799.09" y="353.00" text-anchor="middle" font-size="9" fill="#374151">[DSL] IR</text>
-    <text x="799.09" y="364.00" text-anchor="middle" font-size="9" fill="#374151">pattern</text>
-    <text x="799.09" y="375.00" text-anchor="middle" font-size="9" fill="#374151">parsing</text>
-    <text x="799.09" y="386.00" text-anchor="middle" font-size="8" fill="#6b7280">3893e4d</text>
-    <text x="799.09" y="396.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
+    <line x1="155.00" y1="338" x2="155.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="155.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">SIMD Lexer</text>
+    <text x="155.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">(#15)</text>
+    <text x="155.00" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">9f6c3ac</text>
+    <text x="155.00" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-02</text>
+    <line x1="220.00" y1="338" x2="220.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="220.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">auto update</text>
+    <text x="220.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">dyno-explor</text>
+    <text x="220.00" y="375.00" text-anchor="middle" font-size="9" fill="#374151">er</text>
+    <text x="220.00" y="386.00" text-anchor="middle" font-size="8" fill="#6b7280">c845e70</text>
+    <text x="220.00" y="396.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-02</text>
+    <line x1="285.00" y1="338" x2="285.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="285.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">CSE in</text>
+    <text x="285.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">InstCombine</text>
+    <text x="285.00" y="375.00" text-anchor="middle" font-size="9" fill="#374151">(#16)</text>
+    <text x="285.00" y="386.00" text-anchor="middle" font-size="8" fill="#6b7280">5e7282a</text>
+    <text x="285.00" y="396.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-14</text>
+    <line x1="350.00" y1="338" x2="350.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="350.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Clean comb</text>
+    <text x="350.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">process</text>
+    <text x="350.00" y="375.00" text-anchor="middle" font-size="9" fill="#374151">scheduling</text>
+    <text x="350.00" y="386.00" text-anchor="middle" font-size="9" fill="#374151">semantics</text>
+    <text x="350.00" y="397.00" text-anchor="middle" font-size="9" fill="#374151">(#17)</text>
+    <text x="350.00" y="408.00" text-anchor="middle" font-size="8" fill="#6b7280">724560f</text>
+    <text x="350.00" y="418.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-14</text>
+    <line x1="415.00" y1="338" x2="415.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="415.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Use SparseO</text>
+    <text x="415.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">bjMap for S</text>
+    <text x="415.00" y="375.00" text-anchor="middle" font-size="9" fill="#374151">SAConstruct</text>
+    <text x="415.00" y="386.00" text-anchor="middle" font-size="9" fill="#374151">(#18)</text>
+    <text x="415.00" y="397.00" text-anchor="middle" font-size="8" fill="#6b7280">8cb754d</text>
+    <text x="415.00" y="407.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-14</text>
+    <line x1="480.00" y1="338" x2="480.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="480.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Optimize</text>
+    <text x="480.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">ctest</text>
+    <text x="480.00" y="375.00" text-anchor="middle" font-size="9" fill="#374151">runtime</text>
+    <text x="480.00" y="386.00" text-anchor="middle" font-size="9" fill="#374151">(#19)</text>
+    <text x="480.00" y="397.00" text-anchor="middle" font-size="8" fill="#6b7280">aa6585d</text>
+    <text x="480.00" y="407.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
+    <line x1="545.00" y1="338" x2="545.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="545.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">clean up</text>
+    <text x="545.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">flow.dyno</text>
+    <text x="545.00" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">bd6a9f4</text>
+    <text x="545.00" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
+    <line x1="610.00" y1="338" x2="610.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="610.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">[DSL]</text>
+    <text x="610.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">Elaboration</text>
+    <text x="610.00" y="375.00" text-anchor="middle" font-size="9" fill="#374151">2</text>
+    <text x="610.00" y="386.00" text-anchor="middle" font-size="8" fill="#6b7280">9466723</text>
+    <text x="610.00" y="396.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
+    <line x1="675.00" y1="338" x2="675.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="675.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Merge</text>
+    <text x="675.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">DSLLexer</text>
+    <text x="675.00" y="375.00" text-anchor="middle" font-size="9" fill="#374151">into</text>
+    <text x="675.00" y="386.00" text-anchor="middle" font-size="9" fill="#374151">DynoLexer</text>
+    <text x="675.00" y="397.00" text-anchor="middle" font-size="8" fill="#6b7280">3a00fdb</text>
+    <text x="675.00" y="407.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
+    <line x1="740.00" y1="338" x2="740.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="740.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">[DSL] IR</text>
+    <text x="740.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">pattern</text>
+    <text x="740.00" y="375.00" text-anchor="middle" font-size="9" fill="#374151">parsing</text>
+    <text x="740.00" y="386.00" text-anchor="middle" font-size="8" fill="#6b7280">3893e4d</text>
+    <text x="740.00" y="396.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
+    <line x1="805.00" y1="338" x2="805.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="805.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">AIG</text>
+    <text x="805.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">refactor</text>
+    <text x="805.00" y="375.00" text-anchor="middle" font-size="9" fill="#374151">(#20)</text>
+    <text x="805.00" y="386.00" text-anchor="middle" font-size="8" fill="#6b7280">2b805a1</text>
+    <text x="805.00" y="396.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
     <line x1="870.00" y1="338" x2="870.00" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="870.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">AIG refactor</text>
-    <text x="870.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">(#20)</text>
-    <text x="870.00" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">2b805a1</text>
-    <text x="870.00" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
-    <polyline points="90.00,268.67 160.91,262.40 231.82,269.92 302.73,104.67 373.64,133.86 444.55,110.28 515.45,273.64 586.36,286.77 657.27,287.06 728.18,291.33 799.09,286.04 870.00,204.73" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="870.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Remove</text>
+    <text x="870.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">example</text>
+    <text x="870.00" y="375.00" text-anchor="middle" font-size="9" fill="#374151">usage from</text>
+    <text x="870.00" y="386.00" text-anchor="middle" font-size="9" fill="#374151">README.md</text>
+    <text x="870.00" y="397.00" text-anchor="middle" font-size="8" fill="#6b7280">a56c536</text>
+    <text x="870.00" y="407.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
+    <polyline points="90.00,268.67 155.00,262.40 220.00,269.92 285.00,104.67 350.00,133.86 415.00,110.28 480.00,273.64 545.00,286.77 610.00,287.06 675.00,291.33 740.00,286.04 805.00,204.73 870.00,202.57" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     <circle cx="90.00" cy="268.67" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>bump dyno-sv-test
 commit d4779b12defe255453232cf46ee53975457c625d
 2026-11-30T02:52:54Z
 Synthesis Time: 126.7 s (2.1 min)</title></circle>
     <text x="96.00" y="260.67" text-anchor="start" font-size="10" fill="#374151">126.7s</text>
-    <circle cx="160.91" cy="262.40" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>SIMD Lexer (#15)
+    <circle cx="155.00" cy="262.40" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>SIMD Lexer (#15)
 commit 9f6c3ac50c6be13f7568d88dd2fcd0505918ca4b
 2026-12-02T18:24:58Z
 Synthesis Time: 127.9 s (2.1 min)</title></circle>
-    <text x="160.91" y="254.40" text-anchor="middle" font-size="10" fill="#374151">127.9s</text>
-    <circle cx="231.82" cy="269.92" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>auto update dyno-explorer
+    <text x="155.00" y="254.40" text-anchor="middle" font-size="10" fill="#374151">127.9s</text>
+    <circle cx="220.00" cy="269.92" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>auto update dyno-explorer
 commit c845e702e6dc82a28bf1822520e1dbfba20fa41c
 2026-12-02T18:48:54Z
 Synthesis Time: 126.4 s (2.1 min)</title></circle>
-    <text x="231.82" y="261.92" text-anchor="middle" font-size="10" fill="#374151">126.4s</text>
-    <circle cx="302.73" cy="104.67" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>CSE in InstCombine (#16)
+    <text x="220.00" y="261.92" text-anchor="middle" font-size="10" fill="#374151">126.4s</text>
+    <circle cx="285.00" cy="104.67" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>CSE in InstCombine (#16)
 commit 5e7282a12fd87dfa3e724cdeeb0005b7743f5c4c
 2026-12-14T08:29:32Z
 Synthesis Time: 159.2 s (2.7 min)</title></circle>
-    <text x="302.73" y="96.67" text-anchor="middle" font-size="10" fill="#374151">159.2s</text>
-    <circle cx="373.64" cy="133.86" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>Clean comb process scheduling semantics  (#17)
+    <text x="285.00" y="96.67" text-anchor="middle" font-size="10" fill="#374151">159.2s</text>
+    <circle cx="350.00" cy="133.86" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>Clean comb process scheduling semantics  (#17)
 commit 724560fcd7fc26a86480ba8a829caaa1f10b5703
 2026-12-14T08:55:57Z
 Synthesis Time: 153.4 s (2.6 min)</title></circle>
-    <text x="373.64" y="125.86" text-anchor="middle" font-size="10" fill="#374151">153.4s</text>
-    <circle cx="444.55" cy="110.28" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>Use SparseObjMap for SSAConstruct (#18)
+    <text x="350.00" y="125.86" text-anchor="middle" font-size="10" fill="#374151">153.4s</text>
+    <circle cx="415.00" cy="110.28" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>Use SparseObjMap for SSAConstruct (#18)
 commit 8cb754d2eb2a6d550d89c8c62e61a57f928dbe82
 2026-12-14T09:22:38Z
 Synthesis Time: 158.1 s (2.6 min)</title></circle>
-    <text x="444.55" y="102.28" text-anchor="middle" font-size="10" fill="#374151">158.1s</text>
-    <circle cx="515.45" cy="273.64" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>Optimize ctest runtime (#19)
+    <text x="415.00" y="102.28" text-anchor="middle" font-size="10" fill="#374151">158.1s</text>
+    <circle cx="480.00" cy="273.64" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>Optimize ctest runtime (#19)
 commit aa6585d76c1b512e93456ee5571fef869a9e6843
 2026-12-18T03:46:35Z
 Synthesis Time: 125.7 s (2.1 min)</title></circle>
-    <text x="515.45" y="265.64" text-anchor="middle" font-size="10" fill="#374151">125.7s</text>
-    <circle cx="586.36" cy="286.77" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>clean up flow.dyno
+    <text x="480.00" y="265.64" text-anchor="middle" font-size="10" fill="#374151">125.7s</text>
+    <circle cx="545.00" cy="286.77" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>clean up flow.dyno
 commit bd6a9f4d178f9c5645156c5cf7f971c8593472a9
 2026-12-18T04:24:05Z
 Synthesis Time: 123.1 s (2.1 min)</title></circle>
-    <text x="586.36" y="278.77" text-anchor="middle" font-size="10" fill="#374151">123.1s</text>
-    <circle cx="657.27" cy="287.06" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>[DSL] Elaboration 2
+    <text x="545.00" y="278.77" text-anchor="middle" font-size="10" fill="#374151">123.1s</text>
+    <circle cx="610.00" cy="287.06" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>[DSL] Elaboration 2
 commit 9466723fff3830a181188a18a5a56b80102b7634
 2026-12-18T05:01:37Z
 Synthesis Time: 123.0 s (2.1 min)</title></circle>
-    <text x="657.27" y="279.06" text-anchor="middle" font-size="10" fill="#374151">123.0s</text>
-    <circle cx="728.18" cy="291.33" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>Merge DSLLexer into DynoLexer
+    <text x="610.00" y="279.06" text-anchor="middle" font-size="10" fill="#374151">123.0s</text>
+    <circle cx="675.00" cy="291.33" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>Merge DSLLexer into DynoLexer
 commit 3a00fdb7de3363aaaaa652a0967bd51475e73731
 2026-12-18T05:39:09Z
 Synthesis Time: 122.2 s (2.0 min)</title></circle>
-    <text x="728.18" y="283.33" text-anchor="middle" font-size="10" fill="#374151">122.2s</text>
-    <circle cx="799.09" cy="286.04" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>[DSL] IR pattern parsing
+    <text x="675.00" y="283.33" text-anchor="middle" font-size="10" fill="#374151">122.2s</text>
+    <circle cx="740.00" cy="286.04" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>[DSL] IR pattern parsing
 commit 3893e4db52b5fe0aff23a0406e18b4c5bdd12856
 2026-12-18T06:16:55Z
 Synthesis Time: 123.2 s (2.1 min)</title></circle>
-    <text x="799.09" y="278.04" text-anchor="middle" font-size="10" fill="#374151">123.2s</text>
-    <circle cx="870.00" cy="204.73" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>AIG refactor (#20)
+    <text x="740.00" y="278.04" text-anchor="middle" font-size="10" fill="#374151">123.2s</text>
+    <circle cx="805.00" cy="204.73" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>AIG refactor (#20)
 commit 2b805a1b06fe30435026dc8753ffde346cababbb
 2026-12-18T06:55:05Z
 Synthesis Time: 139.3 s (2.3 min)</title></circle>
-    <text x="864.00" y="196.73" text-anchor="end" font-size="10" fill="#374151">139.3s</text>
+    <text x="805.00" y="196.73" text-anchor="middle" font-size="10" fill="#374151">139.3s</text>
+    <circle cx="870.00" cy="202.57" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"><title>Remove example usage from README.md
+commit a56c536aae45841e1d72f3032517863c3d72b54d
+2026-12-18T07:33:21Z
+Synthesis Time: 139.8 s (2.3 min)</title></circle>
+    <text x="864.00" y="194.57" text-anchor="end" font-size="10" fill="#374151">139.8s</text>
   </g>
 </svg>
