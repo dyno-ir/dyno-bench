@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `a60e282` — Add publication link to README at `2026-12-18T08:11:29Z`.
+Latest run: `16c9d4c` — fix at `2026-12-18T08:49:45Z`.
 
 ## Cell Count
 
