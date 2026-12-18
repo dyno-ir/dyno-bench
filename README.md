@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `bd6a9f4` — clean up flow.dyno at `2026-12-18T04:24:05Z`.
+Latest run: `9466723` — [DSL] Elaboration 2 at `2026-12-18T05:01:37Z`.
 
 ## Cell Count
 

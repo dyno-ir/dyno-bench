@@ -16,20 +16,29 @@
     <text x="90.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Optimize ctest runtime (#19)</text>
     <text x="90.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">aa6585d</text>
     <text x="90.00" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
+    <line x1="480.00" y1="338" x2="480.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="480.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">clean up flow.dyno</text>
+    <text x="480.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">bd6a9f4</text>
+    <text x="480.00" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
     <line x1="870.00" y1="338" x2="870.00" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="870.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">clean up flow.dyno</text>
-    <text x="870.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">bd6a9f4</text>
+    <text x="870.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">[DSL] Elaboration 2</text>
+    <text x="870.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">9466723</text>
     <text x="870.00" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
-    <polyline points="90.00,104.67 870.00,291.33" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="90.00,104.67 480.00,291.33 870.00,272.92" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     <circle cx="90.00" cy="104.67" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="1"><title>Optimize ctest runtime (#19)
 commit aa6585d76c1b512e93456ee5571fef869a9e6843
 2026-12-18T03:46:35Z
 Dyno Compile Time: 72.0 s (1.2 min)</title></circle>
     <text x="96.00" y="96.67" text-anchor="start" font-size="10" fill="#374151">72.0s</text>
-    <circle cx="870.00" cy="291.33" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="1"><title>clean up flow.dyno
+    <circle cx="480.00" cy="291.33" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="1"><title>clean up flow.dyno
 commit bd6a9f4d178f9c5645156c5cf7f971c8593472a9
 2026-12-18T04:24:05Z
 Dyno Compile Time: 69.1 s (1.2 min)</title></circle>
-    <text x="864.00" y="283.33" text-anchor="end" font-size="10" fill="#374151">69.1s</text>
+    <text x="480.00" y="283.33" text-anchor="middle" font-size="10" fill="#374151">69.1s</text>
+    <circle cx="870.00" cy="272.92" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="1"><title>[DSL] Elaboration 2
+commit 9466723fff3830a181188a18a5a56b80102b7634
+2026-12-18T05:01:37Z
+Dyno Compile Time: 69.4 s (1.2 min)</title></circle>
+    <text x="864.00" y="264.92" text-anchor="end" font-size="10" fill="#374151">69.4s</text>
   </g>
 </svg>
