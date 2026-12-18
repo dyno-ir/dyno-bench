@@ -1,0 +1,904 @@
+MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
+  INPUT_REGISTER_DEF %r0:register(1, "clk", "cpu.clk", "cpu.gen_csr.csr.i_clk", "cpu.mem_if.i_clk", "cpu.alu.clk", "cpu.ctrl.clk", "cpu.bufreg2.i_clk", "cpu.bufreg.i_clk", "cpu.immdec.i_clk", "cpu.decode.clk", "cpu.state.i_clk", "rf_ram.i_clk", "rf_ram_if.i_clk", type.base(logic))
+  INPUT_REGISTER_DEF %r1:register(1, "i_rst", "cpu.i_rst", "cpu.gen_csr.csr.i_rst", "cpu.ctrl.i_rst", "cpu.state.i_rst", "rf_ram_if.i_rst", type.base(logic))
+  INPUT_REGISTER_DEF %r2:register(1, "i_timer_irq", "cpu.i_timer_irq", "cpu.gen_csr.csr.i_mtip", type.base(logic))
+  OUTPUT_REGISTER_DEF %r3:register(32, "o_ibus_adr", "cpu.o_ibus_adr", "cpu.wb_ibus_adr", "cpu.ctrl.o_ibus_adr", array(reg[#32'd32]))
+  OUTPUT_REGISTER_DEF %r4:register(1, "o_ibus_cyc", "cpu.o_ibus_cyc", "cpu.wb_ibus_cyc", "cpu.state.o_ibus_cyc", type.base(logic))
+  INPUT_REGISTER_DEF %r5:register(32, "i_ibus_rdt", "cpu.i_ibus_rdt", "cpu.wb_ibus_rdt", "cpu.i_wb_rdt", array(logic[#32'd32]))
+  INPUT_REGISTER_DEF %r6:register(1, "i_ibus_ack", "cpu.i_ibus_ack", "cpu.wb_ibus_ack", "cpu.gen_csr.csr.i_trig_irq", "cpu.immdec.i_wb_en", "cpu.decode.i_wb_en", "cpu.state.i_ibus_ack", type.base(logic))
+  OUTPUT_REGISTER_DEF %r7:register(32, "o_dbus_adr", "cpu.o_dbus_adr", "cpu.bufreg.o_dbus_adr", array(logic[#32'd32]))
+  OUTPUT_REGISTER_DEF %r8:register(32, "o_dbus_dat", "cpu.o_dbus_dat", "cpu.bufreg2.o_dat", array(logic[#32'd32]))
+  OUTPUT_REGISTER_DEF %r9:register(4, "o_dbus_sel", "cpu.o_dbus_sel", "cpu.mem_if.o_wb_sel", array(logic[#32'd4]))
+  OUTPUT_REGISTER_DEF %r10:register(1, "o_dbus_we", "cpu.o_dbus_we", "cpu.gen_csr.csr.i_mem_cmd", "cpu.decode.o_mem_cmd", "cpu.decode.co_mem_cmd", type.base(reg))
+  OUTPUT_REGISTER_DEF %r11:register(1, "o_dbus_cyc", "cpu.o_dbus_cyc", "cpu.state.o_dbus_cyc", type.base(logic))
+  INPUT_REGISTER_DEF %r12:register(32, "i_dbus_rdt", "cpu.i_dbus_rdt", "cpu.dbus_rdt", "cpu.bufreg2.i_dat", array(logic[#32'd32]))
+  INPUT_REGISTER_DEF %r13:register(1, "i_dbus_ack", "cpu.i_dbus_ack", "cpu.dbus_ack", "cpu.bufreg2.i_load", "cpu.state.i_dbus_ack", type.base(logic))
+  OUTPUT_REGISTER_DEF %r14:register(32, "o_ext_rs1", "cpu.o_ext_rs1", "cpu.bufreg.o_ext_rs1", "cpu.bufreg.data", array(logic[#32'd32]))
+  OUTPUT_REGISTER_DEF %r15:register(32, "o_ext_rs2", "cpu.o_ext_rs2", array(logic[#32'd32]))
+  OUTPUT_REGISTER_DEF %r16:register(3, "o_ext_funct3", "cpu.o_ext_funct3", "cpu.decode.o_ext_funct3", "cpu.decode.funct3", "cpu.decode.co_ext_funct3", array(reg[#32'd3]))
+  INPUT_REGISTER_DEF %r17:register(32, "i_ext_rd", "cpu.i_ext_rd", array(logic[#32'd32]))
+  INPUT_REGISTER_DEF %r18:register(1, "i_ext_ready", "cpu.i_ext_ready", "cpu.state.i_mdu_ready", type.base(logic))
+  OUTPUT_REGISTER_DEF %r19:register(1, "o_mdu_valid", "cpu.o_mdu_valid", "cpu.state.o_mdu_valid", type.base(logic))
+  REGISTER_DEF %r348:register(1, "ren", "rf_ram.i_ren", "rf_ram_if.o_ren", "rf_ram_if.rgate", type.base(logic))
+  REGISTER_DEF %r589:register(5, "cpu.rd_addr", "cpu.rf_if.i_rd_waddr", "cpu.immdec.o_rd_addr", "cpu.immdec.gen_immdec_w_eq_1.imm11_7", array(logic[#32'd5]))
+  REGISTER_DEF %r555:register(5, "cpu.rs2_addr", "cpu.rf_if.i_rs2_raddr", "cpu.immdec.o_rs2_addr", "cpu.immdec.gen_immdec_w_eq_1.imm24_20", array(logic[#32'd5]))
+  REGISTER_DEF %r500:register(1, "cpu.ebreak", "cpu.gen_csr.csr.i_ebreak", "cpu.decode.o_ebreak", "cpu.decode.op20", "cpu.decode.co_ebreak", type.base(reg))
+  REGISTER_DEF %r502:register(1, "cpu.jump", "cpu.ctrl.i_jump", "cpu.state.o_ctrl_jump", type.base(reg))
+  REGISTER_DEF %r529:register(1, "cpu.bufreg_sh_signed", "cpu.bufreg.i_sh_signed", "cpu.decode.o_bufreg_sh_signed", "cpu.decode.imm30", "cpu.decode.co_bufreg_sh_signed", type.base(reg))
+  REGISTER_DEF %r610:register(1, "cpu.new_irq", "cpu.gen_csr.csr.o_new_irq", "cpu.state.i_new_irq", type.base(logic))
+  REGISTER_DEF %r620:register(1, "cpu.gen_csr.csr.mstatus_mie", type.base(reg))
+  REGISTER_DEF %r621:register(1, "cpu.gen_csr.csr.mstatus_mpie", type.base(reg))
+  REGISTER_DEF %r622:register(1, "cpu.gen_csr.csr.mie_mtie", type.base(reg))
+  REGISTER_DEF %r623:register(1, "cpu.gen_csr.csr.mcause31", type.base(reg))
+  REGISTER_DEF %r624:register(4, "cpu.gen_csr.csr.mcause3_0", array(reg[#32'd4]))
+  REGISTER_DEF %r626:register(1, "cpu.gen_csr.csr.timer_irq_r", type.base(reg))
+  REGISTER_DEF %r630:register(1, "cpu.mem_if.signbit", type.base(reg))
+  REGISTER_DEF %r638:register(1, "cpu.alu.cmp_r", type.base(reg))
+  REGISTER_DEF %r640:register(1, "cpu.alu.add_cy_r", array(reg[#32'd1]))
+  REGISTER_DEF %r649:register(1, "cpu.ctrl.pc_plus_4_cy_r", "cpu.ctrl.pc_plus_4_cy_r_w", type.base(reg))
+  REGISTER_DEF %r652:register(1, "cpu.ctrl.pc_plus_offset_cy_r", "cpu.ctrl.pc_plus_offset_cy_r_w", type.base(reg))
+  REGISTER_DEF %r658:register(8, "cpu.bufreg2.dhi", array(reg[#32'd8]))
+  REGISTER_DEF %r659:register(24, "cpu.bufreg2.dlo", array(reg[#32'd24]))
+  REGISTER_DEF %r667:register(1, "cpu.bufreg.c_r", array(reg[#32'd1]))
+  REGISTER_DEF %r669:register(1, "cpu.immdec.gen_immdec_w_eq_1.imm31", type.base(reg))
+  REGISTER_DEF %r670:register(9, "cpu.immdec.gen_immdec_w_eq_1.imm19_12_20", array(reg[#32'd9]))
+  REGISTER_DEF %r671:register(1, "cpu.immdec.gen_immdec_w_eq_1.imm7", type.base(reg))
+  REGISTER_DEF %r672:register(6, "cpu.immdec.gen_immdec_w_eq_1.imm30_25", array(reg[#32'd6]))
+  REGISTER_DEF %r674:register(5, "cpu.decode.opcode", array(reg[#32'd5]))
+  REGISTER_DEF %r675:register(1, "cpu.decode.op21", type.base(reg))
+  REGISTER_DEF %r676:register(1, "cpu.decode.op22", type.base(reg))
+  REGISTER_DEF %r677:register(1, "cpu.decode.op26", type.base(reg))
+  REGISTER_DEF %r680:register(1, "cpu.state.init_done", type.base(reg))
+  REGISTER_DEF %r681:register(3, "cpu.state.o_cnt", array(reg[#32'd2+:#32'd3]))
+  REGISTER_DEF %r682:register(1, "cpu.state.ibus_cyc", type.base(reg))
+  REGISTER_DEF %r686:register(4, "cpu.state.gen_cnt_w_eq_1.cnt_lsb", "cpu.state.cnt_r", array(reg[#32'd4]))
+  REGISTER_DEF %r687:register(1, "cpu.state.gen_csr.misalign_trap_sync_r", "cpu.state.misalign_trap_sync", type.base(reg))
+  REGISTER_DEF %r689:register(2, "rf_ram.rdata", array(reg[#32'd2]))
+  REGISTER_DEF %r690:register(1, "rf_ram.regzero", type.base(reg))
+  REGISTER_DEF %r691:register(1, "rf_ram_if.rgnt", type.base(reg))
+  REGISTER_DEF %r692:register(5, "rf_ram_if.rcnt", array(reg[#32'd5]))
+  REGISTER_DEF %r693:register(1, "rf_ram_if.rtrig1", "rf_ram_if.wtrig0", type.base(reg))
+  REGISTER_DEF %r695:register(2, "rf_ram_if.wdata0_r", array(reg[#32'd2]))
+  REGISTER_DEF %r696:register(3, "rf_ram_if.wdata1_r", array(reg[#32'd3]))
+  REGISTER_DEF %r697:register(1, "rf_ram_if.wen0_r", type.base(reg))
+  REGISTER_DEF %r698:register(1, "rf_ram_if.wen1_r", type.base(reg))
+  REGISTER_DEF %r703:register(2, "rf_ram_if.rdata0", array(reg[#32'd2]))
+  REGISTER_DEF %r704:register(1, "rf_ram_if.rdata1", array(reg[#32'd1]))
+  REGISTER_DEF %r705:register(1, "rf_ram_if.rreq_r", type.base(reg))
+  REGISTER_DEF %r688:register(32)
+  NETLIST_PROCESS_DEF %0:process, %b762:block {
+    LOAD %w1579:wire(1), %r0  ["rf_ram.memory:0:0-0"]
+    LOAD %w453:wire(1), %r6  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:123:23-62"]
+    LOAD %w2147:wire(30), %r5, #32'd2
+    TRUNC %w39960:wire(1), %w2147
+    SPLICE %w40162:wire(1), %w2147, #32'd1
+    SPLICE %w40163:wire(1), %w2147, #32'd2
+    SPLICE %w40159:wire(1), %w2147, #32'd3
+    SPLICE %w40150:wire(1), %w2147, #32'd4
+    SPLICE %w40151:wire(1), %w2147, #32'd5
+    SPLICE %w40045:wire(1), %w2147, #32'd6
+    SPLICE %w40148:wire(1), %w2147, #32'd7
+    SPLICE %w40147:wire(1), %w2147, #32'd8
+    SPLICE %w40146:wire(1), %w2147, #32'd9
+    SPLICE %w40143:wire(1), %w2147, #32'd10
+    SPLICE %w40141:wire(1), %w2147, #32'd11
+    SPLICE %w40138:wire(1), %w2147, #32'd12
+    SPLICE %w40139:wire(1), %w2147, #32'd13
+    SPLICE %w40135:wire(1), %w2147, #32'd14
+    SPLICE %w40134:wire(1), %w2147, #32'd15
+    SPLICE %w40130:wire(1), %w2147, #32'd16
+    SPLICE %w40131:wire(1), %w2147, #32'd17
+    SPLICE %w40136:wire(1), %w2147, #32'd18
+    SPLICE %w40132:wire(1), %w2147, #32'd19
+    SPLICE %w40129:wire(1), %w2147, #32'd20
+    SPLICE %w40128:wire(1), %w2147, #32'd21
+    SPLICE %w40133:wire(1), %w2147, #32'd22
+    SPLICE %w2529:wire(1), %w2147, #32'd23
+    SPLICE %w40123:wire(1), %w2147, #32'd24
+    SPLICE %w40122:wire(1), %w2147, #32'd25
+    SPLICE %w40120:wire(1), %w2147, #32'd26
+    SPLICE %w40121:wire(1), %w2147, #32'd27
+    SPLICE %w1821:wire(1), %w2147, #32'd28
+    SPLICE %w40117:wire(1), %w2147, #32'd29
+    STDCELL_INSTANCE %w1046:wire(1), %FDCE:?module("FDCE"), #1'd0, %w1579, %w453, #1'd0, %w39960
+    STDCELL_INSTANCE %w1054:wire(1), %FDCE, #1'd0, %w1579, %w453, #1'd0, %w40162
+    STDCELL_INSTANCE %w1062:wire(1), %FDCE, #1'd0, %w1579, %w453, #1'd0, %w40163
+    STDCELL_INSTANCE %w1071:wire(1), %FDCE, #1'd0, %w1579, %w453, #1'd0, %w40159
+    STDCELL_INSTANCE %w1081:wire(1), %FDCE, #1'd0, %w1579, %w453, #1'd0, %w40150
+    STDCELL_INSTANCE %w1016:wire(1), %FDCE, #1'd0, %w1579, %w453, #1'd0, %w40143
+    STDCELL_INSTANCE %w1024:wire(1), %FDCE, #1'd0, %w1579, %w453, #1'd0, %w40141
+    STDCELL_INSTANCE %w1032:wire(1), %FDCE, #1'd0, %w1579, %w453, #1'd0, %w40138
+    STDCELL_INSTANCE %w1096:wire(1), %FDCE, #1'd0, %w1579, %w453, #1'd0, %w40132
+    LOAD %w1161:wire(1), %r1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:174.7-181.10"]
+    TRUNC %w40119:wire(1), %w39442:?wire(3)
+    SPLICE %w40113:wire(1), %w39442, #32'd1
+    SPLICE %w40109:wire(1), %w39442, #32'd2
+    TRUNC %w40108:wire(1), %w39437:?wire(4)
+    SPLICE %w1824:wire(1), %w39437, #32'd1
+    SPLICE %w40105:wire(1), %w39437, #32'd2
+    SPLICE %w40110:wire(1), %w39437, #32'd3
+    LUT %w39784:wire(1), #4'd6, %w40119, %w40110
+    STDCELL_INSTANCE %w1136:wire(1), %FDRE:?module("FDRE"), #1'd0, %w1579, #1'd1, %w1161, %w39784
+    LUT %w39782:wire(1), #8'd106, %w40119, %w40110, %w40113
+    STDCELL_INSTANCE %w1144:wire(1), %FDRE, #1'd0, %w1579, #1'd1, %w1161, %w39782
+    LUT %w39781:wire(1), #16'h6aaa, %w40119, %w40113, %w40110, %w40109
+    STDCELL_INSTANCE %w1153:wire(1), %FDRE, #1'd0, %w1579, #1'd1, %w1161, %w39781
+    LUT %w36885:wire(1), #64'hfe00ff00_fc00fd00, %w1032, %w1016, %w1062, %w1046, %w1081, %w1024
+    LUT %w9076:wire(1), #8'd1, %w36885, %w2154:?wire(1), %w1118:?wire(1)
+    LUT %w36954:wire(1), #16'h8000, %w40119, %w40113, %w40109, %w40110
+    LUT %w27483:wire(1), #4'd8, %w9076, %w36954
+    LUT %w39779:wire(1), #4'd2, %w1161, %w27483
+    LUT %w39778:wire(1), #4'd14, %w36954, %w1161
+    STDCELL_INSTANCE %w1118:, %FDCE, #1'd0, %w1579, %w39778, #1'd0, %w39779
+    TRUNC %w487:wire(1), %w39431:?wire(5)
+    SPLICE %w40103:wire(1), %w39431, #32'd1
+    SPLICE %w40104:wire(1), %w39431, #32'd2
+    SPLICE %w440:wire(1), %w39431, #32'd3
+    SPLICE %w40097:wire(1), %w39431, #32'd4
+    TRUNC %w887:wire(1), %w39425:?wire(5)
+    SPLICE %w40096:wire(1), %w39425, #32'd1
+    SPLICE %w40093:wire(1), %w39425, #32'd2
+    SPLICE %w40092:wire(1), %w39425, #32'd3
+    SPLICE %w375:wire(1), %w39425, #32'd4
+    TRUNC %w40091:wire(1), %w39422:?wire(2)
+    SPLICE %w40084:wire(1), %w39422, #32'd1
+    TRUNC %w40089:wire(1), %w39413:?wire(8)
+    SPLICE %w40088:wire(1), %w39413, #32'd1
+    SPLICE %w40087:wire(1), %w39413, #32'd2
+    SPLICE %w40051:wire(1), %w39413, #32'd3
+    SPLICE %w40085:wire(1), %w39413, #32'd4
+    SPLICE %w40053:wire(1), %w39413, #32'd5
+    SPLICE %w40082:wire(1), %w39413, #32'd6
+    SPLICE %w40081:wire(1), %w39413, #32'd7
+    TRUNC %w40076:wire(1), %w39410:?wire(2)
+    SPLICE %w40075:wire(1), %w39410, #32'd1
+    LUT %w37006:wire(1), #4'd2, %w1024, %w1062
+    LUT %w36843:wire(1), #16'ha222, %w36954, %w1032, %w9076, %w37006
+    LUT %w36845:wire(1), #8'd1, %w40089, %w40088, %w40087
+    LUT %w36878:wire(1), #64'hdddddd7d_88888828, %w40082, %w40051, %w40085, %w36845, %w40053, %w36843
+    LUT %w39716:wire(1), #16'hfffe, %w40108, %w1824, %w40105, %w40110
+    LUT %w36839:wire(1), #4'd8, %w1062, %w1081
+    LUT %w36840:wire(1), #8'd1, %w1016, %w1024, %w1032
+    LUT %w36842:wire(1), #32'h11110111, %w1096, %w36840, %w36839, %w2154, %w1127:?wire(1)
+    LUT %w36877:wire(1), #32'ha2a2a0a2, %w1081, %w36842, %w9076, %w36885, %w39716
+    LUT %w39516:wire(1), #32'hf8f8f8f0, %w1032, %w36878, %w36877, %w37006, %w1118
+    LUT %w36830:wire(1), #8'd1, %w40119, %w40113, %w40109
+    LUT %w36836:wire(1), #4'd8, %w36830, %w40108
+    LUT %w36831:wire(1), #8'd42, %w1032, %w36839, %w1183:?wire(1)
+    LUT %w36833:wire(1), #64'h55555551_5555555d, %w487, %w1046, %w1054, %w1062, %w1071, %w887
+    LUT %w36834:wire(1), #8'd114, %w36833, %w36831, %w36954
+    LUT %w36837:wire(1), #64'h01101111_11111111, %w1081, %w36836, %w1046, %w1054, %w1062, %w36834
+    LUT %w36881:wire(1), #32'h45450545, %w1054, %w1046, %w40076, %w1081, %w36837
+    LUT %w36884:wire(1), #32'h08088808, %w1054, %w1046, %w1081, %w36837, %w40076
+    LUT %w39777:wire(1), #16'h2220, %w304:?wire(1), %w36884, %w36881, %w39516
+    STDCELL_INSTANCE %w304:, %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w39777
+    TRUNC %w40074:wire(1), %w39404:?wire(5)
+    SPLICE %w40071:wire(1), %w39404, #32'd1
+    SPLICE %w40059:wire(1), %w39404, #32'd2
+    SPLICE %w40070:wire(1), %w39404, #32'd3
+    SPLICE %w40090:wire(1), %w39404, #32'd4
+    TRUNC %w40066:wire(1), %w39393:?wire(9)
+    SPLICE %w40064:wire(1), %w39393, #32'd1
+    SPLICE %w40063:wire(1), %w39393, #32'd2
+    SPLICE %w40062:wire(1), %w39393, #32'd3
+    SPLICE %w40061:wire(1), %w39393, #32'd4
+    SPLICE %w40060:wire(1), %w39393, #32'd5
+    SPLICE %w40069:wire(1), %w39393, #32'd6
+    SPLICE %w40058:wire(1), %w39393, #32'd7
+    SPLICE %w40067:wire(1), %w39393, #32'd8
+    LUT %w36818:wire(1), #8'd69, %w891:?wire(1), %w1096, %w1326:?wire(1)
+    LUT %w36819:wire(1), #32'h01011101, %w36840, %w36818, %w36839, %w2154, %w1127
+    LUT %w36813:wire(1), #32'h88888880, %w1032, %w1024, %w1016, %w1081, %w1062
+    LUT %w36809:wire(1), #16'h8088, %w891, %w1096, %w1326, %w36813
+    LUT %w36828:wire(1), #64'hffaaf7a2_f7a2f7a2, %w887, %w36819, %w40061, %w36809, %w36842, %w40074
+    LUT %w36821:wire(1), #8'd39, %w40067, %w375, %w40074
+    LUT %w36815:wire(1), #4'd2, %w36818, %w36813
+    LUT %w36810:wire(1), #64'd128, %w1016, %w1024, %w1032, %w1081, %w1062, %w1096
+    LUT %w36812:wire(1), #4'd8, %w1326, %w891
+    LUT %w36816:wire(1), #16'h0222, %w36812, %w36813, %w36810, %w40074
+    LUT %w36824:wire(1), #64'h00880080_fffff0f0, %w36816, %w40074, %w36815, %w40060, %w36842, %w40096
+    LUT %w36825:wire(1), #4'd2, %w36819, %w40074
+    LUT %w36822:wire(1), #32'h02020257, %w40069, %w40058, %w40092, %w40093, %w40074
+    LUT %w36827:wire(1), #16'd8, %w36825, %w36824, %w36822, %w36821
+    LUT %w39776:wire(1), #4'd2, %w36828, %w36827
+    STDCELL_INSTANCE %w303:wire(1), %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w39776
+    LOAD %w2340:wire(32), %r14
+    TRUNC %w40056:wire(1), %w2340
+    SPLICE %w40055:wire(1), %w2340, #32'd1
+    SPLICE %w39483:wire(1), %w2340, #32'd2
+    SPLICE %w2453:wire(1), %w2340, #32'd3
+    SPLICE %w40050:wire(1), %w2340, #32'd4
+    SPLICE %w40049:wire(1), %w2340, #32'd5
+    SPLICE %w40048:wire(1), %w2340, #32'd6
+    SPLICE %w404:wire(1), %w2340, #32'd7
+    SPLICE %w40046:wire(1), %w2340, #32'd8
+    SPLICE %w40044:wire(1), %w2340, #32'd9
+    SPLICE %w40042:wire(1), %w2340, #32'd10
+    SPLICE %w40041:wire(1), %w2340, #32'd11
+    SPLICE %w40024:wire(1), %w2340, #32'd12
+    SPLICE %w40036:wire(1), %w2340, #32'd13
+    SPLICE %w40028:wire(1), %w2340, #32'd14
+    SPLICE %w40037:wire(1), %w2340, #32'd15
+    SPLICE %w40025:wire(1), %w2340, #32'd16
+    SPLICE %w40029:wire(1), %w2340, #32'd17
+    SPLICE %w40038:wire(1), %w2340, #32'd18
+    SPLICE %w40027:wire(1), %w2340, #32'd19
+    SPLICE %w40039:wire(1), %w2340, #32'd20
+    SPLICE %w11629:wire(1), %w2340, #32'd21
+    SPLICE %w40021:wire(1), %w2340, #32'd22
+    SPLICE %w40018:wire(1), %w2340, #32'd23
+    SPLICE %w11631:wire(1), %w2340, #32'd24
+    SPLICE %w40015:wire(1), %w2340, #32'd25
+    SPLICE %w40014:wire(1), %w2340, #32'd26
+    SPLICE %w2077:wire(1), %w2340, #32'd27
+    SPLICE %w406:wire(1), %w2340, #32'd28
+    SPLICE %w40011:wire(1), %w2340, #32'd29
+    SPLICE %w40010:wire(1), %w2340, #32'd30
+    SPLICE %w40013:wire(1), %w2340, #32'd31
+    LUT %w36578:wire(1), #16'd47899, %w303, %w40091, %w1189:?wire(1), %w2628:?wire(1)
+    LUT %w36712:wire(1), #8'd228, %w36578, %w36834, %w1071
+    LUT %w36338:wire(1), #32'h00010101, %w1038:?wire(1), %w1071, %w1016, %w1024, %w1081
+    LUT %w36716:wire(1), #16'h099f, %w40076, %w86:?wire(1), %w36712, %w36338
+    LUT %w36723:wire(1), #32'h00099999, %w1024, %w1016, %w1032, %w36712, %w40076
+    LUT %w36724:wire(1), #64'h96699669_96690000, %w36836, %w2877:?wire(1), %w36712, %w36338, %w40076, %w86
+    LUT %w39720:wire(1), #32'h666f6660, %w36724, %w1024, %w1032, %w36723, %w36716
+    LUT %w36801:wire(1), #32'h88880880, %w1046, %w39720, %w1016, %w1081, %w40055
+    LUT %w36803:wire(1), #16'heac8, %w40055, %w1016, %w40056, %w1024
+    LUT %w36804:wire(1), #32'h888888a8, %w1062, %w1081, %w36803, %w36801, %w9076
+    LUT %w36807:wire(1), #4'd8, %w36804, %w36954
+    LUT %w39471:wire(1), #4'd14, %w36807, %w453
+    LUT %w39768:wire(1), #4'd2, %w1161, %w39471
+    LUT %w39473:wire(1), #4'd14, %w453, %w1161
+    LUT %w36806:wire(1), #64'h15555555_55555555, %w40059, %w40070, %w40090, %w40074, %w40071, %w39473
+    LUT %w39774:wire(1), #4'd13, %w36807, %w36806
+    STDCELL_INSTANCE %w2885:wire(1), %FDCE, #1'd0, %w1579, %w39774, #1'd0, %w39768
+    STDCELL_INSTANCE %w1183:, %FDCE, #1'd0, %w1579, %w453, #1'd0, %w40117
+    LUT %w1748:wire(1), #8'd228, %w40151, %w36831, %w453
+    LUT %w39769:wire(1), #4'd14, %w39716, %w453
+    STDCELL_INSTANCE %w1467:wire(1), %FDCE, #1'd0, %w1579, %w39769, #1'd0, %w1748
+    TRUNC %w40008:wire(1), %w38894:?wire(6)
+    SPLICE %w40007:wire(1), %w38894, #32'd1
+    SPLICE %w40006:wire(1), %w38894, #32'd2
+    SPLICE %w40005:wire(1), %w38894, #32'd3
+    SPLICE %w40001:wire(1), %w38894, #32'd4
+    SPLICE %w40000:wire(1), %w38894, #32'd5
+    LUT %w39771:wire(1), #32'heeeeeeae, %w36839, %w1046, %w1071, %w39716, %w453
+    LUT %w1687:wire(1), #8'd216, %w40096, %w40136, %w453
+    STDCELL_INSTANCE %w1217:wire(1), %FDCE, #1'd0, %w1579, %w39771, #1'd0, %w1687
+    LUT %w39759:wire(1), #8'd216, %w40093, %w40132, %w453
+    STDCELL_INSTANCE %w1501:wire(1), %FDCE, #1'd0, %w1579, %w39771, #1'd0, %w39759
+    LUT %w39758:wire(1), #8'd216, %w40092, %w40129, %w453
+    STDCELL_INSTANCE %w1716:wire(1), %FDCE, #1'd0, %w1579, %w39771, #1'd0, %w39758
+    LUT %w39756:wire(1), #8'd216, %w375, %w40128, %w453
+    STDCELL_INSTANCE %w2437:wire(1), %FDCE, #1'd0, %w1579, %w39771, #1'd0, %w39756
+    LUT %w39755:wire(1), #8'd216, %w40008, %w40133, %w453
+    STDCELL_INSTANCE %w2438:wire(1), %FDCE, #1'd0, %w1579, %w39771, #1'd0, %w39755
+    LUT %w27209:wire(1), #32'h05272727, %w1032, %w1081, %w1054, %w1046, %w1062
+    LUT %w39754:wire(1), #8'd174, %w27209, %w39716, %w453
+    LUT %w39753:wire(1), #8'd216, %w40064, %w40136, %w453
+    STDCELL_INSTANCE %w1192:wire(1), %FDCE, #1'd0, %w1579, %w39754, #1'd0, %w39753
+    LUT %w39752:wire(1), #8'd216, %w40063, %w40143, %w453
+    STDCELL_INSTANCE %w1201:wire(1), %FDCE, #1'd0, %w1579, %w39754, #1'd0, %w39752
+    LUT %w2000:wire(1), #8'd216, %w40062, %w40141, %w453
+    STDCELL_INSTANCE %w1209:wire(1), %FDCE, #1'd0, %w1579, %w39754, #1'd0, %w2000
+    LUT %w39748:wire(1), #8'd216, %w40061, %w40138, %w453
+    STDCELL_INSTANCE %w1365:wire(1), %FDCE, #1'd0, %w1579, %w39754, #1'd0, %w39748
+    LUT %w39747:wire(1), #8'd216, %w40060, %w40139, %w453
+    STDCELL_INSTANCE %w1383:wire(1), %FDCE, #1'd0, %w1579, %w39754, #1'd0, %w39747
+    LUT %w39746:wire(1), #8'd216, %w40069, %w40135, %w453
+    STDCELL_INSTANCE %w1403:wire(1), %FDCE, #1'd0, %w1579, %w39754, #1'd0, %w39746
+    LUT %w39745:wire(1), #8'd216, %w40058, %w40134, %w453
+    STDCELL_INSTANCE %w1424:wire(1), %FDCE, #1'd0, %w1579, %w39754, #1'd0, %w39745
+    LUT %w2609:wire(1), #8'd216, %w40067, %w40130, %w453
+    STDCELL_INSTANCE %w1441:wire(1), %FDCE, #1'd0, %w1579, %w39754, #1'd0, %w2609
+    LUT %w39742:wire(1), #32'hf5b1e4a0, %w887, %w36831, %w40131, %w1081, %w453
+    STDCELL_INSTANCE %w1459:wire(1), %FDCE, #1'd0, %w1579, %w39754, #1'd0, %w39742
+    LUT %w1680:wire(1), #64'heeeeeeee_eeeeeeae, %w1081, %w1062, %w1071, %w1046, %w39716, %w453
+    LUT %w39740:wire(1), #8'd216, %w40007, %w2529, %w453
+    STDCELL_INSTANCE %w1484:wire(1), %FDCE, #1'd0, %w1579, %w1680, #1'd0, %w39740
+    LUT %w39743:wire(1), #8'd216, %w40006, %w40123, %w453
+    STDCELL_INSTANCE %w1503:wire(1), %FDCE, #1'd0, %w1579, %w1680, #1'd0, %w39743
+    LUT %w39738:wire(1), #8'd216, %w40005, %w40122, %w453
+    STDCELL_INSTANCE %w1520:wire(1), %FDCE, #1'd0, %w1579, %w1680, #1'd0, %w39738
+    LUT %w1909:wire(1), #8'd216, %w40001, %w40120, %w453
+    STDCELL_INSTANCE %w2206:wire(1), %FDCE, #1'd0, %w1579, %w1680, #1'd0, %w1909
+    LUT %w39837:wire(1), #8'd216, %w40000, %w40121, %w453
+    STDCELL_INSTANCE %w2270:wire(1), %FDCE, #1'd0, %w1579, %w1680, #1'd0, %w39837
+    LUT %w36677:wire(1), #64'ha0a0f1e0_a280f3c0, %w1062, %w1081, %w36831, %w40066, %w1054, %w1046
+    LUT %w39718:wire(1), #64'he4e4e4e4_f5e4e4e4, %w1046, %w1081, %w1467, %w1821, %w36677, %w453
+    STDCELL_INSTANCE %w1663:wire(1), %FDCE, #1'd0, %w1579, %w1680, #1'd0, %w39718
+    LUT %w27270:wire(1), #16'h1302, %w1071, %w1081, %w1062, %w1046
+    LUT %w1848:wire(1), #8'd234, %w27270, %w39716, %w453
+    LUT %w39726:wire(1), #8'd216, %w40103, %w40151, %w453
+    STDCELL_INSTANCE %w1719:wire(1), %FDCE, #1'd0, %w1579, %w1848, #1'd0, %w39726
+    LUT %w39734:wire(1), #8'd216, %w40104, %w40045, %w453
+    STDCELL_INSTANCE %w1526:wire(1), %FDCE, #1'd0, %w1579, %w1848, #1'd0, %w39734
+    LUT %w2190:wire(1), #8'd216, %w440, %w40148, %w453
+    STDCELL_INSTANCE %w1465:wire(1), %FDCE, #1'd0, %w1579, %w1848, #1'd0, %w2190
+    LUT %w39729:wire(1), #8'd216, %w40097, %w40147, %w453
+    STDCELL_INSTANCE %w1324:wire(1), %FDCE, #1'd0, %w1579, %w1848, #1'd0, %w39729
+    LUT %w39727:wire(1), #8'd216, %w40008, %w40146, %w453
+    STDCELL_INSTANCE %w1457:wire(1), %FDCE, #1'd0, %w1579, %w1848, #1'd0, %w39727
+    STDCELL_INSTANCE %w891:, %FDCE, #1'd0, %w1579, %w453, #1'd0, %w40123
+    STDCELL_INSTANCE %w1326:, %FDCE, #1'd0, %w1579, %w453, #1'd0, %w40136
+    LOAD %w2580:wire(32), %r3
+    TRUNC %w40009:wire(1), %w2580
+    SPLICE %w39998:wire(1), %w2580, #32'd1
+    SPLICE %w39996:wire(1), %w2580, #32'd2
+    SPLICE %w39997:wire(1), %w2580, #32'd3
+    SPLICE %w1980:wire(1), %w2580, #32'd4
+    SPLICE %w39985:wire(1), %w2580, #32'd5
+    SPLICE %w39989:wire(1), %w2580, #32'd6
+    SPLICE %w39988:wire(1), %w2580, #32'd7
+    SPLICE %w40002:wire(1), %w2580, #32'd8
+    SPLICE %w39981:wire(1), %w2580, #32'd9
+    SPLICE %w1642:wire(1), %w2580, #32'd10
+    SPLICE %w39977:wire(1), %w2580, #32'd11
+    SPLICE %w39975:wire(1), %w2580, #32'd12
+    SPLICE %w39973:wire(1), %w2580, #32'd13
+    SPLICE %w39972:wire(1), %w2580, #32'd14
+    SPLICE %w39970:wire(1), %w2580, #32'd15
+    SPLICE %w39969:wire(1), %w2580, #32'd16
+    SPLICE %w39971:wire(1), %w2580, #32'd17
+    SPLICE %w2465:wire(1), %w2580, #32'd18
+    SPLICE %w39961:wire(1), %w2580, #32'd19
+    SPLICE %w39955:wire(1), %w2580, #32'd20
+    SPLICE %w648:wire(1), %w2580, #32'd21
+    SPLICE %w39951:wire(1), %w2580, #32'd22
+    SPLICE %w39950:wire(1), %w2580, #32'd23
+    SPLICE %w39949:wire(1), %w2580, #32'd24
+    SPLICE %w39948:wire(1), %w2580, #32'd25
+    SPLICE %w2130:wire(1), %w2580, #32'd26
+    SPLICE %w39946:wire(1), %w2580, #32'd27
+    SPLICE %w2030:wire(1), %w2580, #32'd28
+    SPLICE %w39939:wire(1), %w2580, #32'd29
+    SPLICE %w39938:wire(1), %w2580, #32'd30
+    SPLICE %w2341:wire(1), %w2580, #32'd31
+    LUT %w36550:wire(1), #64'h143e1400_3e3e3e00, %w1326, %w1071, %w1081, %w1054, %w1046, %w1062
+    LUT %w36589:wire(1), #4'd2, %w36550, %w40009
+    LUT %w36583:wire(1), #4'd8, %w39516, %w40056
+    LUT %w36586:wire(1), #16'h5444, %w40119, %w40113, %w40109, %w36834
+    LUT %w27278:wire(1), #32'haaeaaa2a, %w36586, %w1081, %w1046, %w1062, %w36583
+    LUT %w39731:wire(1), #32'h22202000, %w27278, %w36589, %w2684:?wire(1), %w9076, %w39716
+    STDCELL_INSTANCE %w2684:, %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w39731
+    STDCELL_INSTANCE %w2628:, %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w40074
+    LUT %w2019:wire(1), #4'd2, %w303, %w40084
+    STDCELL_INSTANCE %w1189:, %FDCE, #1'd0, %w1579, %w2628, #1'd0, %w2019
+    STDCELL_INSTANCE %w1038:, %FDCE, #1'd0, %w1579, %w453, #1'd0, %w1821
+    LUT %w39717:wire(1), #8'd39, %w36338, %w36716, %w39716
+    STDCELL_INSTANCE %w86:, %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w39717
+    STDCELL_INSTANCE %w2877:, %FDCE, #1'd0, %w1579, %w39716, #1'd0, %w39720
+    LUT %w39713:wire(1), #32'h88880880, %w1046, %w39720, %w1016, %w1081, %w39779
+    STDCELL_INSTANCE %w1125:wire(1), %FDCE, #1'd0, %w1579, %w39778, #1'd0, %w39713
+    LUT %w39709:wire(1), #64'h22222000_20000000, %w40009, %w2941:?wire(1), %w36830, %w40105, %w9076, %w39716
+    STDCELL_INSTANCE %w2941:, %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w39709
+    LUT %w39710:wire(1), #8'd174, %w9076, %w39716, %w1161
+    LUT %w39698:wire(1), #4'd2, %w1161, %w39998
+    STDCELL_INSTANCE %w309:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39698
+    LUT %w39697:wire(1), #4'd2, %w1161, %w39996
+    STDCELL_INSTANCE %w327:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39697
+    LUT %w39692:wire(1), #4'd2, %w1161, %w39997
+    STDCELL_INSTANCE %w123:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39692
+    LUT %w39691:wire(1), #4'd2, %w1161, %w1980
+    STDCELL_INSTANCE %w100:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39691
+    LUT %w39690:wire(1), #4'd2, %w1161, %w39985
+    STDCELL_INSTANCE %w0:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39690
+    LUT %w39689:wire(1), #4'd2, %w1161, %w39989
+    STDCELL_INSTANCE %w17:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39689
+    LUT %w39688:wire(1), #4'd2, %w1161, %w39988
+    STDCELL_INSTANCE %w35:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39688
+    LUT %w39686:wire(1), #4'd2, %w1161, %w40002
+    STDCELL_INSTANCE %w51:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39686
+    LUT %w39683:wire(1), #4'd2, %w1161, %w39981
+    STDCELL_INSTANCE %w70:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39683
+    LUT %w39682:wire(1), #4'd2, %w1161, %w1642
+    STDCELL_INSTANCE %w2692:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39682
+    LUT %w39680:wire(1), #4'd2, %w1161, %w39977
+    STDCELL_INSTANCE %w2354:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39680
+    LUT %w39675:wire(1), #4'd2, %w1161, %w39975
+    STDCELL_INSTANCE %w1308:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39675
+    LUT %w39677:wire(1), #4'd2, %w1161, %w39973
+    STDCELL_INSTANCE %w2227:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39677
+    LUT %w39678:wire(1), #4'd2, %w1161, %w39972
+    STDCELL_INSTANCE %w869:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39678
+    LUT %w39913:wire(1), #4'd2, %w1161, %w39970
+    STDCELL_INSTANCE %w1702:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39913
+    LUT %w39673:wire(1), #4'd2, %w1161, %w39969
+    STDCELL_INSTANCE %w1583:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39673
+    LUT %w39672:wire(1), #4'd2, %w1161, %w39971
+    STDCELL_INSTANCE %w2558:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39672
+    LUT %w39671:wire(1), #4'd2, %w1161, %w2465
+    STDCELL_INSTANCE %w2573:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w39671
+    LUT %w296:wire(1), #4'd2, %w1161, %w39961
+    STDCELL_INSTANCE %w108:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w296
+    LUT %w1367:wire(1), #4'd2, %w1161, %w39955
+    STDCELL_INSTANCE %w2036:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w1367
+    LUT %w20792:wire(1), #4'd2, %w1161, %w648
+    STDCELL_INSTANCE %w1225:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w20792
+    LUT %w20750:wire(1), #4'd2, %w1161, %w39951
+    STDCELL_INSTANCE %w1227:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w20750
+    LUT %w20789:wire(1), #4'd2, %w1161, %w39950
+    STDCELL_INSTANCE %w1228:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w20789
+    LUT %w20712:wire(1), #4'd2, %w1161, %w39949
+    STDCELL_INSTANCE %w1234:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w20712
+    LUT %w20780:wire(1), #4'd2, %w1161, %w39948
+    STDCELL_INSTANCE %w1236:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w20780
+    LUT %w20744:wire(1), #4'd2, %w1161, %w2130
+    STDCELL_INSTANCE %w1240:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w20744
+    LUT %w20777:wire(1), #4'd2, %w1161, %w39946
+    STDCELL_INSTANCE %w1248:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w20777
+    LUT %w20726:wire(1), #4'd2, %w1161, %w2030
+    STDCELL_INSTANCE %w1257:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w20726
+    LUT %w20774:wire(1), #4'd2, %w1161, %w39939
+    STDCELL_INSTANCE %w1265:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w20774
+    LUT %w20741:wire(1), #4'd2, %w1161, %w39938
+    STDCELL_INSTANCE %w1275:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w20741
+    LUT %w20771:wire(1), #4'd2, %w1161, %w2341
+    STDCELL_INSTANCE %w1283:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w20771
+    LUT %w36547:wire(1), #16'd150, %w36836, %w27278, %w36589, %w2684
+    LUT %w36544:wire(1), #4'd2, %w36810, %w36842
+    LUT %w36548:wire(1), #16'h6999, %w36830, %w40105, %w40009, %w2941
+    LUT %w36545:wire(1), #32'h01010111, %w40108, %w1824, %w36830, %w36544, %w36578
+    LUT %w20720:wire(1), #64'h55405500_55445504, %w36548, %w36547, %w36545, %w1125, %w36544, %w1161
+    STDCELL_INSTANCE %w1109:wire(1), %FDCE, #1'd0, %w1579, %w39710, #1'd0, %w20720
+    TRUNC %w39937:wire(1), %w10527:?wire(4)
+    SPLICE %w39936:wire(1), %w10527, #32'd1
+    SPLICE %w39935:wire(1), %w10527, #32'd2
+    SPLICE %w39934:wire(1), %w10527, #32'd3
+    LUT %w36542:wire(1), #4'd2, %w1326, %w36813
+    LUT %w36530:wire(1), #8'd2, %w891, %w1334:?wire(1), %w36542
+    LUT %w36536:wire(1), #8'd128, %w36530, %w36830, %w40110
+    LUT %w36532:wire(1), #64'h00880008_00800000, %w40110, %w40108, %w40109, %w40119, %w36530, %w40113
+    LUT %w36533:wire(1), #32'h57dfdfdf, %w2399:?wire(1), %w1096, %w36532, %w36954, %w36542
+    LUT %w36535:wire(1), #32'h80000000, %w36542, %w39716, %w36830, %w1096, %w39937
+    LUT %w36538:wire(1), #64'h00200022_20202222, %w36536, %w36815, %w1691:?wire(1), %w36578, %w36535, %w36533
+    LUT %w36539:wire(1), #64'hc3d7ebff_c084480c, %w36538, %w40061, %w40076, %w1024, %w1016, %w1032
+    LUT %w36541:wire(1), #4'd2, %w36539, %w36842
+    LUT %w20738:wire(1), #4'd14, %w36541, %w2154
+    LUT %w20768:wire(1), #16'hd555, %w1096, %w36542, %w36954, %w36842
+    STDCELL_INSTANCE %w2399:, %FDCE, #1'd0, %w1579, %w20768, #1'd0, %w20738
+    LUT %w39479:wire(1), #4'd2, %w36842, %w36954
+    LUT %w20765:wire(1), #32'heaaaaaaa, %w36830, %w1096, %w36542, %w39716, %w39479
+    LUT %w36529:wire(1), #16'h5515, %w1096, %w36840, %w36839, %w2154
+    LUT %w20723:wire(1), #8'd93, %w1127, %w39936, %w36529
+    STDCELL_INSTANCE %w1722:wire(1), %FDCE, #1'd0, %w1579, %w20765, #1'd0, %w20723
+    LUT %w20762:wire(1), #32'h7575ff75, %w1127, %w39935, %w1071, %w1081, %w36529
+    STDCELL_INSTANCE %w2138:wire(1), %FDCE, #1'd0, %w1579, %w20765, #1'd0, %w20762
+    LUT %w20735:wire(1), #16'hfddd, %w39934, %w36842, %w2154, %w1081
+    STDCELL_INSTANCE %w2402:wire(1), %FDCE, #1'd0, %w1579, %w20765, #1'd0, %w20735
+    LUT %w20759:wire(1), #32'haaaaaaea, %w1096, %w1326, %w36839, %w36840, %w36541
+    STDCELL_INSTANCE %w1886:wire(1), %FDCE, #1'd0, %w1579, %w20765, #1'd0, %w20759
+    STDCELL_INSTANCE %w1334:, %FDCE, #1'd0, %w1579, %w453, #1'd0, %w40129
+    LOAD %w944:wire(1), %r13  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114.23-115.23"]
+    LOAD %w943:wire(32), %r12
+    TRUNC %w665:wire(1), %w943
+    SPLICE %w39932:wire(1), %w943, #32'd1
+    SPLICE %w39931:wire(1), %w943, #32'd2
+    SPLICE %w2051:wire(1), %w943, #32'd3
+    SPLICE %w39925:wire(1), %w943, #32'd4
+    SPLICE %w39920:wire(1), %w943, #32'd5
+    SPLICE %w39922:wire(1), %w943, #32'd6
+    SPLICE %w2445:wire(1), %w943, #32'd7
+    SPLICE %w39919:wire(1), %w943, #32'd8
+    SPLICE %w1536:wire(1), %w943, #32'd9
+    SPLICE %w39918:wire(1), %w943, #32'd10
+    SPLICE %w39917:wire(1), %w943, #32'd11
+    SPLICE %w39916:wire(1), %w943, #32'd12
+    SPLICE %w39915:wire(1), %w943, #32'd13
+    SPLICE %w2015:wire(1), %w943, #32'd14
+    SPLICE %w39674:wire(1), %w943, #32'd15
+    SPLICE %w1832:wire(1), %w943, #32'd16
+    SPLICE %w39909:wire(1), %w943, #32'd17
+    SPLICE %w39907:wire(1), %w943, #32'd18
+    SPLICE %w528:wire(1), %w943, #32'd19
+    SPLICE %w39902:wire(1), %w943, #32'd20
+    SPLICE %w39901:wire(1), %w943, #32'd21
+    SPLICE %w39904:wire(1), %w943, #32'd22
+    SPLICE %w39900:wire(1), %w943, #32'd23
+    SPLICE %w39905:wire(1), %w943, #32'd24
+    SPLICE %w39897:wire(1), %w943, #32'd25
+    SPLICE %w39896:wire(1), %w943, #32'd26
+    SPLICE %w381:wire(1), %w943, #32'd27
+    SPLICE %w39892:wire(1), %w943, #32'd28
+    SPLICE %w39884:wire(1), %w943, #32'd29
+    SPLICE %w39893:wire(1), %w943, #32'd30
+    SPLICE %w39881:wire(1), %w943, #32'd31
+    LUT %w36527:wire(1), #64'heeece8e0_fefcf8f0, %w9076, %w40055, %w40056, %w37006, %w40109, %w40113
+    LUT %w20816:wire(1), #8'd174, %w36527, %w39716, %w944
+    LUT %w39546:wire(1), #4'd14, %w20816, %w36843
+    LUT %w20828:wire(1), #32'hb1f5a0e4, %w40088, %w40089, %w39905, %w36843, %w944
+    STDCELL_INSTANCE %w1400:wire(1), %FDCE, #1'd0, %w1579, %w39546, #1'd0, %w20828
+    LUT %w20793:wire(1), #64'hfbbf5115_eaae4004, %w40087, %w39897, %w40088, %w40089, %w36843, %w944
+    STDCELL_INSTANCE %w1381:wire(1), %FDCE, #1'd0, %w1579, %w39546, #1'd0, %w20793
+    LUT %w36526:wire(1), #32'h2228777d, %w40051, %w40089, %w40088, %w40087, %w36843
+    LUT %w20826:wire(1), #8'd177, %w39896, %w36526, %w944
+    STDCELL_INSTANCE %w1363:wire(1), %FDCE, #1'd0, %w1579, %w39546, #1'd0, %w20826
+    LUT %w20790:wire(1), #64'hbffb1551_aeea0440, %w40085, %w381, %w36845, %w40051, %w36843, %w944
+    STDCELL_INSTANCE %w1347:wire(1), %FDCE, #1'd0, %w1579, %w39546, #1'd0, %w20790
+    LUT %w36524:wire(1), #8'd89, %w40051, %w36845, %w40085
+    LUT %w20820:wire(1), #32'hb1f5a0e4, %w40053, %w36524, %w39892, %w36843, %w944
+    STDCELL_INSTANCE %w1344:wire(1), %FDCE, #1'd0, %w1579, %w39546, #1'd0, %w20820
+    LUT %w36523:wire(1), #16'd8, %w40113, %w40109, %w40119, %w40110
+    LUT %w20781:wire(1), #64'ha0e4e4e4_e4e4e4e4, %w36523, %w9076, %w37006, %w39884, %w36878, %w944
+    STDCELL_INSTANCE %w1346:wire(1), %FDCE, #1'd0, %w1579, %w39546, #1'd0, %w20781
+    LUT %w20818:wire(1), #8'd228, %w39893, %w40081, %w944
+    STDCELL_INSTANCE %w1348:wire(1), %FDCE, #1'd0, %w1579, %w39546, #1'd0, %w20818
+    LUT %w20778:wire(1), #8'd177, %w39881, %w36712, %w944
+    STDCELL_INSTANCE %w1349:wire(1), %FDCE, #1'd0, %w1579, %w39546, #1'd0, %w20778
+    TRUNC %w39885:wire(1), %w38001:?wire(24)
+    SPLICE %w39894:wire(1), %w38001, #32'd1
+    SPLICE %w39895:wire(1), %w38001, #32'd2
+    SPLICE %w39873:wire(1), %w38001, #32'd3
+    SPLICE %w39863:wire(1), %w38001, #32'd4
+    SPLICE %w39866:wire(1), %w38001, #32'd5
+    SPLICE %w39864:wire(1), %w38001, #32'd6
+    SPLICE %w39852:wire(1), %w38001, #32'd7
+    SPLICE %w39856:wire(1), %w38001, #32'd8
+    SPLICE %w39855:wire(1), %w38001, #32'd9
+    SPLICE %w39844:wire(1), %w38001, #32'd10
+    SPLICE %w39843:wire(1), %w38001, #32'd11
+    SPLICE %w39842:wire(1), %w38001, #32'd12
+    SPLICE %w39841:wire(1), %w38001, #32'd13
+    SPLICE %w2602:wire(1), %w38001, #32'd14
+    SPLICE %w39735:wire(1), %w38001, #32'd15
+    SPLICE %w2377:wire(1), %w38001, #32'd16
+    SPLICE %w2599:wire(1), %w38001, #32'd17
+    SPLICE %w39834:wire(1), %w38001, #32'd18
+    SPLICE %w39833:wire(1), %w38001, #32'd19
+    SPLICE %w39829:wire(1), %w38001, #32'd20
+    SPLICE %w39825:wire(1), %w38001, #32'd21
+    SPLICE %w39824:wire(1), %w38001, #32'd22
+    SPLICE %w1641:wire(1), %w38001, #32'd23
+    LUT %w20775:wire(1), #8'd216, %w39894, %w665, %w944
+    STDCELL_INSTANCE %w1947:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20775
+    LUT %w20814:wire(1), #8'd216, %w39895, %w39932, %w944
+    STDCELL_INSTANCE %w1982:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20814
+    LUT %w20772:wire(1), #8'd216, %w39873, %w39931, %w944
+    STDCELL_INSTANCE %w1939:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20772
+    LUT %w20812:wire(1), #8'd216, %w39863, %w2051, %w944
+    STDCELL_INSTANCE %w1924:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20812
+    LUT %w20769:wire(1), #8'd216, %w39866, %w39925, %w944
+    STDCELL_INSTANCE %w1921:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20769
+    LUT %w20810:wire(1), #8'd216, %w39864, %w39920, %w944
+    STDCELL_INSTANCE %w2308:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20810
+    LUT %w20766:wire(1), #8'd216, %w39852, %w39922, %w944
+    STDCELL_INSTANCE %w2306:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20766
+    LUT %w20808:wire(1), #8'd216, %w39856, %w2445, %w944
+    STDCELL_INSTANCE %w1496:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20808
+    LUT %w20763:wire(1), #8'd216, %w39855, %w39919, %w944
+    STDCELL_INSTANCE %w2091:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20763
+    LUT %w20806:wire(1), #8'd216, %w39844, %w1536, %w944
+    STDCELL_INSTANCE %w2295:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20806
+    LUT %w20760:wire(1), #8'd216, %w39843, %w39918, %w944
+    STDCELL_INSTANCE %w1532:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20760
+    LUT %w20804:wire(1), #8'd216, %w39842, %w39917, %w944
+    STDCELL_INSTANCE %w2289:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20804
+    LUT %w20757:wire(1), #8'd216, %w39841, %w39916, %w944
+    STDCELL_INSTANCE %w2294:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20757
+    LUT %w20827:wire(1), #8'd216, %w2602, %w39915, %w944
+    STDCELL_INSTANCE %w119:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20827
+    LUT %w20751:wire(1), #8'd216, %w39735, %w2015, %w944
+    STDCELL_INSTANCE %w2288:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20751
+    LUT %w20819:wire(1), #8'd216, %w2377, %w39674, %w944
+    STDCELL_INSTANCE %w2287:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20819
+    LUT %w20745:wire(1), #8'd216, %w2599, %w1832, %w944
+    STDCELL_INSTANCE %w135:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20745
+    LUT %w20815:wire(1), #8'd216, %w39834, %w39909, %w944
+    STDCELL_INSTANCE %w2284:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20815
+    LUT %w20742:wire(1), #8'd216, %w39833, %w39907, %w944
+    STDCELL_INSTANCE %w2279:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20742
+    LUT %w20811:wire(1), #8'd216, %w39829, %w528, %w944
+    STDCELL_INSTANCE %w187:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20811
+    LUT %w20739:wire(1), #8'd216, %w39825, %w39902, %w944
+    STDCELL_INSTANCE %w2230:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20739
+    LUT %w20807:wire(1), #8'd216, %w39824, %w39901, %w944
+    STDCELL_INSTANCE %w2264:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20807
+    LUT %w20736:wire(1), #8'd216, %w1641, %w39904, %w944
+    STDCELL_INSTANCE %w1692:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w20736
+    LUT %w39654:wire(1), #8'd228, %w39900, %w40089, %w944
+    STDCELL_INSTANCE %w2155:wire(1), %FDCE, #1'd0, %w1579, %w20816, #1'd0, %w39654
+    LUT %w20727:wire(1), #64'hf7b3d591_e6a2c480, %w39885, %w2377, %w39856, %w40089, %w40056, %w40055
+    LUT %w20817:wire(1), #16'hbbab, %w1016, %w40113, %w40109, %w1024
+    STDCELL_INSTANCE %w94:wire(1), %FDCE, #1'd0, %w1579, %w20817, #1'd0, %w20727
+    TRUNC %w39821:wire(1), %w37996:?wire(2)
+    SPLICE %w39822:wire(1), %w37996, #32'd1
+    STDCELL_INSTANCE %w892:wire(1), %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w39822
+    LUT %w36512:wire(1), #16'h88d8, %w1032, %w94, %w20727, %w20817
+    LUT %w36518:wire(1), #64'hc4ccc4cc_8088c4cc, %w1062, %w36512, %w1081, %w36548, %w36538, %w1046
+    LUT %w36517:wire(1), #4'd2, %w1032, %w1024
+    LUT %w36514:wire(1), #32'h088a0082, %w1024, %w1016, %w36712, %w40076, %w1032
+    LUT %w36515:wire(1), #32'h28828228, %w36712, %w36338, %w40076, %w86, %w36840
+    LUT %w36520:wire(1), #64'h00010101_01010101, %w2877, %w36517, %w36836, %w36583, %w36515, %w36514
+    LUT %w36521:wire(1), #64'hf700ff00_f500fd00, %w36520, %w36547, %w36518, %w1081, %w1046, %w1062
+    LUT %w20724:wire(1), #32'h5f1b4e0a, %w36583, %w36547, %w36521, %w1081, %w36842
+    STDCELL_INSTANCE %w2263:wire(1), %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w20724
+    TRUNC %w1755:wire(1), %w37990:?wire(3)
+    SPLICE %w39820:wire(1), %w37990, #32'd1
+    SPLICE %w626:wire(1), %w37990, #32'd2
+    STDCELL_INSTANCE %w1315:wire(1), %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w39820
+    STDCELL_INSTANCE %w2362:wire(1), %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w626
+    LUT %w20756:wire(1), #8'd174, %w36842, %w40009, %w36541
+    STDCELL_INSTANCE %w1850:wire(1), %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w20756
+    LUT %w36511:wire(1), #64'h55555555_55555554, %w40104, %w440, %w40097, %w487, %w40103, %w27270
+    LUT %w39545:wire(1), #16'h22a2, %w9076, %w36511, %w36842, %w39716
+    STDCELL_INSTANCE %w405:wire(1), %FDCE, #1'd0, %w1579, %w40074, #1'd0, %w39545
+    LUT %w39544:wire(1), #8'd162, %w36815, %w36842, %w39716
+    STDCELL_INSTANCE %w1728:wire(1), %FDCE, #1'd0, %w1579, %w40074, #1'd0, %w39544
+    LOAD %w939:wire(6), %r688  ["rf_ram.memory:0:0-0"]
+    LUT %w26983:wire(1), #8'd86, %w40059, %w40070, %w40090
+    LUT %w36254:wire(1), #32'hd9d951d9, %w1096, %w891, %w487, %w36842, %w40074
+    LUT %w36245:wire(1), #4'd2, %w40074, %w36842
+    LUT %w36236:wire(1), #16'h082a, %w40103, %w36812, %w40074, %w36842
+    LUT %w36242:wire(1), #64'hb3b3b3b3_b3b3f7b3, %w40104, %w440, %w40103, %w36812, %w36842, %w40074
+    LUT %w39537:wire(1), #32'hfffdfd55, %w36242, %w40097, %w40104, %w440, %w36245
+    LUT %w36233:wire(1), #32'h2002a88a, %w36812, %w40103, %w40104, %w40074, %w36842
+    LUT %w36248:wire(1), #16'hc96c, %w39537, %w36236, %w36233, %w36254
+    LUT %w39538:wire(1), #64'h21ff23ff_20ff22ff, %w40097, %w36248, %w36245, %w40104, %w36242, %w440
+    LUT %w36251:wire(1), #8'd150, %w39537, %w36236, %w36254
+    LUT %w36239:wire(1), #16'hb878, %w40104, %w36236, %w36245, %w440
+    LUT %w36230:wire(1), #32'hccc96ccc, %w39537, %w36236, %w36233, %w36239, %w36254
+    LUT %w39539:wire(1), #64'h8e0e8e8e_8e8e8f8e, %w36254, %w26983, %w36251, %w36230, %w39538, %w36248
+    LUT %w36371:wire(1), #4'd6, %w40059, %w40070
+    LUT %w26975:wire(1), #8'd150, %w39538, %w36254, %w26983
+    LUT %w8191:wire(1), #16'h6cc9, %w39538, %w36254, %w36251, %w26983
+    LUT %w26882:wire(1), #32'h59555565, %w39538, %w36254, %w36251, %w26983, %w36248
+    LUT %w39540:wire(1), #64'he8e8e8e0_f8e8e8e8, %w36371, %w26975, %w26983, %w26882, %w39539, %w8191
+    LUT %w17503:wire(1), #8'd105, %w39539, %w26983, %w36371
+    LUT %w36380:wire(1), #16'hc69c, %w39539, %w26983, %w26975, %w36371
+    LUT %w36406:wire(1), #32'h55596555, %w39539, %w26975, %w26983, %w36371, %w8191
+    LUT %w20821:wire(1), #64'he8e8e0e8_f8e8e8e8, %w40059, %w17503, %w40070, %w36406, %w39540, %w36380
+    LUT %w36509:wire(1), #4'd9, %w39540, %w40070
+    LUT %w36506:wire(1), #16'h69aa, %w40070, %w39540, %w40059, %w17503
+    LUT %w36508:wire(1), #32'ha69aaaaa, %w40070, %w39540, %w17503, %w40059, %w36380
+    LUT %w39543:wire(1), #64'h8f8e8e8e_8e8e8e0e, %w36509, %w40071, %w40059, %w36508, %w20821, %w36506
+    CONCAT %w39536:wire(6), %w39537, %w39538, %w39539, %w39540, %w20821, %w39543
+    LUT %w39535:wire(1), #8'd216, %w39821, %w1755, %w40074
+    LUT %w36227:wire(1), #16'h0777, %w40074, %w1728, %w2628, %w405
+    LUT %w36221:wire(1), #16'hc96c, %w20821, %w40071, %w36509, %w40059
+    LUT %w36224:wire(1), #4'd6, %w20821, %w40059
+    LUT %w39534:wire(1), #32'h00000280, %w36227, %w39543, %w36224, %w40071, %w36221
+    STDCELL_INSTANCE %w1773:wire(1), %RAM64X1D:?module("RAM64X1D"), %w1579, %w39536, %w39535, %w39534, %w939  ["rf_ram.memory:0:0-0"]
+    LUT %w36218:wire(1), #16'h1121, %w40071, %w39543, %w36221, %w36224
+    LUT %w39533:wire(1), #16'd130, %w36227, %w39543, %w40071, %w36218
+    STDCELL_INSTANCE %w2332:wire(1), %RAM64X1D, %w1579, %w39536, %w39535, %w39533, %w939  ["rf_ram.memory:0:0-0"]
+    LUT %w39532:wire(1), #32'd130, %w36224, %w36227, %w39543, %w40071, %w36221
+    STDCELL_INSTANCE %w2342:wire(1), %RAM64X1D, %w1579, %w39536, %w39535, %w39532, %w939  ["rf_ram.memory:0:0-0"]
+    LUT %w36215:wire(1), #64'h00001008_64445448, %w36508, %w40071, %w36509, %w40059, %w20821, %w36506
+    LUT %w36212:wire(1), #32'h00210028, %w39543, %w36215, %w40071, %w36221, %w36224
+    LUT %w39531:wire(1), #16'd40, %w36227, %w39543, %w40071, %w36212
+    STDCELL_INSTANCE %w1753:wire(1), %RAM64X1D, %w1579, %w39536, %w39535, %w39531, %w939  ["rf_ram.memory:0:0-0"]
+    LUT %w20829:wire(1), #32'h00008002, %w36227, %w36221, %w39543, %w40071, %w36224
+    STDCELL_INSTANCE %w1763:wire(1), %RAM64X1D, %w1579, %w39536, %w39535, %w20829, %w939  ["rf_ram.memory:0:0-0"]
+    LUT %w39528:wire(1), #16'd130, %w36227, %w39543, %w40071, %w36212
+    STDCELL_INSTANCE %w1500:wire(1), %RAM64X1D, %w1579, %w39536, %w39535, %w39528, %w939  ["rf_ram.memory:0:0-0"]
+    LUT %w39527:wire(1), #32'd8200, %w36227, %w36224, %w39543, %w40071, %w36221
+    STDCELL_INSTANCE %w1766:wire(1), %RAM64X1D, %w1579, %w39536, %w39535, %w39527, %w939  ["rf_ram.memory:0:0-0"]
+    LUT %w39526:wire(1), #4'd2, %w36227, %w36215
+    STDCELL_INSTANCE %w1723:wire(1), %RAM64X1D, %w1579, %w39536, %w39535, %w39526, %w939  ["rf_ram.memory:0:0-0"]
+    LUT %w39525:wire(1), #16'd40, %w36227, %w39543, %w40071, %w36218
+    STDCELL_INSTANCE %w1768:wire(1), %RAM64X1D, %w1579, %w39536, %w39535, %w39525, %w939  ["rf_ram.memory:0:0-0"]
+    LUT %w39524:wire(1), #8'd216, %w39822, %w39820, %w40074
+    STDCELL_INSTANCE %w1775:wire(1), %RAM64X1D, %w1579, %w39536, %w39524, %w39534, %w939  ["rf_ram.memory:0:0-0"]
+    STDCELL_INSTANCE %w2169:wire(1), %RAM64X1D, %w1579, %w39536, %w39524, %w39528, %w939  ["rf_ram.memory:0:0-0"]
+    STDCELL_INSTANCE %w2344:wire(1), %RAM64X1D, %w1579, %w39536, %w39524, %w39532, %w939  ["rf_ram.memory:0:0-0"]
+    STDCELL_INSTANCE %w1713:wire(1), %RAM64X1D, %w1579, %w39536, %w39524, %w39527, %w939  ["rf_ram.memory:0:0-0"]
+    STDCELL_INSTANCE %w1760:wire(1), %RAM64X1D, %w1579, %w39536, %w39524, %w39533, %w939  ["rf_ram.memory:0:0-0"]
+    STDCELL_INSTANCE %w1770:wire(1), %RAM64X1D, %w1579, %w39536, %w39524, %w20829, %w939  ["rf_ram.memory:0:0-0"]
+    STDCELL_INSTANCE %w1725:wire(1), %RAM64X1D, %w1579, %w39536, %w39524, %w39526, %w939  ["rf_ram.memory:0:0-0"]
+    STDCELL_INSTANCE %w1756:wire(1), %RAM64X1D, %w1579, %w39536, %w39524, %w39525, %w939  ["rf_ram.memory:0:0-0"]
+    STDCELL_INSTANCE %w1762:wire(1), %RAM64X1D, %w1579, %w39536, %w39524, %w39531, %w939  ["rf_ram.memory:0:0-0"]
+    LUT %w16948:wire(1), #16'he444, %w40093, %w36819, %w40069, %w40074
+    LUT %w35774:wire(1), #16'he444, %w40092, %w36819, %w40058, %w40074
+    LUT %w35803:wire(1), #64'h140e141e_141e143e, %w36828, %w36821, %w36825, %w35774, %w16948, %w36824
+    LUT %w7869:wire(1), #16'h9996, %w36827, %w35803, %w36828, %w40090
+    LUT %w35792:wire(1), #16'h6278, %w36824, %w16948, %w36821, %w35774
+    LUT %w7875:wire(1), #32'ha0aea8ae, %w36825, %w36828, %w16948, %w36824, %w36821
+    LUT %w35804:wire(1), #16'h6660, %w36827, %w35803, %w7875, %w35792
+    LUT %w35762:wire(1), #64'h9a599959_9a599955, %w36822, %w36821, %w36824, %w36825, %w36828, %w16948
+    LUT %w35756:wire(1), #32'h69656966, %w36822, %w36821, %w36825, %w36824, %w36828
+    LUT %w35759:wire(1), #32'h57155755, %w35803, %w36828, %w35756, %w40090, %w35762
+    LUT %w35771:wire(1), #32'h99990009, %w35762, %w35803, %w36827, %w35792, %w7875
+    LUT %w26303:wire(1), #32'hc6c6c69c, %w36827, %w35803, %w36828, %w35756, %w40090
+    LUT %w35805:wire(1), #16'h6656, %w35771, %w35759, %w35804, %w26303
+    LUT %w35802:wire(1), #32'h55569554, %w36828, %w35803, %w35756, %w40090, %w35762
+    LUT %w35807:wire(1), #64'h10911091_00a01091, %w35771, %w35759, %w40090, %w40070, %w35804, %w7869
+    LUT %w37986:wire(1), #16'he6e4, %w7869, %w35807, %w35802, %w35805
+    LUT %w28691:wire(1), #8'd69, %w35759, %w35771, %w35804
+    LUT %w7916:wire(1), #8'd105, %w28691, %w40070, %w40090
+    LUT %w35703:wire(1), #16'hc96c, %w40070, %w40090, %w7869, %w28691
+    LUT %w19278:wire(1), #64'hccdcc4cc_ce9cc68c, %w35805, %w40059, %w40070, %w7916, %w35703, %w37986
+    LUT %w7860:wire(1), #8'd66, %w7916, %w35703, %w40070
+    LUT %w35813:wire(1), #4'd9, %w37986, %w40070
+    LUT %w35812:wire(1), #16'hc69c, %w37986, %w40059, %w7916, %w40070
+    LUT %w35815:wire(1), #32'h11015111, %w40071, %w19278, %w35813, %w35812, %w7860
+    LUT %w8167:wire(1), #32'h666a6669, %w7860, %w35815, %w40071, %w19278, %w40059
+    LUT %w35827:wire(1), #16'h6656, %w19278, %w7860, %w35815, %w40071
+    LUT %w35831:wire(1), #64'ha6a6a666_a6a6a665, %w7860, %w35815, %w40071, %w40059, %w19278, %w35813
+    LUT %w8173:wire(1), #32'hf9fdfbff, %w1766, %w1763, %w35831, %w35827, %w8167
+    LUT %w7878:wire(1), #32'ha69aaaaa, %w35813, %w19278, %w40071, %w40059, %w35812
+    LUT %w35717:wire(1), #16'd130, %w40071, %w19278, %w40059, %w35813
+    LUT %w7896:wire(1), #32'h51515051, %w19278, %w7860, %w35717, %w35815, %w7878
+    LUT %w35705:wire(1), #64'h40204008_40200009, %w7860, %w35815, %w35813, %w40071, %w40059, %w19278
+    LUT %w26608:wire(1), #16'h0777, %w35705, %w1768, %w7896, %w1723
+    LUT %w17276:wire(1), #32'h7dfd7fff, %w1753, %w2332, %w8167, %w35827, %w35831
+    LUT %w17168:wire(1), #16'd2, %w35827, %w8167, %w35831, %w1773
+    LUT %w17165:wire(1), #16'd128, %w35831, %w8167, %w35827, %w2342
+    LUT %w8155:wire(1), #32'd128, %w8167, %w7896, %w35831, %w35827, %w1500
+    LUT %w39523:wire(1), #64'hffffffff_ffffff7f, %w8155, %w17165, %w17168, %w17276, %w26608, %w8173
+    STDCELL_INSTANCE %w1359:wire(1), %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w39523
+    LUT %w35669:wire(1), #32'hd7f7dfff, %w1756, %w2344, %w35827, %w35831, %w8167
+    LUT %w7601:wire(1), #64'h79f97dfd_7bfb7fff, %w1713, %w1770, %w1760, %w35831, %w35827, %w8167
+    LUT %w35698:wire(1), #32'd128, %w8167, %w7896, %w35831, %w35827, %w2169
+    LUT %w7872:wire(1), #16'd2, %w35827, %w8167, %w35831, %w1775
+    LUT %w35701:wire(1), #16'd8, %w35827, %w8167, %w35831, %w1762
+    LUT %w35704:wire(1), #4'd8, %w7896, %w1725
+    LUT %w39522:wire(1), #64'hffffffff_fffffff7, %w35704, %w35701, %w7872, %w35698, %w7601, %w35669
+    STDCELL_INSTANCE %w1366:wire(1), %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w39522
+    LUT %w39521:wire(1), #16'h44e4, %w303, %w40091, %w40075, %w40074
+    STDCELL_INSTANCE %w2384:wire(1), %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w39521
+    LUT %w39520:wire(1), #4'd8, %w2019, %w40074
+    STDCELL_INSTANCE %w2933:wire(1), %FDCE, #1'd0, %w1579, #1'd1, #1'd0, %w39520
+    LUT %w39519:wire(1), #32'hd8d8d850, %w1824, %w40108, %w39516, %w36830, %w9076
+    STDCELL_INSTANCE %w1364:wire(1), %FDCE, #1'd0, %w1579, %w39519, #1'd0, %w40055
+    LUT %w39517:wire(1), #32'hddd78882, %w39483, %w36881, %w36884, %w304, %w9076
+    STDCELL_INSTANCE %w292:wire(1), %FDCE, #1'd0, %w1579, %w39519, #1'd0, %w39517
+    STDCELL_INSTANCE %w1361:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w2453
+    STDCELL_INSTANCE %w2712:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40050
+    STDCELL_INSTANCE %w2710:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40049
+    STDCELL_INSTANCE %w1244:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40048
+    STDCELL_INSTANCE %w2699:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w404
+    STDCELL_INSTANCE %w2702:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40046
+    STDCELL_INSTANCE %w2704:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40044
+    STDCELL_INSTANCE %w2706:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40042
+    STDCELL_INSTANCE %w2709:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40041
+    STDCELL_INSTANCE %w2717:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40024
+    STDCELL_INSTANCE %w2725:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40036
+    STDCELL_INSTANCE %w2733:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40028
+    STDCELL_INSTANCE %w2741:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40037
+    STDCELL_INSTANCE %w2749:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40025
+    STDCELL_INSTANCE %w2757:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40029
+    STDCELL_INSTANCE %w2765:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40038
+    STDCELL_INSTANCE %w2773:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40027
+    STDCELL_INSTANCE %w2781:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40039
+    STDCELL_INSTANCE %w2789:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w11629
+    STDCELL_INSTANCE %w2797:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40021
+    STDCELL_INSTANCE %w2805:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40018
+    STDCELL_INSTANCE %w2813:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w11631
+    STDCELL_INSTANCE %w2821:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40015
+    STDCELL_INSTANCE %w2829:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40014
+    STDCELL_INSTANCE %w2837:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w2077
+    STDCELL_INSTANCE %w2845:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w406
+    STDCELL_INSTANCE %w2853:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40011
+    STDCELL_INSTANCE %w2861:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40010
+    STDCELL_INSTANCE %w2869:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w40013
+    LUT %w39482:wire(1), #64'hddd78882_88828882, %w40013, %w1038, %w36881, %w36884, %w304, %w9076
+    STDCELL_INSTANCE %w305:wire(1), %FDCE, #1'd0, %w1579, %w39516, #1'd0, %w39482
+    LUT %w39481:wire(1), #4'd14, %w36954, %w39473
+    LUT %w39480:wire(1), #8'd84, %w1127, %w36804, %w39473
+    STDCELL_INSTANCE %w1127:, %FDCE, #1'd0, %w1579, %w39481, #1'd0, %w39480
+    STDCELL_INSTANCE %w2135:wire(1), %FDCE, #1'd0, %w1579, %w39479, #1'd0, %w1691
+    LUT %w39477:wire(1), #16'heaaa, %w2135, %w36842, %w36810, %w36541
+    LUT %w39478:wire(1), #8'd254, %w36536, %w39479, %w36810
+    STDCELL_INSTANCE %w1691:, %FDCE, #1'd0, %w1579, %w39478, #1'd0, %w39477
+    LUT %w39475:wire(1), #64'd128, %w36539, %w1161, %w891, %w36542, %w36523, %w1334
+    LUT %w39476:wire(1), #32'haaaaeaaa, %w891, %w1334, %w36542, %w36523, %w1161
+    STDCELL_INSTANCE %w2149:wire(1), %FDCE, #1'd0, %w1579, %w39476, #1'd0, %w39475
+    LOAD %w938:wire(1), %r2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:90:22-42"]
+    LUT %w39474:wire(1), #8'd128, %w1691, %w2149, %w938
+    STDCELL_INSTANCE %w1705:wire(1), %FDCE, #1'd0, %w1579, %w453, #1'd0, %w39474
+    LUT %w39472:wire(1), #16'd8, %w1161, %w1705, %w39474, %w453
+    STDCELL_INSTANCE %w2154:, %FDCE, #1'd0, %w1579, %w39473, #1'd0, %w39472
+    STDCELL_INSTANCE %w2925:wire(1), %FDRE, #1'd0, %w1579, #1'd1, %w1161, %w39471
+    STDCELL_INSTANCE %w2668:wire(1), %FDRE, #1'd0, %w1579, #1'd1, %w1161, %w2925
+    LUT %w35662:wire(1), #64'ha200a200_a280a200, %w39716, %w1118, %w27483, %w36878, %w1032, %w37006
+    LUT %w35663:wire(1), #16'h0ddd, %w36517, %w1062, %w36801, %w1081
+    LUT %w35665:wire(1), #16'h1011, %w27483, %w35663, %w35662, %w944
+    LUT %w39470:wire(1), #16'hdfdd, %w40110, %w36954, %w2668, %w35665
+    STDCELL_INSTANCE %w1162:wire(1), %FDRE, #1'd0, %w1579, #1'd1, %w1161, %w39470
+    STDCELL_INSTANCE %w1171:wire(1), %FDRE, #1'd0, %w1579, #1'd1, %w1161, %w40108
+    STDCELL_INSTANCE %w1179:wire(1), %FDRE, #1'd0, %w1579, #1'd1, %w1161, %w1824
+    STDCELL_INSTANCE %w1006:wire(1), %FDRE, #1'd0, %w1579, #1'd1, %w1161, %w40105
+    LUT %w35660:wire(1), #4'd2, %w39471, %w35665
+    LUT %w39466:wire(1), #4'd2, %w40074, %w35660
+    STDCELL_INSTANCE %w2893:wire(1), %FDRE, #1'd0, %w1579, #1'd1, %w1161, %w39466
+    LUT %w39465:wire(1), #16'h06ff, %w35665, %w39471, %w40074, %w40071
+    STDCELL_INSTANCE %w2636:wire(1), %FDRE, #1'd0, %w1579, #1'd1, %w1161, %w39465
+    LUT %w39464:wire(1), #16'h2888, %w40074, %w40071, %w40059, %w35660
+    STDCELL_INSTANCE %w2644:wire(1), %FDRE, #1'd0, %w1579, #1'd1, %w1161, %w39464
+    LUT %w39463:wire(1), #32'h28888888, %w40074, %w40071, %w40059, %w40070, %w35660
+    STDCELL_INSTANCE %w2652:wire(1), %FDRE, #1'd0, %w1579, #1'd1, %w1161, %w39463
+    LUT %w39462:wire(1), #64'h28888888_88888888, %w40074, %w40071, %w40059, %w40070, %w40090, %w35660
+    STDCELL_INSTANCE %w2660:wire(1), %FDRE, #1'd0, %w1579, #1'd1, %w1161, %w39462
+    STDCELL_INSTANCE %w1116:wire(1), %FDCE, #1'd0, %w1579, %w39481, #1'd0, %w39710
+    CONCAT %w39450:wire(5), %w1081, %w1071, %w1062, %w1054, %w1046
+    STORE %w39450, %r674
+    CONCAT %w39446:wire(3), %w1032, %w1024, %w1016
+    STORE %w39446, %r16
+    STORE %w1096, %r675
+    CONCAT %w39442:, %w1153, %w1144, %w1136
+    STORE %w39442, %r681
+    CONCAT %w39437:, %w1006, %w1179, %w1171, %w1162
+    STORE %w39437, %r686
+    STORE %w2154, %r610
+    STORE %w1118, %r680
+    STORE %w1127, %r687
+    STORE %w1183, %r669
+    CONCAT %w39431:, %w1457, %w1324, %w1465, %w1526, %w1719
+    STORE %w39431, %r589
+    CONCAT %w39425:, %w2438, %w2437, %w1716, %w1501, %w1217
+    STORE %w39425, %r555
+    STORE %w2628, %r693
+    STORE %w303, %r690
+    CONCAT %w39422:, %w1366, %w1359
+    STORE %w39422, %r689
+    STORE %w1189, %r704
+    CONCAT %w39413:, %w1349, %w1348, %w1346, %w1344, %w1347, %w1363, %w1381, %w1400
+    STORE %w39413, %r658
+    STORE %w304, %r667
+    CONCAT %w39410:, %w2933, %w2384
+    STORE %w39410, %r703
+    CONCAT %w39404:, %w2660, %w2652, %w2644, %w2636, %w2893
+    STORE %w39404, %r692
+    CONCAT %w39393:, %w1459, %w1441, %w1424, %w1403, %w1383, %w1365, %w1209, %w1201, %w1192
+    STORE %w39393, %r670
+    STORE %w1326, %r500
+    STORE %w891, %r677
+    CONCAT %w20094:wire(32), %w305, %w2869, %w2861, %w2853, %w2845, %w2837, %w2829, %w2821, %w2813, %w2805, %w2797, %w2789, %w2781, %w2773, %w2765, %w2757, %w2749, %w2741, %w2733, %w2725, %w2717, %w2709, %w2706, %w2704, %w2702, %w2699, %w1244, %w2710, %w2712, %w1361, %w292, %w1364
+    STORE %w20094, %r14
+    STORE %w86, %r640
+    STORE %w1038, %r529
+    STORE %w2877, %r638
+    STORE %w2885, %r348
+    STORE %w1467, %r671
+    CONCAT %w38894:, %w1663, %w2270, %w2206, %w1520, %w1503, %w1484
+    STORE %w38894, %r672
+    STORE %w2684, %r652
+    CONCAT %w19525:wire(32), %w1109, %w1283, %w1275, %w1265, %w1257, %w1248, %w1240, %w1236, %w1234, %w1228, %w1227, %w1225, %w2036, %w108, %w2573, %w2558, %w1583, %w1702, %w869, %w2227, %w1308, %w2354, %w2692, %w70, %w51, %w35, %w17, %w0, %w100, %w123, %w327, %w309
+    STORE %w19525, %r3
+    STORE %w1125, %r502
+    STORE %w2941, %r649
+    STORE %w2399, %r623
+    CONCAT %w10527:, %w1886, %w2402, %w2138, %w1722
+    STORE %w10527, %r624
+    STORE %w1334, %r676
+    STORE %w1691, %r620
+    CONCAT %w38001:, %w2155, %w1692, %w2264, %w2230, %w187, %w2279, %w2284, %w135, %w2287, %w2288, %w119, %w2294, %w2289, %w1532, %w2295, %w2091, %w1496, %w2306, %w2308, %w1921, %w1924, %w1939, %w1982, %w1947
+    STORE %w38001, %r659
+    STORE %w94, %r630
+    CONCAT %w37996:, %w2263, %w892
+    STORE %w37996, %r695
+    CONCAT %w37990:, %w1850, %w2362, %w1315
+    STORE %w37990, %r696
+    STORE %w405, %r697
+    STORE %w1728, %r698
+    LUT %w37989:wire(1), #8'd81, %w19278, %w7860, %w35815
+    LUT %w37983:wire(1), #4'd1, %w36827, %w35803
+    LUT %w37903:wire(1), #16'hbbab, %w36824, %w36822, %w36821, %w36825
+    CONCAT %w37762:wire(32), #26'd0, %w37903, %w37983, %w28691, %w37986, %w19278, %w37989
+    STORE %w37762, %r688
+    STORE %w2135, %r621
+    STORE %w2149, %r622
+    STORE %w1705, %r626
+    STORE %w2925, %r705
+    STORE %w2668, %r691
+    STORE %w1116, %r682
+    CONCAT %w37425:wire(32), %w39413, %w38001
+    STORE %w37425, %r8
+    STORE #1'd0, %r19
+    LUT %w37422:wire(1), #32'd2, %w39716, %w36803, %w1062, %w1081, %w1118
+    STORE %w37422, %r11
+    STORE %w1071, %r10
+    SPLICE %w39770:wire(30), %w2340, #32'd2
+    CONCAT %w37007:wire(32), %w39770, #2'd0
+    STORE %w37007, %r7
+    LUT %w37010:wire(1), #4'd1, %w40056, %w40055
+    LUT %w9147:wire(1), #16'hbbba, %w40056, %w1016, %w40055, %w1024
+    LUT %w36995:wire(1), #8'd174, %w40056, %w40055, %w1024
+    LUT %w36798:wire(1), #16'heeea, %w40056, %w1016, %w40055, %w1024
+    CONCAT %w36972:wire(4), %w36798, %w36995, %w9147, %w37010
+    STORE %w36972, %r9
+    STORE %w37425, %r15
+    LUT %w27541:wire(1), #4'd2, %w1161, %w1116
+    STORE %w27541, %r4
+  }
+}
