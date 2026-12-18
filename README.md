@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `3893e4d` — [DSL] IR pattern parsing at `2026-12-18T06:16:55Z`.
+Latest run: `2b805a1` — AIG refactor (#20) at `2026-12-18T06:55:05Z`.
 
 ## Cell Count
 

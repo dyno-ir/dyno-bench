@@ -59,7 +59,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r1585:register(32, "core_i.pc_ex", "core_i.cs_registers_i.pc_ex_i", "core_i.id_stage_i.pc_ex_o", array(logic[#32'd32]))
   REGISTER_DEF %r1584:register(1, "core_i.alu_en_ex", "core_i.ex_stage_i.alu_en_i", "core_i.ex_stage_i.alu_i.enable_i", "core_i.id_stage_i.alu_en_ex_o", type.base(logic))
   REGISTER_DEF %r1565:register(7, "core_i.alu_operator_ex", "core_i.ex_stage_i.alu_operator_i", "core_i.ex_stage_i.alu_i.operator_i", "core_i.id_stage_i.alu_operator_ex_o",
-    %0:enum(logic[#32'd7],
+    enum(logic[#32'd7],
       "ALU_ADD": #7'd24,
       "ALU_SUB": #7'd25,
       "ALU_ADDU": #7'd26,
@@ -129,7 +129,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r1454:register(1, "core_i.alu_is_subrot_ex", "core_i.ex_stage_i.alu_is_subrot_i", "core_i.ex_stage_i.alu_i.is_subrot_i", "core_i.id_stage_i.alu_is_subrot_ex_o", type.base(logic))
   REGISTER_DEF %r1399:register(2, "core_i.alu_clpx_shift_ex", "core_i.ex_stage_i.alu_clpx_shift_i", "core_i.ex_stage_i.alu_i.clpx_shift_i", "core_i.id_stage_i.alu_clpx_shift_ex_o", array(logic[#32'd2]))
   REGISTER_DEF %r1397:register(3, "core_i.mult_operator_ex", "core_i.ex_stage_i.mult_operator_i", "core_i.ex_stage_i.mult_i.operator_i", "core_i.id_stage_i.mult_operator_ex_o",
-    %1:enum(logic[#32'd3],
+    enum(logic[#32'd3],
       "MUL_MAC32": #3'd0,
       "MUL_MSU32": #3'd1,
       "MUL_I": #3'd2,
@@ -158,7 +158,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r1258:register(32, "core_i.regfile_alu_wdata_fw", "core_i.ex_stage_i.regfile_alu_wdata_fw_o", "core_i.id_stage_i.regfile_alu_wdata_fw_i", "core_i.id_stage_i.register_file_i.wdata_b_i", array(logic[#32'd32]))
   REGISTER_DEF %r1257:register(1, "core_i.csr_access_ex", "core_i.ex_stage_i.csr_access_i", "core_i.id_stage_i.csr_access_ex_o", type.base(logic))
   REGISTER_DEF %r1256:register(2, "core_i.csr_op_ex", "core_i.csr_op", "core_i.cs_registers_i.csr_op_i", "core_i.id_stage_i.csr_op_ex_o",
-    %2:enum(logic[#32'd2],
+    enum(logic[#32'd2],
       "CSR_OP_READ": #2'd0,
       "CSR_OP_WRITE": #2'd1,
       "CSR_OP_SET": #2'd2,
@@ -167,7 +167,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r1252:register(24, "core_i.mtvec", "core_i.cs_registers_i.mtvec_o", "core_i.cs_registers_i.mtvec_q", "core_i.if_stage_i.m_trap_base_addr_i", "core_i.if_stage_i.trap_base_addr", array(logic[#32'd24]))
   REGISTER_DEF %r1239:register(2, "core_i.mtvec_mode", "core_i.cs_registers_i.mtvec_mode_o", "core_i.cs_registers_i.mtvec_mode_q", array(logic[#32'd2]))
   REGISTER_DEF %r1234:register(12, "core_i.csr_addr_int", "core_i.csr_addr", "core_i.cs_registers_i.csr_addr_i",
-    %3:enum(logic[#32'd12],
+    enum(logic[#32'd12],
       "CSR_USTATUS": #12'd0,
       "CSR_FFLAGS": #12'd1,
       "CSR_FRM": #12'd2,
@@ -444,7 +444,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r1703:register(32, "core_i.cs_registers_i.mepc_n", array(logic[#32'd32]))
   REGISTER_DEF %r1704:register(32, "core_i.cs_registers_i.tmatch_control_rdata", array(logic[#32'd32]))
   REGISTER_DEF %r1705:register(32, "core_i.cs_registers_i.dcsr_q",
-    %4:struct(
+    struct(
       "xdebugver": logic[#32'd28+:#32'd4],
       "zero2": logic[#32'd16+:#32'd12],
       "ebreakm": logic,
@@ -459,14 +459,31 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
       "mprven": logic,
       "nmip": logic,
       "step": logic,
-      "prv": %5:enum(logic[#32'd2],
+      "prv": %0:enum(logic[#32'd2],
         "PRIV_LVL_M": #2'd3,
         "PRIV_LVL_H": #2'd2,
         "PRIV_LVL_S": #2'd1,
         "PRIV_LVL_U": #2'd0
       )
     ))
-  REGISTER_DEF %r1706:register(32, "core_i.cs_registers_i.dcsr_n", %4)
+  REGISTER_DEF %r1706:register(32, "core_i.cs_registers_i.dcsr_n",
+    struct(
+      "xdebugver": logic[#32'd28+:#32'd4],
+      "zero2": logic[#32'd16+:#32'd12],
+      "ebreakm": logic,
+      "zero1": logic,
+      "ebreaks": logic,
+      "ebreaku": logic,
+      "stepie": logic,
+      "stopcount": logic,
+      "stoptime": logic,
+      "cause": logic[#32'd6+:#32'd3],
+      "zero0": logic,
+      "mprven": logic,
+      "nmip": logic,
+      "step": logic,
+      "prv": %0
+    ))
   REGISTER_DEF %r1707:register(32, "core_i.cs_registers_i.depc_n", array(logic[#32'd32]))
   REGISTER_DEF %r1708:register(32, "core_i.cs_registers_i.dscratch0_q", array(logic[#32'd32]))
   REGISTER_DEF %r1709:register(32, "core_i.cs_registers_i.dscratch0_n", array(logic[#32'd32]))
@@ -476,15 +493,23 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r1713:register(32, "core_i.cs_registers_i.mscratch_n", array(logic[#32'd32]))
   REGISTER_DEF %r1714:register(32, "core_i.cs_registers_i.exception_pc", array(logic[#32'd32]))
   REGISTER_DEF %r1715:register(7, "core_i.cs_registers_i.mstatus_q",
-    %6:struct(
+    struct(
       "uie": logic,
       "mie": logic,
       "upie": logic,
       "mpie": logic,
-      "mpp": %5,
+      "mpp": %0,
       "mprv": logic
     ))
-  REGISTER_DEF %r1716:register(7, "core_i.cs_registers_i.mstatus_n", %6)
+  REGISTER_DEF %r1716:register(7, "core_i.cs_registers_i.mstatus_n",
+    struct(
+      "uie": logic,
+      "mie": logic,
+      "upie": logic,
+      "mpie": logic,
+      "mpp": %0,
+      "mprv": logic
+    ))
   REGISTER_DEF %r1717:register(6, "core_i.cs_registers_i.mcause_q", array(logic[#32'd6]))
   REGISTER_DEF %r1718:register(6, "core_i.cs_registers_i.mcause_n", array(logic[#32'd6]))
   REGISTER_DEF %r1719:register(24, "core_i.cs_registers_i.mtvec_n", array(logic[#32'd24]))
@@ -494,7 +519,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r1723:register(32, "core_i.cs_registers_i.csr_mie_wdata", array(logic[#32'd32]))
   REGISTER_DEF %r1724:register(1, "core_i.cs_registers_i.csr_mie_we", type.base(logic))
   REGISTER_DEF %r1725:register(1, "core_i.cs_registers_i.is_irq", type.base(logic))
-  REGISTER_DEF %r1726:register(2, "core_i.cs_registers_i.priv_lvl_n", %5)
+  REGISTER_DEF %r1726:register(2, "core_i.cs_registers_i.priv_lvl_n", %0)
   REGISTER_DEF %r1728:register(2048, "core_i.cs_registers_i.mhpmcounter_q", array(logic[#32'd64][#32'd32]))
   REGISTER_DEF %r1729:register(1024, "core_i.cs_registers_i.mhpmevent_q", array(logic[#32'd32][#32'd32]))
   REGISTER_DEF %r1730:register(1024, "core_i.cs_registers_i.mhpmevent_n", array(logic[#32'd32][#32'd32]))
@@ -560,14 +585,21 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r1803:register(1, "core_i.ex_stage_i.mult_i.mulh_save", type.base(logic))
   REGISTER_DEF %r1804:register(1, "core_i.ex_stage_i.mult_i.mulh_clearcarry", type.base(logic))
   REGISTER_DEF %r1805:register(3, "core_i.ex_stage_i.mult_i.mulh_CS",
-    %7:enum(logic[#32'd3],
+    enum(logic[#32'd3],
       "IDLE_MULT": #3'd0,
       "STEP0": #3'd1,
       "STEP1": #3'd2,
       "STEP2": #3'd3,
       "FINISH": #3'd4
     ))
-  REGISTER_DEF %r1806:register(3, "core_i.ex_stage_i.mult_i.mulh_NS", %7)
+  REGISTER_DEF %r1806:register(3, "core_i.ex_stage_i.mult_i.mulh_NS",
+    enum(logic[#32'd3],
+      "IDLE_MULT": #3'd0,
+      "STEP0": #3'd1,
+      "STEP1": #3'd2,
+      "STEP2": #3'd3,
+      "FINISH": #3'd4
+    ))
   REGISTER_DEF %r1807:register(32, "core_i.ex_stage_i.mult_i.int_op_a_msu", array(logic[#32'd32]))
   REGISTER_DEF %r1808:register(32, "core_i.ex_stage_i.mult_i.int_op_b_msu", array(logic[#32'd32]))
   REGISTER_DEF %r1809:register(32, "core_i.ex_stage_i.mult_i.int_result", array(logic[#32'd32]))
@@ -676,12 +708,17 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r1923:register(1, "core_i.ex_stage_i.alu_i.alu_div_i.PmSel_S", type.base(logic))
   REGISTER_DEF %r1924:register(1, "core_i.ex_stage_i.alu_i.alu_div_i.LoadEn_S", type.base(logic))
   REGISTER_DEF %r1925:register(2, "core_i.ex_stage_i.alu_i.alu_div_i.State_SN",
-    %8:enum(logic[#32'd2],
+    enum(logic[#32'd2],
       "IDLE": #2'd0,
       "DIVIDE": #2'd1,
       "FINISH": #2'd2
     ))
-  REGISTER_DEF %r1926:register(2, "core_i.ex_stage_i.alu_i.alu_div_i.State_SP", %8)
+  REGISTER_DEF %r1926:register(2, "core_i.ex_stage_i.alu_i.alu_div_i.State_SP",
+    enum(logic[#32'd2],
+      "IDLE": #2'd0,
+      "DIVIDE": #2'd1,
+      "FINISH": #2'd2
+    ))
   REGISTER_DEF %r1928:register(32, "core_i.ex_stage_i.alu_i.ff_one_i.sel_nodes", array(logic[#32'd32]))
   REGISTER_DEF %r1929:register(160, "core_i.ex_stage_i.alu_i.ff_one_i.index_nodes", array(logic[#32'd5][#32'd32]))
   REGISTER_DEF %r1930:register(32, "core_i.ex_stage_i.alu_i.popcnt_i.cnt_l1", array(logic[#32'd2][#32'd16]))
@@ -735,14 +772,82 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r1990:register(32, "core_i.id_stage_i.regfile_data_rb_id", "core_i.id_stage_i.register_file_i.rdata_b_o", array(logic[#32'd32]))
   REGISTER_DEF %r1991:register(32, "core_i.id_stage_i.regfile_data_rc_id", "core_i.id_stage_i.register_file_i.rdata_c_o", array(logic[#32'd32]))
   REGISTER_DEF %r1992:register(1, "core_i.id_stage_i.alu_en", "core_i.id_stage_i.decoder_i.alu_en_o", type.base(logic))
-  REGISTER_DEF %r1993:register(7, "core_i.id_stage_i.alu_operator", "core_i.id_stage_i.decoder_i.alu_operator_o", %0)
+  REGISTER_DEF %r1993:register(7, "core_i.id_stage_i.alu_operator", "core_i.id_stage_i.decoder_i.alu_operator_o",
+    enum(logic[#32'd7],
+      "ALU_ADD": #7'd24,
+      "ALU_SUB": #7'd25,
+      "ALU_ADDU": #7'd26,
+      "ALU_SUBU": #7'd27,
+      "ALU_ADDR": #7'd28,
+      "ALU_SUBR": #7'd29,
+      "ALU_ADDUR": #7'd30,
+      "ALU_SUBUR": #7'd31,
+      "ALU_XOR": #7'd47,
+      "ALU_OR": #7'd46,
+      "ALU_AND": #7'd21,
+      "ALU_SRA": #7'd36,
+      "ALU_SRL": #7'd37,
+      "ALU_ROR": #7'd38,
+      "ALU_SLL": #7'd39,
+      "ALU_BEXT": #7'd40,
+      "ALU_BEXTU": #7'd41,
+      "ALU_BINS": #7'd42,
+      "ALU_BCLR": #7'd43,
+      "ALU_BSET": #7'd44,
+      "ALU_BREV": #7'd73,
+      "ALU_FF1": #7'd54,
+      "ALU_FL1": #7'd55,
+      "ALU_CNT": #7'd52,
+      "ALU_CLB": #7'd53,
+      "ALU_EXTS": #7'd62,
+      "ALU_EXT": #7'd63,
+      "ALU_LTS": #7'd0,
+      "ALU_LTU": #7'd1,
+      "ALU_LES": #7'd4,
+      "ALU_LEU": #7'd5,
+      "ALU_GTS": #7'd8,
+      "ALU_GTU": #7'd9,
+      "ALU_GES": #7'd10,
+      "ALU_GEU": #7'd11,
+      "ALU_EQ": #7'd12,
+      "ALU_NE": #7'd13,
+      "ALU_SLTS": #7'd2,
+      "ALU_SLTU": #7'd3,
+      "ALU_SLETS": #7'd6,
+      "ALU_SLETU": #7'd7,
+      "ALU_ABS": #7'd20,
+      "ALU_CLIP": #7'd22,
+      "ALU_CLIPU": #7'd23,
+      "ALU_INS": #7'd45,
+      "ALU_MIN": #7'd16,
+      "ALU_MINU": #7'd17,
+      "ALU_MAX": #7'd18,
+      "ALU_MAXU": #7'd19,
+      "ALU_DIVU": #7'd48,
+      "ALU_DIV": #7'd49,
+      "ALU_REMU": #7'd50,
+      "ALU_REM": #7'd51,
+      "ALU_SHUF": #7'd58,
+      "ALU_SHUF2": #7'd59,
+      "ALU_PCKLO": #7'd56,
+      "ALU_PCKHI": #7'd57
+    ))
   REGISTER_DEF %r1994:register(3, "core_i.id_stage_i.alu_op_a_mux_sel", "core_i.id_stage_i.decoder_i.alu_op_a_mux_sel_o", array(logic[#32'd3]))
   REGISTER_DEF %r1995:register(3, "core_i.id_stage_i.alu_op_b_mux_sel", "core_i.id_stage_i.decoder_i.alu_op_b_mux_sel_o", array(logic[#32'd3]))
   REGISTER_DEF %r1996:register(2, "core_i.id_stage_i.alu_op_c_mux_sel", "core_i.id_stage_i.decoder_i.alu_op_c_mux_sel_o", array(logic[#32'd2]))
   REGISTER_DEF %r1998:register(1, "core_i.id_stage_i.imm_a_mux_sel", "core_i.id_stage_i.decoder_i.imm_a_mux_sel_o", array(logic[#32'd1]))
   REGISTER_DEF %r1999:register(4, "core_i.id_stage_i.imm_b_mux_sel", "core_i.id_stage_i.decoder_i.imm_b_mux_sel_o", array(logic[#32'd4]))
   REGISTER_DEF %r2000:register(2, "core_i.id_stage_i.ctrl_transfer_target_mux_sel", "core_i.id_stage_i.decoder_i.ctrl_transfer_target_mux_sel_o", array(logic[#32'd2]))
-  REGISTER_DEF %r2001:register(3, "core_i.id_stage_i.mult_operator", "core_i.id_stage_i.decoder_i.mult_operator_o", %1)
+  REGISTER_DEF %r2001:register(3, "core_i.id_stage_i.mult_operator", "core_i.id_stage_i.decoder_i.mult_operator_o",
+    enum(logic[#32'd3],
+      "MUL_MAC32": #3'd0,
+      "MUL_MSU32": #3'd1,
+      "MUL_I": #3'd2,
+      "MUL_IR": #3'd3,
+      "MUL_DOT8": #3'd4,
+      "MUL_DOT16": #3'd5,
+      "MUL_H": #3'd6
+    ))
   REGISTER_DEF %r2003:register(1, "core_i.id_stage_i.mult_int_en", "core_i.id_stage_i.decoder_i.mult_int_en_o", "core_i.id_stage_i.mult_en", type.base(logic))
   REGISTER_DEF %r2005:register(2, "core_i.id_stage_i.mult_signed_mode", "core_i.id_stage_i.decoder_i.mult_signed_mode_o", array(logic[#32'd2]))
   REGISTER_DEF %r2016:register(1, "core_i.id_stage_i.regfile_we_id", "core_i.id_stage_i.decoder_i.regfile_mem_we_o", type.base(logic))
@@ -751,7 +856,13 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r2020:register(2, "core_i.id_stage_i.data_sign_ext_id", "core_i.id_stage_i.decoder_i.data_sign_extension_o", array(logic[#32'd2]))
   REGISTER_DEF %r2022:register(1, "core_i.id_stage_i.data_req_id", "core_i.id_stage_i.decoder_i.data_req_o", type.base(logic))
   REGISTER_DEF %r2030:register(1, "core_i.id_stage_i.csr_access", "core_i.id_stage_i.decoder_i.csr_access_o", type.base(logic))
-  REGISTER_DEF %r2031:register(2, "core_i.id_stage_i.csr_op", "core_i.id_stage_i.decoder_i.csr_op_o", %2)
+  REGISTER_DEF %r2031:register(2, "core_i.id_stage_i.csr_op", "core_i.id_stage_i.decoder_i.csr_op_o",
+    enum(logic[#32'd2],
+      "CSR_OP_READ": #2'd0,
+      "CSR_OP_WRITE": #2'd1,
+      "CSR_OP_SET": #2'd2,
+      "CSR_OP_CLEAR": #2'd3
+    ))
   REGISTER_DEF %r2032:register(1, "core_i.id_stage_i.csr_status", "core_i.id_stage_i.controller_i.csr_status_i", "core_i.id_stage_i.decoder_i.csr_status_o", type.base(logic))
   REGISTER_DEF %r2034:register(2, "core_i.id_stage_i.operand_a_fw_mux_sel", "core_i.id_stage_i.controller_i.operand_a_fw_mux_sel_o", array(logic[#32'd2]))
   REGISTER_DEF %r2035:register(2, "core_i.id_stage_i.operand_b_fw_mux_sel", "core_i.id_stage_i.controller_i.operand_b_fw_mux_sel_o", array(logic[#32'd2]))
@@ -778,7 +889,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r2077:register(1, "core_i.id_stage_i.minstret", type.base(logic))
   REGISTER_DEF %r2079:register(32, "core_i.id_stage_i.int_controller_i.irq_local_qual", array(logic[#32'd32]))
   REGISTER_DEF %r2080:register(5, "core_i.id_stage_i.controller_i.ctrl_fsm_cs",
-    %9:enum(logic[#32'd5],
+    enum(logic[#32'd5],
       "RESET": #5'd0,
       "BOOT_SET": #5'd1,
       "SLEEP": #5'd2,
@@ -796,14 +907,37 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
       "DBG_WAIT_BRANCH": #5'd14,
       "DECODE_HWLOOP": #5'd15
     ))
-  REGISTER_DEF %r2081:register(5, "core_i.id_stage_i.controller_i.ctrl_fsm_ns", %9)
+  REGISTER_DEF %r2081:register(5, "core_i.id_stage_i.controller_i.ctrl_fsm_ns",
+    enum(logic[#32'd5],
+      "RESET": #5'd0,
+      "BOOT_SET": #5'd1,
+      "SLEEP": #5'd2,
+      "WAIT_SLEEP": #5'd3,
+      "FIRST_FETCH": #5'd4,
+      "DECODE": #5'd5,
+      "IRQ_FLUSH_ELW": #5'd6,
+      "ELW_EXE": #5'd7,
+      "FLUSH_EX": #5'd8,
+      "FLUSH_WB": #5'd9,
+      "XRET_JUMP": #5'd10,
+      "DBG_TAKEN_ID": #5'd11,
+      "DBG_TAKEN_IF": #5'd12,
+      "DBG_FLUSH": #5'd13,
+      "DBG_WAIT_BRANCH": #5'd14,
+      "DECODE_HWLOOP": #5'd15
+    ))
   REGISTER_DEF %r2082:register(3, "core_i.id_stage_i.controller_i.debug_fsm_cs",
-    %10:enum(logic[#32'd3],
+    enum(logic[#32'd3],
       "HAVERESET": #3'd1,
       "RUNNING": #3'd2,
       "HALTED": #3'd4
     ))
-  REGISTER_DEF %r2083:register(3, "core_i.id_stage_i.controller_i.debug_fsm_ns", %10)
+  REGISTER_DEF %r2083:register(3, "core_i.id_stage_i.controller_i.debug_fsm_ns",
+    enum(logic[#32'd3],
+      "HAVERESET": #3'd1,
+      "RUNNING": #3'd2,
+      "HALTED": #3'd4
+    ))
   REGISTER_DEF %r2084:register(1, "core_i.id_stage_i.controller_i.jump_done", type.base(logic))
   REGISTER_DEF %r2085:register(1, "core_i.id_stage_i.controller_i.jump_done_q", type.base(logic))
   REGISTER_DEF %r2086:register(1, "core_i.id_stage_i.controller_i.jump_in_dec", type.base(logic))
@@ -822,7 +956,13 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r2100:register(1, "core_i.id_stage_i.decoder_i.regfile_mem_we", type.base(logic))
   REGISTER_DEF %r2101:register(1, "core_i.id_stage_i.decoder_i.data_req", type.base(logic))
   REGISTER_DEF %r2102:register(1, "core_i.id_stage_i.decoder_i.csr_illegal", type.base(logic))
-  REGISTER_DEF %r2103:register(2, "core_i.id_stage_i.decoder_i.csr_op", %2)
+  REGISTER_DEF %r2103:register(2, "core_i.id_stage_i.decoder_i.csr_op",
+    enum(logic[#32'd2],
+      "CSR_OP_READ": #2'd0,
+      "CSR_OP_WRITE": #2'd1,
+      "CSR_OP_SET": #2'd2,
+      "CSR_OP_CLEAR": #2'd3
+    ))
   REGISTER_DEF %r2104:register(1, "core_i.id_stage_i.decoder_i.alu_en", type.base(logic))
   REGISTER_DEF %r2105:register(1, "core_i.id_stage_i.decoder_i.mult_int_en", type.base(logic))
   REGISTER_DEF %r2106:register(1024, "core_i.id_stage_i.register_file_i.mem", array(logic[#32'd32][#32'd32]))
@@ -845,14 +985,21 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r2125:register(32, "core_i.if_stage_i.prefetch_buffer_i.branch_addr_i", "core_i.if_stage_i.prefetch_buffer_i.prefetch_controller_i.branch_addr_i", array(logic[#32'd32]))
   REGISTER_DEF %r2126:register(32, "core_i.if_stage_i.aligner_i.branch_addr_i", array(logic[#32'd32]))
   REGISTER_DEF %r2127:register(3, "core_i.if_stage_i.aligner_i.state",
-    %11:enum(logic[#32'd3],
+    enum(logic[#32'd3],
       "ALIGNED32": #3'd0,
       "MISALIGNED32": #3'd1,
       "MISALIGNED16": #3'd2,
       "BRANCH_MISALIGNED": #3'd3,
       "WAIT_VALID_BRANCH": #3'd4
     ))
-  REGISTER_DEF %r2128:register(3, "core_i.if_stage_i.aligner_i.next_state", %11)
+  REGISTER_DEF %r2128:register(3, "core_i.if_stage_i.aligner_i.next_state",
+    enum(logic[#32'd3],
+      "ALIGNED32": #3'd0,
+      "MISALIGNED32": #3'd1,
+      "MISALIGNED16": #3'd2,
+      "BRANCH_MISALIGNED": #3'd3,
+      "WAIT_VALID_BRANCH": #3'd4
+    ))
   REGISTER_DEF %r2129:register(16, "core_i.if_stage_i.aligner_i.r_instr_h", array(logic[#32'd16]))
   REGISTER_DEF %r2130:register(32, "core_i.if_stage_i.aligner_i.hwlp_addr_q", array(logic[#32'd32]))
   REGISTER_DEF %r2131:register(32, "core_i.if_stage_i.aligner_i.pc_n", array(logic[#32'd32]))
@@ -875,11 +1022,15 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r2159:register(32, "core_i.if_stage_i.prefetch_buffer_i.instruction_obi_i.obi_wdata_o", array(logic[#32'd32]))
   REGISTER_DEF %r2160:register(6, "core_i.if_stage_i.prefetch_buffer_i.instruction_obi_i.obi_atop_o", array(logic[#32'd6]))
   REGISTER_DEF %r2161:register(1, "core_i.if_stage_i.prefetch_buffer_i.instruction_obi_i.state_q", "core_i.if_stage_i.prefetch_buffer_i.trans_ready", "core_i.if_stage_i.prefetch_buffer_i.instruction_obi_i.trans_ready_o", "core_i.if_stage_i.prefetch_buffer_i.prefetch_controller_i.trans_ready_i",
-    %12:enum(logic,
+    enum(logic,
       "TRANSPARENT": #1'd0,
       "REGISTERED": #1'd1
     ))
-  REGISTER_DEF %r2162:register(1, "core_i.if_stage_i.prefetch_buffer_i.instruction_obi_i.next_state", %12)
+  REGISTER_DEF %r2162:register(1, "core_i.if_stage_i.prefetch_buffer_i.instruction_obi_i.next_state",
+    enum(logic,
+      "TRANSPARENT": #1'd0,
+      "REGISTERED": #1'd1
+    ))
   REGISTER_DEF %r2163:register(32, "core_i.if_stage_i.prefetch_buffer_i.instruction_obi_i.gen_no_trans_stable.obi_addr_q", array(logic[#32'd32]))
   REGISTER_DEF %r2164:register(1, "core_i.if_stage_i.prefetch_buffer_i.instruction_obi_i.gen_no_trans_stable.obi_we_q", type.base(logic))
   REGISTER_DEF %r2165:register(4, "core_i.if_stage_i.prefetch_buffer_i.instruction_obi_i.gen_no_trans_stable.obi_be_q", array(logic[#32'd4]))
@@ -894,11 +1045,15 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r2174:register(64, "core_i.if_stage_i.prefetch_buffer_i.fifo_i.mem_n", array(logic[#32'd32][#32'd2]))
   REGISTER_DEF %r2175:register(64, "core_i.if_stage_i.prefetch_buffer_i.fifo_i.mem_q", array(logic[#32'd32][#32'd2]))
   REGISTER_DEF %r2176:register(1, "core_i.if_stage_i.prefetch_buffer_i.prefetch_controller_i.state_q",
-    %13:enum(logic,
+    enum(logic,
       "IDLE": #1'd0,
       "BRANCH_WAIT": #1'd1
     ))
-  REGISTER_DEF %r2177:register(1, "core_i.if_stage_i.prefetch_buffer_i.prefetch_controller_i.next_state", %13)
+  REGISTER_DEF %r2177:register(1, "core_i.if_stage_i.prefetch_buffer_i.prefetch_controller_i.next_state",
+    enum(logic,
+      "IDLE": #1'd0,
+      "BRANCH_WAIT": #1'd1
+    ))
   REGISTER_DEF %r2178:register(2, "core_i.if_stage_i.prefetch_buffer_i.prefetch_controller_i.cnt_q", array(logic[#32'd2]))
   REGISTER_DEF %r2179:register(2, "core_i.if_stage_i.prefetch_buffer_i.prefetch_controller_i.next_cnt", array(logic[#32'd2]))
   REGISTER_DEF %r2180:register(1, "core_i.if_stage_i.prefetch_buffer_i.prefetch_controller_i.count_up", type.base(logic))
@@ -912,9 +1067,9 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
   REGISTER_DEF %r2188:register(1, "core_i.sleep_unit_i.core_busy_q", type.base(logic))
   REGISTER_DEF %r2189:register(1, "core_i.sleep_unit_i.core_busy_d", type.base(logic))
   REGISTER_DEF %r2191:register(1, "core_i.sleep_unit_i.clock_en", "core_i.sleep_unit_i.core_clock_gate_i.en_i", type.base(logic))
-  TRIGGER_DEF %14:trigger(pos, neg), %r0, %r1
-  TRIGGER_DEF %15:trigger(pos, neg), %r1696, %r1
-  PROCESS_DEF %16:process, %b1850:block {
+  TRIGGER_DEF %1:trigger(pos, neg), %r0, %r1
+  TRIGGER_DEF %2:trigger(pos, neg), %r1696, %r1
+  PROCESS_DEF %3:process, %b1850:block {
     LOAD %w3181:wire(32), %r2183
     LOAD %w9717:wire(2), %r2181  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_prefetch_controller.sv:211:89-100", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_prefetch_controller.sv:123:73-84", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_prefetch_controller.sv:323:5-33"]
     LOAD %w9814:wire(6), %r2167  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_obi_interface.sv:169:11-35", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_obi_interface.sv:187.11-194.14"]
@@ -2612,8 +2767,8 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
     CONCAT %w11221:wire(32), %w10474, %w10493, %w10820, %w11093, %w10726, %w11053, %w11121, %w11116, %w11115, %w11125, %w11158, %w11156, %w11154, %w11152, %w11146, %w11138, %w11150, %w12169, %w12160, %w12142, %w12133, %w11074, %w11075, %w11076, %w11077, %w11082, %w3707, %w3674, %w3655, %w3647, %w3736, %w10729  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu.sv:314:25-76"]
     ASSUME %w11241:wire(32), %w11221, %w3230  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu.sv:314:25-76"]
     MUX %w11220:wire(32), %w10909, %w11241, %w3708  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu.sv:314:25-76"]
-    GEP %17:ptr, #32'd0, %w10513, #32'd1, #32'd32  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu.sv:819:30-73"]
-    SPLICE %w10727:wire(1), %w11220, %17  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu.sv:819:30-73"]
+    GEP %4:ptr, #32'd0, %w10513, #32'd1, #32'd32  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu.sv:819:30-73"]
+    SPLICE %w10727:wire(1), %w11220, %4  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu.sv:819:30-73"]
     AND %w11099:wire(1), %w3405, %w10727  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu.sv:819:30-73"]
     ICMP_WEQ %w11133:wire(1), #1'd0, %w10617  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu.sv:816:30-89"]
     IF %b5854:block, %b5862:block, %w12639:wire(32), %w11133 {
@@ -3838,7 +3993,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
     TRUNC %w3377:wire(5), %w473  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:549:25-55", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:571:53-83", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:583:25-53", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1405:23-51"]
     ZEXT %w3379:wire(32), %w3377  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:549:25-55", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:571:53-83", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:583:25-53", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1405:23-51"]
     CONCAT %w9603:wire(2048), #1792'd0, %w2999, #64'd0, %w12496  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:460.7-601.14", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:549:9-61", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:571:25-95"]
-    GEP %18:ptr, #32'd0, %w3379, #32'd32, #32'd32  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:583:9-53", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1405:23-67"]
+    GEP %5:ptr, #32'd0, %w3379, #32'd32, #32'd32  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:583:9-53", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1405:23-67"]
     CONCAT %w11396:wire(32), #29'd83886600, %w3597, #2'd0  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1282.35-1300.6"]
     SPLICE %w3546:wire(1), %w12509, #32'd3  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:467.25-481.10", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1051.11-1064.14", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1059:13-43", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1068:11-42"]
     SWITCH %b1939:block, %w9175:wire(32), %w473 {
@@ -3924,20 +4079,20 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
         YIELD %w3008  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:460.7-601.14"]
       }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:460.7-601.14"]
       CASE %b5600:block, #12'hb00, #12'hb02, #12'hb03, #12'hb04, #12'hb05, #12'hb06, #12'hb07, #12'hb08, #12'hb09, #12'hb0a, #12'hb0b, #12'hb0c, #12'hb0d, #12'hb0e, #12'hb0f, #12'hb10, #12'hb11, #12'hb12, #12'hb13, #12'hb14, #12'hb15, #12'hb16, #12'hb17, #12'hb18, #12'hb19, #12'hb1a, #12'hb1b, #12'hb1c, #12'hb1d, #12'hb1e, #12'hb1f, #12'hc00, #12'hc02, #12'hc03, #12'hc04, #12'hc05, #12'hc06, #12'hc07, #12'hc08, #12'hc09, #12'hc0a, #12'hc0b, #12'hc0c, #12'hc0d, #12'hc0e, #12'hc0f, #12'hc10, #12'hc11, #12'hc12, #12'hc13, #12'hc14, #12'hc15, #12'hc16, #12'hc17, #12'hc18, #12'hc19, #12'hc1a, #12'd3099, #12'd3100, #12'hc1d, #12'hc1e, #12'hc1f {
-        GEP %19:ptr, #32'd0, %w3379, #32'd64, #32'd32  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:549:9-61"]
-        SPLICE %w3287:wire(32), %w9603, %19  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:549:9-61"]
+        GEP %6:ptr, #32'd0, %w3379, #32'd64, #32'd32  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:549:9-61"]
+        SPLICE %w3287:wire(32), %w9603, %6  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:549:9-61"]
         YIELD %w3287  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:460.7-601.14"]
       }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:460.7-601.14"]
       CASE %b5547:block, #12'hb80, #12'hb82, #12'hb83, #12'hb84, #12'hb85, #12'hb86, #12'hb87, #12'hb88, #12'hb89, #12'hb8a, #12'hb8b, #12'hb8c, #12'hb8d, #12'hb8e, #12'hb8f, #12'hb90, #12'hb91, #12'hb92, #12'hb93, #12'hb94, #12'hb95, #12'hb96, #12'hb97, #12'hb98, #12'hb99, #12'hb9a, #12'hb9b, #12'hb9c, #12'hb9d, #12'hb9e, #12'hb9f, #12'd3200, #12'hc82, #12'hc83, #12'hc84, #12'hc85, #12'hc86, #12'hc87, #12'hc88, #12'hc89, #12'hc8a, #12'hc8b, #12'hc8c, #12'hc8d, #12'hc8e, #12'hc8f, #12'hc90, #12'hc91, #12'hc92, #12'hc93, #12'hc94, #12'hc95, #12'hc96, #12'hc97, #12'hc98, #12'hc99, #12'hc9a, #12'hc9b, #12'hc9c, #12'hc9d, #12'hc9e, #12'hc9f {
-        GEP %20:ptr, #32'd32, %w3379, #32'd64, #32'd32  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:571:25-95"]
-        SPLICE %w3290:wire(32), %w9603, %20  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:571:25-95"]
+        GEP %7:ptr, #32'd32, %w3379, #32'd64, #32'd32  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:571:25-95"]
+        SPLICE %w3290:wire(32), %w9603, %7  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:571:25-95"]
         YIELD %w3290  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:460.7-601.14"]
       }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:460.7-601.14"]
       CASE %b5601:block, #12'd800 {
         YIELD %w11827  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:460.7-601.14"]
       }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:460.7-601.14"]
       CASE %b5603:block, #12'h323, #12'h324, #12'h325, #12'h326, #12'h327, #12'h328, #12'h329, #12'h32a, #12'h32b, #12'h32c, #12'h32d, #12'h32e, #12'h32f, #12'h330, #12'h331, #12'h332, #12'h333, #12'h334, #12'h335, #12'h336, #12'h337, #12'h338, #12'h339, #12'h33a, #12'h33b, #12'h33c, #12'h33d, #12'h33e, #12'h33f {
-        SPLICE %w9180:wire(32), %w8144, %18  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:583:9-53"]
+        SPLICE %w9180:wire(32), %w8144, %5  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:583:9-53"]
         YIELD %w9180  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:460.7-601.14"]
       }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:460.7-601.14"]
       CASE %b5604:block, #12'hcc0 {
@@ -4218,7 +4373,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
     AND %w9654:wire(1), %w9518, %w3247  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1352.29-1380.78"]
     ICMP_CEQ %w9652:wire(1), %w9654, #1'd1  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1405:5-68"]
     IF %b2362:block, %b2353:block, %w7815:wire(1024), %w9652 {
-      INSERT %w7989:wire(1024), %w8144, %w9712, %18  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1405:23-67"]
+      INSERT %w7989:wire(1024), %w8144, %w9712, %5  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1405:23-67"]
       YIELD %w7989  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1405:5-68"]
     }{
       YIELD %w8144  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1405:5-68"]
@@ -5497,8 +5652,8 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
     SPLICE %w10932:wire(1), %w3423, #32'd31  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_decoder.sv:2702:16-65", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:503:24-66", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:503:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:778:14-47", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:495:24-86", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:504:24-56", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:510:30-66", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:507.30-509.4", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:501:24-55", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:501:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:492:23-67", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:492:24-39", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:490:23-54", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:490:24-39", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:495:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:493:24-95", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:493:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_decoder.sv:925.11-997.18"]
     CONCAT %w11572:wire(32), %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w10932, %w12460  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:492:23-67", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:492:24-39", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:778:14-47", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:495:24-86", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:504:24-56", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:510:30-66", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:507.30-509.4", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:503:24-66", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:503:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:501:24-55", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:501:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_decoder.sv:2702:16-65", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:490:23-54", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:490:24-39"]
     ZEXT %w9853:wire(32), %w4152  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:89:62-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:89:37-59", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:498:23-60"]
-    GEP %21:ptr, #32'd0, %w9853, #32'd32, #32'd32  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:89:22-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:90:22-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:91:22-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:150:14-26"]
-    SPLICE %w9845:wire(32), %w7869, %21  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:89:22-81"]
+    GEP %8:ptr, #32'd0, %w9853, #32'd32, #32'd32  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:89:22-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:90:22-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:91:22-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:150:14-26"]
+    SPLICE %w9845:wire(32), %w7869, %8  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:89:22-81"]
     ADD %w4453:wire(32), %w9845, %w11572  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:579:30-61", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:580:30-61"]
     SPLICE %w11363:wire(4), %w3423, #32'd8  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:493:24-95", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:493:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:503:24-66", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:503:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:778:14-47", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:495:24-86", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:504:24-56", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:510:30-66", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:507.30-509.4", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:501:24-55", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:501:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:492:23-67", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:492:24-39", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_decoder.sv:2702:16-65", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:490:23-54", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:490:24-39", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:495:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_decoder.sv:925.11-997.18"]
     SPLICE %w10934:wire(1), %w3423, #32'd7  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:503:24-66", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:503:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:778:14-47", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:495:24-86", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:504:24-56", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:510:30-66", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:507.30-509.4", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:501:24-55", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:501:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:492:23-67", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:492:24-39", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_decoder.sv:2702:16-65", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:490:23-54", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:490:24-39", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:493:24-95", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:493:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:495:25-40", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_decoder.sv:925.11-997.18"]
@@ -6315,8 +6470,8 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
     ICMP_CEQ %w12869:wire(1), %w12968, #1'd1  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:75.5-85.8"]
     IF %b7369:block, %b7360:block, %w12966:wire(1), %w12967:wire(2), %w7839:wire(1), %w11397:wire(64), %w12869 {
       ZEXT %w12965:wire(32), %w12352  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:77:7-29"]
-      GEP %22:ptr, #32'd0, %w12965, #32'd32, #32'd2  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:77:7-38"]
-      INSERT %w12887:wire(64), %w12323, %w3160, %22  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:77:7-38"]
+      GEP %9:ptr, #32'd0, %w12965, #32'd32, #32'd2  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:77:7-38"]
+      INSERT %w12887:wire(64), %w12323, %w3160, %9  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:77:7-38"]
       ADD %w12963:wire(2), %w2548, #2'd1  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:84:22-38", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:84:22-34"]
       ADD %w12964:wire(1), %w12352, #1'd1  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:82:30-49", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:82:30-45"]
       YIELD %w12964, %w12963, #1'd0, %w12887  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:75.5-85.8"]
@@ -6361,8 +6516,8 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
     LOAD %w12783:wire(16), %r2129
     LOAD %w9244:wire(3), %r2127  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_aligner.sv:99:5-28"]
     ZEXT %w12973:wire(32), %w12521  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:70:47-68"]
-    GEP %23:ptr, #32'd0, %w12973, #32'd32, #32'd2  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:70:23-68"]
-    SPLICE %w12516:wire(32), %w12323, %23  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:70:23-68"]
+    GEP %10:ptr, #32'd0, %w12973, #32'd32, #32'd2  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:70:23-68"]
+    SPLICE %w12516:wire(32), %w12323, %10  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:70:23-68"]
     ICMP_WEQ %w3702:wire(1), #1'd0, %w4281  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_prefetch_buffer.sv:144:26-62"]
     ASSUME %w363:wire(32), %w12516, %w3702  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_prefetch_buffer.sv:144:26-62"]
     ICMP_WEQ %w9230:wire(1), #1'd1, %w4281  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_prefetch_buffer.sv:144:26-62"]
@@ -6833,12 +6988,12 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
     ICMP_WEQ %w11130:wire(1), #1'd0, %w12671  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_sleep_unit.sv:123:28-80"]
     MUX %w11129:wire(1), %w11130, %w12671, #1'd1  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_sleep_unit.sv:123:28-80"]
     MUX %w13075:wire(1), %w3315, #1'd0, %w11129  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_sleep_unit.sv:139.5-147.8"]
-    STORE_DEFER %w13075, %r2188, %14
+    STORE_DEFER %w13075, %r2188, %1
     ICMP_WEQ %w4489:wire(1), #1'd0, %w11041  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_sleep_unit.sv:103:27-65"]
     ASSUME %w17:wire(1), %w10571, %w4489  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_sleep_unit.sv:103:27-65"]
     MUX %w9115:wire(1), %w11041, #1'd1, %w17  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_sleep_unit.sv:103:27-65"]
     MUX %w12863:wire(1), %w3315, #1'd0, %w9115  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_sleep_unit.sv:139.5-147.8"]
-    STORE_DEFER %w12863, %r1697, %14
+    STORE_DEFER %w12863, %r1697, %1
     LOAD %w12324:wire(1), %r3  ["../../../../test/dyno-sv-test/designs/cv32e40p/clock_gate.sv:7:27-46"]
     LOAD %w2977:wire(1), %r0  ["../../../../test/dyno-sv-test/designs/cv32e40p/clock_gate.sv:7:18-47"]
     LOAD %w10841:wire(1), %r2076
@@ -7021,36 +7176,36 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
       }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:1672:31-67"]
       YIELD %w12795, %w11324, %w3302, %w12935, %w12941, %w5719, %w4979, %w4798, %w4298, %w10491, %w4598  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:1642.5-1675.8"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:1642.5-1675.8"]
-    STORE_DEFER %w12896, %r2176, %15
-    STORE_DEFER %w12864, %r2178, %15
-    STORE_DEFER %w2966, %r2181, %15
-    STORE_DEFER %w10850, %r2183, %15
-    STORE_DEFER %w11404, %r2170, %15
-    STORE_DEFER %w12325, %r2172, %15
-    STORE_DEFER %w13043, %r2142, %15
-    STORE_DEFER %w13013, %r1600, %15
-    STORE_DEFER %w13012, %r1589, %15
-    STORE_DEFER %w13011, %r1619, %15
-    STORE_DEFER %w13009, %r1587, %15
-    STORE_DEFER %w12464, %r1591, %15
-    STORE_DEFER %w12452, %r1615, %15
-    STORE_DEFER %w2957, %r2127, %15
-    STORE_DEFER %w2835, %r2129, %15
-    STORE_DEFER %w4122, %r2130, %15
-    STORE_DEFER %w2956, %r1636, %15
-    STORE_DEFER %w3590, %r2135, %15
-    STORE_DEFER %w3688, %r2136, %15
-    STORE_DEFER %w4320, %r2076, %15
-    STORE_DEFER %w4602, %r1678, %15
-    STORE_DEFER %w4317, %r1679, %15
-    STORE_DEFER %w4605, %r1680, %15
-    STORE_DEFER %w12938, %r1681, %15
-    STORE_DEFER %w11199, %r1682, %15
-    STORE_DEFER %w4987, %r1684, %15
-    STORE_DEFER %w11567, %r1683, %15
-    STORE_DEFER %w3721, %r1685, %15
-    STORE_DEFER %w3686, %r1686, %15
-    STORE_DEFER %w11531, %r1687, %15
+    STORE_DEFER %w12896, %r2176, %2
+    STORE_DEFER %w12864, %r2178, %2
+    STORE_DEFER %w2966, %r2181, %2
+    STORE_DEFER %w10850, %r2183, %2
+    STORE_DEFER %w11404, %r2170, %2
+    STORE_DEFER %w12325, %r2172, %2
+    STORE_DEFER %w13043, %r2142, %2
+    STORE_DEFER %w13013, %r1600, %2
+    STORE_DEFER %w13012, %r1589, %2
+    STORE_DEFER %w13011, %r1619, %2
+    STORE_DEFER %w13009, %r1587, %2
+    STORE_DEFER %w12464, %r1591, %2
+    STORE_DEFER %w12452, %r1615, %2
+    STORE_DEFER %w2957, %r2127, %2
+    STORE_DEFER %w2835, %r2129, %2
+    STORE_DEFER %w4122, %r2130, %2
+    STORE_DEFER %w2956, %r1636, %2
+    STORE_DEFER %w3590, %r2135, %2
+    STORE_DEFER %w3688, %r2136, %2
+    STORE_DEFER %w4320, %r2076, %2
+    STORE_DEFER %w4602, %r1678, %2
+    STORE_DEFER %w4317, %r1679, %2
+    STORE_DEFER %w4605, %r1680, %2
+    STORE_DEFER %w12938, %r1681, %2
+    STORE_DEFER %w11199, %r1682, %2
+    STORE_DEFER %w4987, %r1684, %2
+    STORE_DEFER %w11567, %r1683, %2
+    STORE_DEFER %w3721, %r1685, %2
+    STORE_DEFER %w3686, %r1686, %2
+    STORE_DEFER %w11531, %r1687, %2
     IF %b7397:block, %b7399:block, %w12329:wire(64), %w3315 {
       YIELD #64'd0  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:141.5-145.8"]
     }{
@@ -7059,7 +7214,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
       MUX %w13027:wire(64), %w12892, %w11397, %w12323  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:143.14-145.8"]
       YIELD %w13027  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:141.5-145.8"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_fifo.sv:141.5-145.8"]
-    STORE_DEFER %w12329, %r2175, %15
+    STORE_DEFER %w12329, %r2175, %2
     LOAD %w2976:wire(1), %r10
     ICMP_CEQ %w11039:wire(1), %w12667, #1'd1  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_obi_interface.sv:155.9-170.12"]
     MUX %w10742:wire(1), %w11039, %w12699, #1'd1  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_obi_interface.sv:155.9-170.12"]
@@ -7104,12 +7259,12 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
       MUX %w13005:wire(32), %w11071, %w11386, %w4406  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_obi_interface.sv:187.11-194.14"]
       YIELD %w13016, %w13005, %w3611, %w3730, %w10713, %w12038  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_obi_interface.sv:178.9-195.12"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_obi_interface.sv:178.9-195.12"]
-    STORE_DEFER %w13030, %r2161, %15
-    STORE_DEFER %w12750, %r2163, %15
-    STORE_DEFER %w12730, %r2164, %15
-    STORE_DEFER %w13029, %r2165, %15
-    STORE_DEFER %w13031, %r2166, %15
-    STORE_DEFER %w13033, %r2167, %15
+    STORE_DEFER %w13030, %r2161, %2
+    STORE_DEFER %w12750, %r2163, %2
+    STORE_DEFER %w12730, %r2164, %2
+    STORE_DEFER %w13029, %r2165, %2
+    STORE_DEFER %w13031, %r2166, %2
+    STORE_DEFER %w13033, %r2167, %2
     LOAD %w12861:wire(2), %r1759
     LOAD %w12735:wire(32), %r21
     LOAD %w2953:wire(2), %r1758  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_load_store_unit.sv:263.5-287.12"]
@@ -7333,8 +7488,8 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
       }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:729.5-734.12"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:729.5-734.12"]
     ZEXT %w3197:wire(32), %w8065  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:500:24-45", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:515:27-48", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:90:62-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:90:37-59"]
-    GEP %24:ptr, #32'd0, %w3197, #32'd32, #32'd32  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:89:22-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:90:22-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:91:22-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:150:14-26"]
-    SPLICE %w3193:wire(32), %w7869, %24  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:90:22-81"]
+    GEP %11:ptr, #32'd0, %w3197, #32'd32, #32'd32  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:89:22-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:90:22-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:91:22-81", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:150:14-26"]
+    SPLICE %w3193:wire(32), %w7869, %11  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:90:22-81"]
     SWITCH %b6164:block, %w3039:wire(32), %w8335 {
       CASE %b6165:block, #2'd1 {
         YIELD %w3948  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:684.5-689.12"]
@@ -7460,7 +7615,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
         YIELD %w11572  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:638.5-651.12"]
       }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:638.5-651.12"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:638.5-651.12"]
-    STORE_DEFER #32'd0, %r2106, %15
+    STORE_DEFER #32'd0, %r2106, %2
     ICMP_EQ %w2038:wire(1), %w3815, #6'd1  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:105:32-47", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:105:32-39"]
     ICMP_WEQ %w2052:wire(1), #1'd1, %w2038  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:105:31-64"]
     ASSUME %w9211:wire(1), %w3946, %w2052  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:105:31-64"]
@@ -8268,21 +8423,21 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
       YIELD %w10714  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:130.9-135.12"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_register_file_ff.sv:130.9-135.12"]
     CONCAT %w10712:wire(992), %w10711, %w11225, %w10721, %w11210, %w11283, %w11176, %w11162, %w11143, %w12623, %w12898, %w11568, %w4112, %w12454, %w12441, %w12424, %w12403, %w12772, %w12780, %w10358, %w12838, %w10348, %w10381, %w12407, %w9492, %w12781, %w12351, %w3530, %w10925, %w10871, %w3047, %w10546
-    STORE_DEFER %w10712, %r2106, %15, #32'd32
+    STORE_DEFER %w10712, %r2106, %2, #32'd32
     IF %b6904:block, %b6906:block, %w12041:wire(5), %w8030:wire(1), %w8031:wire(1), %w7846:wire(1), %w9402:wire(1), %w10643:wire(1), %w3315 {
       YIELD #5'd0, #1'd0, #1'd0, #1'd0, #1'd0, #1'd0  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_controller.sv:1435.5-1462.8"]
     }{
       AND %w12646:wire(1), %w10108, %w4492  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_controller.sv:1452:29-54"]
       YIELD %w4507, %w12646, %w4520, %w4509, %w4533, %w4541  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_controller.sv:1435.5-1462.8"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_controller.sv:1435.5-1462.8"]
-    STORE_DEFER %w12041, %r2080, %15
-    STORE_DEFER %w8030, %r2085, %15
-    STORE_DEFER %w8031, %r1665, %15
-    STORE_DEFER %w7846, %r2091, %15
-    STORE_DEFER %w9402, %r2093, %15
-    STORE_DEFER %w10643, %r2095, %15
+    STORE_DEFER %w12041, %r2080, %2
+    STORE_DEFER %w8030, %r2085, %2
+    STORE_DEFER %w8031, %r1665, %2
+    STORE_DEFER %w7846, %r2091, %2
+    STORE_DEFER %w9402, %r2093, %2
+    STORE_DEFER %w10643, %r2095, %2
     MUX %w10391:wire(3), %w3315, #3'd1, %w11327  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_controller.sv:1498.5-1505.8"]
-    STORE_DEFER %w10391, %r2082, %15
+    STORE_DEFER %w10391, %r2082, %2
     IF %b6482:block, %b6484:block, %w9957:wire(1), %w3315 {
       YIELD #1'd0  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_controller.sv:1487.5-1493.29"]
     }{
@@ -8295,14 +8450,14 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
       }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_controller.sv:1490.7-1493.29"]
       YIELD %w9951  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_controller.sv:1487.5-1493.29"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_controller.sv:1487.5-1493.29"]
-    STORE_DEFER %w9957, %r2097, %14
+    STORE_DEFER %w9957, %r2097, %1
     IF %b6509:block, %b6511:block, %w11468:wire(32), %w3315 {
       YIELD #32'd0  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_int_controller.sv:60.5-66.8"]
     }{
       AND %w10043:wire(32), %w8340, #32'hffff0888  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_int_controller.sv:64:20-36"]
       YIELD %w10043  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_int_controller.sv:60.5-66.8"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_int_controller.sv:60.5-66.8"]
-    STORE_DEFER %w11468, %r984, %15
+    STORE_DEFER %w11468, %r984, %2
     LOAD %w9638:wire(2), %r1149
     LOAD %w9662:wire(6), %r1235
     LOAD %w10393:wire(32), %r1585
@@ -8413,45 +8568,45 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
       LOAD %w12083:wire(96), %r1357  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:1427.5-1631.8"]
       YIELD %w11619, %w9397, %w12258, %w10418, %w12474, %w3243, %w2783, %w12272, %w3382, %w11705, %w12267, %w3220, %w12011, %w11879, %w2794, %w12281, %w11891, %w9392, %w12276, %w11903, %w3242, %w12083, %w11831, %w2797, %w12290, %w11843, %w9395, %w12285, %w11855, %w11867, %w4297, %w2822, %w12299, %w4299, %w9826, %w12294, %w6829, %w11819, %w4295  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:1427.5-1631.8"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_id_stage.sv:1427.5-1631.8"]
-    STORE_DEFER %w11239, %r1584, %15
-    STORE_DEFER %w11250, %r1565, %15
-    STORE_DEFER %w11261, %r1558, %15
-    STORE_DEFER %w11136, %r1557, %15
-    STORE_DEFER %w11108, %r1556, %15
-    STORE_DEFER %w12115, %r1555, %15
-    STORE_DEFER %w7788, %r1576, %15
-    STORE_DEFER %w7787, %r1533, %15
-    STORE_DEFER %w11255, %r1470, %15
-    STORE_DEFER %w11257, %r1399, %15
-    STORE_DEFER %w11256, %r1459, %15
-    STORE_DEFER %w11258, %r1454, %15
-    STORE_DEFER %w7790, %r1397, %15
-    STORE_DEFER %w11270, %r1390, %15
-    STORE_DEFER %w7792, %r1389, %15
-    STORE_DEFER %w7791, %r1388, %15
-    STORE_DEFER %w11274, %r1387, %15
-    STORE_DEFER %w11271, %r1385, %15
-    STORE_DEFER %w11272, %r1384, %15
-    STORE_DEFER %w11273, %r1386, %15
-    STORE_DEFER %w11276, %r1360, %15
-    STORE_DEFER %w11277, %r1357, %15
-    STORE_DEFER %w11278, %r1328, %15
-    STORE_DEFER %w7793, %r1329, %15
-    STORE_DEFER %w11280, %r1311, %15
-    STORE_DEFER %w11281, %r1313, %15
-    STORE_DEFER %w11282, %r1590, %15
-    STORE_DEFER %w7795, %r1257, %15
-    STORE_DEFER %w11296, %r1256, %15
-    STORE_DEFER %w11297, %r17, %15
-    STORE_DEFER %w8005, %r1191, %15
-    STORE_DEFER %w4534, %r1149, %15
-    STORE_DEFER %w4535, %r1142, %15
-    STORE_DEFER %w4521, %r1128, %15
-    STORE_DEFER %w4528, %r1120, %15
-    STORE_DEFER %w4518, %r1235, %15
-    STORE_DEFER %w4523, %r1119, %15
-    STORE_DEFER %w4544, %r1585, %15
-    STORE_DEFER %w4551, %r1620, %15
+    STORE_DEFER %w11239, %r1584, %2
+    STORE_DEFER %w11250, %r1565, %2
+    STORE_DEFER %w11261, %r1558, %2
+    STORE_DEFER %w11136, %r1557, %2
+    STORE_DEFER %w11108, %r1556, %2
+    STORE_DEFER %w12115, %r1555, %2
+    STORE_DEFER %w7788, %r1576, %2
+    STORE_DEFER %w7787, %r1533, %2
+    STORE_DEFER %w11255, %r1470, %2
+    STORE_DEFER %w11257, %r1399, %2
+    STORE_DEFER %w11256, %r1459, %2
+    STORE_DEFER %w11258, %r1454, %2
+    STORE_DEFER %w7790, %r1397, %2
+    STORE_DEFER %w11270, %r1390, %2
+    STORE_DEFER %w7792, %r1389, %2
+    STORE_DEFER %w7791, %r1388, %2
+    STORE_DEFER %w11274, %r1387, %2
+    STORE_DEFER %w11271, %r1385, %2
+    STORE_DEFER %w11272, %r1384, %2
+    STORE_DEFER %w11273, %r1386, %2
+    STORE_DEFER %w11276, %r1360, %2
+    STORE_DEFER %w11277, %r1357, %2
+    STORE_DEFER %w11278, %r1328, %2
+    STORE_DEFER %w7793, %r1329, %2
+    STORE_DEFER %w11280, %r1311, %2
+    STORE_DEFER %w11281, %r1313, %2
+    STORE_DEFER %w11282, %r1590, %2
+    STORE_DEFER %w7795, %r1257, %2
+    STORE_DEFER %w11296, %r1256, %2
+    STORE_DEFER %w11297, %r17, %2
+    STORE_DEFER %w8005, %r1191, %2
+    STORE_DEFER %w4534, %r1149, %2
+    STORE_DEFER %w4535, %r1142, %2
+    STORE_DEFER %w4521, %r1128, %2
+    STORE_DEFER %w4528, %r1120, %2
+    STORE_DEFER %w4518, %r1235, %2
+    STORE_DEFER %w4523, %r1119, %2
+    STORE_DEFER %w4544, %r1585, %2
+    STORE_DEFER %w4551, %r1620, %2
     IF %b6125:block, %b6127:block, %w10777:wire(3), %w10724:wire(1), %w3315 {
       YIELD #3'd0, #1'd0  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_mult.sv:200.5-209.8"]
     }{
@@ -8492,7 +8647,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
       YIELD %w9545, %w3523, %w9741, %w3174, %w9839  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_load_store_unit.sv:185.5-199.8"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_load_store_unit.sv:185.5-199.8"]
     MUX %w12857:wire(2), %w3315, #2'd0, %w8075  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:194.5-212.8"]
-    STORE_DEFER %w12857, %r1926, %15
+    STORE_DEFER %w12857, %r1926, %2
     ICMP_WEQ %w8198:wire(1), #1'd0, %w7908  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:187:20-51"]
     ASSUME %w11971:wire(32), %w4596, %w8198  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:187:20-51"]
     MUX %w8201:wire(32), %w8219, %w8218, %w8217  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:109:21-83"]
@@ -8500,7 +8655,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
     ASSUME %w8197:wire(32), %w8201, %w8184  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:187:20-51"]
     MUX %w11983:wire(32), %w7908, %w8197, %w11971  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:187:20-51"]
     MUX %w10821:wire(32), %w3315, #32'd0, %w11983  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:194.5-212.8"]
-    STORE_DEFER %w10821, %r1901, %15
+    STORE_DEFER %w10821, %r1901, %2
     ICMP_WEQ %w8186:wire(1), #1'd0, %w8022  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:188:20-49"]
     ASSUME %w8196:wire(32), %w7936, %w8186  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:188:20-49"]
     ASSUME %w3977:wire(32), %w11221, %w2981  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:90:21-84"]
@@ -8509,40 +8664,40 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
     ASSUME %w8188:wire(32), %w8176, %w6709  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:188:20-49"]
     MUX %w8195:wire(32), %w8022, %w8188, %w8196  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:188:20-49"]
     MUX %w9733:wire(32), %w3315, #32'd0, %w8195  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:194.5-212.8"]
-    STORE_DEFER %w9733, %r1903, %15
+    STORE_DEFER %w9733, %r1903, %2
     OR %w3656:wire(1), %w11695, %w3315  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:194.5-212.8"]
     MUX %w9236:wire(32), %w3656, #32'd0, %w7699  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:194.5-212.8"]
-    STORE_DEFER %w9236, %r1898, %15
+    STORE_DEFER %w9236, %r1898, %2
     ASSUME %w8215:wire(32), %w10833, %w2981  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:115:19-80"]
     MUX %w11935:wire(32), %w11695, %w8215, %w7971  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:115:19-80"]
     TRUNC %w8178:wire(6), %w11935  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:115:19-80"]
     MUX %w9409:wire(6), %w3315, #6'd0, %w8178  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:194.5-212.8"]
-    STORE_DEFER %w9409, %r1916, %15
+    STORE_DEFER %w9409, %r1916, %2
     ASSUME %w11803:wire(1), %w2908, %w8962  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:181:22-59"]
     ASSUME %w8200:wire(1), %w7875, %w2981  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:181:22-59"]
     MUX %w11947:wire(1), %w11695, %w8200, %w11803  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:181:22-59"]
     MUX %w9604:wire(1), %w3315, #1'd0, %w11947  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:194.5-212.8"]
-    STORE_DEFER %w9604, %r1906, %15
+    STORE_DEFER %w9604, %r1906, %2
     ASSUME %w8180:wire(1), %w4313, %w8962  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:182:23-59"]
     ASSUME %w8199:wire(1), %w3773, %w2981  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:182:23-59"]
     MUX %w11959:wire(1), %w11695, %w8199, %w8180  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:182:23-59"]
     MUX %w9578:wire(1), %w3315, #1'd0, %w11959  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:194.5-212.8"]
-    STORE_DEFER %w9578, %r1908, %15
+    STORE_DEFER %w9578, %r1908, %2
     ASSUME %w10436:wire(1), %w4211, %w8962  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:183.22-185.31"]
     MUX %w8182:wire(1), %w11695, %w8210, %w10436  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:183.22-185.31"]
     MUX %w9565:wire(1), %w3315, #1'd0, %w8182  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_alu_div.sv:194.5-212.8"]
-    STORE_DEFER %w9565, %r1910, %15
-    STORE_DEFER %w10777, %r1805, %15
-    STORE_DEFER %w10724, %r1802, %15
-    STORE_DEFER %w9734, %r1775, %15
-    STORE_DEFER %w9754, %r1774, %15
-    STORE_DEFER %w9321, %r1757, %15
-    STORE_DEFER %w9479, %r1758, %15
-    STORE_DEFER %w9447, %r1759, %15
-    STORE_DEFER %w9299, %r1760, %15
-    STORE_DEFER %w9387, %r1761, %15
+    STORE_DEFER %w9565, %r1910, %2
+    STORE_DEFER %w10777, %r1805, %2
+    STORE_DEFER %w10724, %r1802, %2
+    STORE_DEFER %w9734, %r1775, %2
+    STORE_DEFER %w9754, %r1774, %2
+    STORE_DEFER %w9321, %r1757, %2
+    STORE_DEFER %w9479, %r1758, %2
+    STORE_DEFER %w9447, %r1759, %2
+    STORE_DEFER %w9299, %r1760, %2
+    STORE_DEFER %w9387, %r1761, %2
     MUX %w2332:wire(2), %w3315, #2'd0, %w8174  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_load_store_unit.sv:443.5-447.8"]
-    STORE_DEFER %w2332, %r1752, %15
+    STORE_DEFER %w2332, %r1752, %2
     ICMP_WEQ %w12580:wire(1), #1'd0, %w10829  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_load_store_unit.sv:361:23-90", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_load_store_unit.sv:309:13-74"]
     IF %b5656:block, %b5658:block, %w9752:wire(32), %w3315 {
       YIELD #32'd0  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_load_store_unit.sv:300.5-312.8"]
@@ -8570,7 +8725,7 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
       }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_load_store_unit.sv:303.7-311.10"]
       YIELD %w9756  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_load_store_unit.sv:300.5-312.8"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_load_store_unit.sv:300.5-312.8"]
-    STORE_DEFER %w9752, %r1767, %15
+    STORE_DEFER %w9752, %r1767, %2
     ICMP_EQ %w11376:wire(1), %w4500, #4'd0  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_if_stage.sv:174:30-49"]
     AND %w11353:wire(1), %w4501, %w11376  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_if_stage.sv:174:29-61"]
     ICMP_WEQ %w7962:wire(1), #1'd1, %w11353  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:908:17-64"]
@@ -8733,17 +8888,17 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
       CONCAT %w8077:wire(7), #1'd0, %w1665, #1'd0, %w1867, #3'd6  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1223.22-1230.10"]
       YIELD %w8077, %w1597, %w1638, %w1588, %w9633, %w9745, %w10748, %w7935, %w9537, %w3511, %w9528  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1179.5-1242.8"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1179.5-1242.8"]
-    STORE_DEFER %w8079, %r1715, %15
-    STORE_DEFER %w11671, %r962, %15
-    STORE_DEFER %w7996, %r1717, %15
-    STORE_DEFER %w12030, %r963, %15
-    STORE_DEFER %w6697, %r1705, %15
-    STORE_DEFER %w8080, %r1708, %15
-    STORE_DEFER %w8025, %r1710, %15
-    STORE_DEFER %w8024, %r1712, %15
-    STORE_DEFER %w8023, %r1721, %15
-    STORE_DEFER %w7911, %r1252, %15
-    STORE_DEFER %w8087, %r1239, %15
+    STORE_DEFER %w8079, %r1715, %2
+    STORE_DEFER %w11671, %r962, %2
+    STORE_DEFER %w7996, %r1717, %2
+    STORE_DEFER %w12030, %r963, %2
+    STORE_DEFER %w6697, %r1705, %2
+    STORE_DEFER %w8080, %r1708, %2
+    STORE_DEFER %w8025, %r1710, %2
+    STORE_DEFER %w8024, %r1712, %2
+    STORE_DEFER %w8023, %r1721, %2
+    STORE_DEFER %w7911, %r1252, %2
+    STORE_DEFER %w8087, %r1239, %2
     ICMP_EQ %w3837:wire(1), %w473, #12'h7a2  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1263:61-85"]
     AND %w1990:wire(1), %w3837, %w9518, %w4164  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1263:32-57", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1263:32-86"]
     ICMP_EQ %w3803:wire(1), %w473, #12'h7a1  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1262:61-85"]
@@ -8831,24 +8986,24 @@ MODULE_DEF %cv32e40p_top:module("cv32e40p_top"), %b0:block {
       }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1471.15-1477.18"]
       YIELD %w2160  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1465.11-1479.14"]
     }  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1465.11-1479.14"]
-    STORE_DEFER %w8123, %r1728, %15
+    STORE_DEFER %w8123, %r1728, %2
     CONCAT %w8021:wire(128), %w7902, %w8047
-    STORE_DEFER %w8021, %r1728, %15, #32'd128
+    STORE_DEFER %w8021, %r1728, %2, #32'd128
     SPLICE %w2178:wire(16), %w7815, #32'd96  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1496.11-1498.100", "../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1498:13-99"]
     MUX %w10670:wire(16), %w3315, #16'd0, %w2178  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1496.11-1498.100"]
-    STORE_DEFER %w10670, %r1729, %15, #32'd96
-    STORE_DEFER %w8181, %r1739, %15
-    STORE_DEFER %w4410, %r1740, %15
+    STORE_DEFER %w10670, %r1729, %2, #32'd96
+    STORE_DEFER %w8181, %r1739, %2
+    STORE_DEFER %w4410, %r1740, %2
     ICMP_EQ %w9498:wire(1), %w473, #12'd800  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1351:43-74"]
     AND %w9859:wire(1), %w9498, %w9518  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1351:29-75"]
     ICMP_CEQ %w10091:wire(1), %w9859, #1'd1  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1402:5-59"]
     MUX %w10099:wire(32), %w10091, %w9712, %w11827  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1402:5-59"]
     TRUNC %w8074:wire(1), %w10099
     MUX %w8055:wire(1), %w3315, #1'd1, %w8074  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1529.11-1530.71"]
-    STORE_DEFER %w8055, %r1732, %15
+    STORE_DEFER %w8055, %r1732, %2
     SPLICE %w8076:wire(2), %w10099, #32'd2
     MUX %w8020:wire(2), %w3315, #2'd3, %w8076  ["../../../../test/dyno-sv-test/designs/cv32e40p/cv32e40p/rtl/cv32e40p_cs_registers.sv:1529.11-1530.71"]
-    STORE_DEFER %w8020, %r1732, %15, #32'd2
+    STORE_DEFER %w8020, %r1732, %2, #32'd2
     STORE %w3260, %r1037
     STORE %w3312, %r1117
     STORE %w3541, %r1062
