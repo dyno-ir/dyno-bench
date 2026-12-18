@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `aa6585d` — Optimize ctest runtime (#19) at `2026-12-18T03:46:35Z`.
+Latest run: `bd6a9f4` — clean up flow.dyno at `2026-12-18T04:24:05Z`.
 
 ## Cell Count
 

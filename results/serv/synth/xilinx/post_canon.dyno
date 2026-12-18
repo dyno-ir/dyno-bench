@@ -211,8 +211,8 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
   REGISTER_DEF %r705:register(1, "rf_ram_if.rreq_r", type.base(reg))
   TRIGGER_DEF %0:trigger(pos), %r0
   PROCESS_DEF %1:process, %b762:block {
-    LOAD %w2217:wire(2), %r703
-    LOAD %w1648:wire(1152), %r688  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:24:2-28", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:23.7-24.29", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
+    LOAD %w480:wire(2), %r703
+    LOAD %w1289:wire(1152), %r688  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:24:2-28", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:23.7-24.29", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
     LOAD %w2483:wire(9), %r670
     LOAD %w1422:wire(4), %r624
     LOAD %w1788:wire(1), %r623  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:93:19-39", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:155.7-156.45"]
@@ -225,8 +225,8 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     LOAD %w1991:wire(2), %r695
     LOAD %w2320:wire(4), %r686
     LOAD %w1872:wire(5), %r674
-    LOAD %w1647:wire(24), %r659
-    LOAD %w1646:wire(8), %r658
+    LOAD %w1646:wire(24), %r659
+    LOAD %w2217:wire(8), %r658
     LOAD %w2035:wire(1), %r638
     LOAD %w637:wire(1), %r630
     LOAD %w639:wire(5), %r555
@@ -234,20 +234,20 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     LOAD %w2065:wire(3), %r16
     LOAD %w642:wire(32), %r14
     LOAD %w643:wire(1), %r690  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:43:30-46"]
-    LOAD %w1649:wire(2), %r689  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:43:21-46"]
+    LOAD %w1652:wire(2), %r689  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:43:21-46"]
     LOAD %w2317:wire(1), %r693  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:134:22-57"]
-    LOAD %w1652:wire(1), %r669  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:42:25-46"]
+    LOAD %w1647:wire(1), %r669  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:42:25-46"]
     LOAD %w1986:wire(3), %r681  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:145:25-45"]
-    TRUNC %w2153:wire(4), %w1872
-    ICMP_EQ %w2587:wire(1), %w2153, #4'd8  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:217:31-53"]
-    TRUNC %w1744:wire(1), %w639
-    SPLICE %w1758:wire(1), %w2320, #32'd3
+    TRUNC %w453:wire(4), %w1872
+    ICMP_EQ %w2587:wire(1), %w453, #4'd8  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:217:31-53"]
+    TRUNC %w1746:wire(1), %w639
+    SPLICE %w2518:wire(1), %w2320, #32'd3
     ICMP_EQ %w1985:wire(1), %w1986, #3'd7  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:145:25-45"]
-    AND %w1987:wire(1), %w1758, %w1985  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:145:24-57"]
+    AND %w1987:wire(1), %w2518, %w1985  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:145:24-57"]
     ICMP_WEQ %w2590:wire(1), #1'd0, %w1987  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:100:18-77"]
     IF %b745:block, %b842:block, %w536:wire(1), %w2590 {
       ICMP_WEQ %w666:wire(1), #1'd0, %w2587  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:100:41-77"]
-      ASSUME %w2593:wire(1), %w1744, %w666  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:100:41-77"]
+      ASSUME %w2593:wire(1), %w1746, %w666  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:100:41-77"]
       ICMP_WEQ %w2588:wire(1), #1'd1, %w2587  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:100:41-77"]
       TRUNC %w2498:wire(1), %w893
       ASSUME %w2450:wire(1), %w2498, %w2588  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:100:41-77"]
@@ -256,49 +256,49 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     }{
       YIELD #1'bx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:100:18-77"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:100:18-77"]
-    LOAD %w2527:wire(1), %r610  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:37-47"]
-    LOAD %w2273:wire(1), %r680  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:50-60"]
-    SPLICE %w2231:wire(1), %w1872, #32'd3
-    SPLICE %w1746:wire(1), %w1872, #32'd4  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:67-100"]
-    SPLICE %w2566:wire(1), %w1872, #32'd2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:201:25-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:227:55-76", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:120:28-49"]
-    SPLICE %w2508:wire(1), %w2065, #32'd2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:201:25-58"]
-    AND %w2583:wire(1), %w1746, %w2566, %w2508  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:201:25-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:201:25-58"]
+    LOAD %w1942:wire(1), %r610  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:37-47"]
+    LOAD %w2527:wire(1), %r680  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:50-60"]
+    SPLICE %w1959:wire(1), %w1872, #32'd3
+    SPLICE %w1941:wire(1), %w1872, #32'd4  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:67-100"]
+    SPLICE %w2030:wire(1), %w1872, #32'd2
+    SPLICE %w2487:wire(1), %w2065, #32'd2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:201:25-58"]
+    AND %w2583:wire(1), %w2030, %w1941, %w2487  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:201:25-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:201:25-58"]
     NOT %w2244:wire(1), %w2583  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:42:33-46"]
-    AND %w2253:wire(1), %w2244, %w1652  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:42:25-46"]
+    AND %w2253:wire(1), %w2244, %w1647  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:42:25-46"]
     ICMP_WEQ %w2455:wire(1), #1'd1, %w1987  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:100:18-77", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:93.6-94.17"]
     ASSUME %w1992:wire(1), %w2253, %w2455  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:100:18-77"]
     MUX %w530:wire(1), %w1987, %w1992, %w536  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:100:18-77"]
-    ICMP_WEQ %w2095:wire(1), #1'd0, %w2231  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:54:20-46"]
-    ASSUME %w1538:wire(1), %w530, %w2095  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:54:20-46"]
+    ICMP_WEQ %w2095:wire(1), #1'd0, %w1959  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:54:20-46"]
+    ASSUME %w2510:wire(1), %w530, %w2095  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:54:20-46"]
     ICMP_WEQ %w2531:wire(1), #1'd0, %w2317  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:134:22-57"]
-    ASSUME %w1797:wire(1), %w1883, %w2531  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:134:22-57"]
+    ASSUME %w1740:wire(1), %w1883, %w2531  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:134:22-57"]
     ICMP_WEQ %w2528:wire(1), #1'd1, %w2317  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:134:22-57"]
-    NOT %w640:wire(1), %w643  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:43:29-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:43:30-46"]
-    REPEAT %w641:wire(2), %w640  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:43:29-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:43:30-46"]
-    AND %w646:wire(2), %w1649, %w641  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:43:21-46"]
-    TRUNC %w2468:wire(1), %w646  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:134:22-57"]
-    ASSUME %w1856:wire(1), %w2468, %w2528  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:134:22-57"]
-    MUX %w650:wire(1), %w2317, %w1856, %w1797  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:134:22-57"]
-    ICMP_WEQ %w2092:wire(1), #1'd1, %w2231  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:54:20-46"]
+    NOT %w2133:wire(1), %w643  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:43:29-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:43:30-46"]
+    REPEAT %w2127:wire(2), %w2133  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:43:29-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:43:30-46"]
+    AND %w2136:wire(2), %w1652, %w2127  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:43:21-46"]
+    TRUNC %w1908:wire(1), %w2136  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:134:22-57"]
+    ASSUME %w2280:wire(1), %w1908, %w2528  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:134:22-57"]
+    MUX %w650:wire(1), %w2317, %w2280, %w1740  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:134:22-57"]
+    ICMP_WEQ %w2092:wire(1), #1'd1, %w1959  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:54:20-46"]
     ASSUME %w2093:wire(1), %w650, %w2092  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:54:20-46"]
-    MUX %w2097:wire(1), %w2231, %w2093, %w1538  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:54:20-46"]
+    MUX %w2097:wire(1), %w1959, %w2093, %w2510  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:54:20-46"]
     SPLICE %w667:wire(1), %w2065, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:86:36-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:72-89", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:206:29-50"]
     NOT %w1851:wire(1), %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:86:36-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:41-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:15-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:28-38"]
-    AND %w1845:wire(1), %w1851, %w2566  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:86:24-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:86:23-60"]
-    TRUNC %w1802:wire(1), %w1872  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:221:43-53", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:99:42-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:41-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:91:25-35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:110:26-36"]
-    TRUNC %w1795:wire(1), %w2065
-    NOT %w1606:wire(1), %w1795  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:49-67", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:28-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:54-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:41-51"]
-    OR %w1822:wire(1), %w1802, %w1746, %w1606, %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:28-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:54-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:41-51"]
-    OR %w1993:wire(1), %w1802, %w1746, %w1851, %w2508  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:41-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:15-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:28-38"]
-    AND %w2100:wire(1), %w1993, %w2566, %w1822  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84.2-85.52", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:2-65", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84.2-85.64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:2-12", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:28-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:54-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:41-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:41-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:15-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:28-38"]
-    OR %w1838:wire(1), %w2527, %w2100, %w2273  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:20-47", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:20-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:37-47"]
-    AND %w2452:wire(1), %w2508, %w1987  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:58:46-69"]
+    AND %w1845:wire(1), %w2030, %w1851  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:86:24-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:86:23-60"]
+    TRUNC %w1826:wire(1), %w1872
+    OR %w1993:wire(1), %w1826, %w1941, %w1851, %w2487  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:41-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:15-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:28-38"]
+    TRUNC %w1707:wire(1), %w2065
+    NOT %w229:wire(1), %w1707  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:49-67", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:28-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:54-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:41-51"]
+    OR %w1822:wire(1), %w1826, %w667, %w1941, %w229  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:28-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:54-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:41-51"]
+    AND %w2100:wire(1), %w2030, %w1822, %w1993  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84.2-85.52", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:2-65", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84.2-85.64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:2-12", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:28-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:54-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:41-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:41-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:15-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:28-38"]
+    OR %w1838:wire(1), %w2100, %w1942, %w2527  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:20-47", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:20-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:37-47"]
+    AND %w2452:wire(1), %w1987, %w2487  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:58:46-69"]
     OR %w2453:wire(1), %w1838, %w2452  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:58:35-70"]
-    AND %w2506:wire(1), %w1845, %w2453  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:58:21-71"]
+    AND %w2506:wire(1), %w2453, %w1845  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:58:21-71"]
     ICMP_WEQ %w1846:wire(1), #1'd0, %w2506  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:82.27-86.26"]
     IF %b712:block, %b713:block, %w2117:wire(8), %w1846 {
-      SPLICE %w118:wire(7), %w1646, #32'd1
-      CONCAT %w1849:wire(8), %w2097, %w118  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:82.27-86.26"]
+      SPLICE %w1916:wire(7), %w2217, #32'd1
+      CONCAT %w1849:wire(8), %w2097, %w1916  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:82.27-86.26"]
       YIELD %w1849  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:82.27-86.26"]
     }{
       YIELD #8'hff?ff  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:82.27-86.26"]
@@ -311,8 +311,8 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     ICMP_NE %w2542:wire(1), %w2065, #3'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:149:53-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:137:43-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:146:57-64"]
     NOT %w2538:wire(1), %w2542  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:149:51-61", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:146:55-65"]
     NOT %w2533:wire(1), %w651  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:149:43-48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:190:36-41"]
-    AND %w2543:wire(1), %w1746, %w2566, %w2533, %w2538  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:149:19-48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:149:19-40", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:149:19-61"]
-    OR %w2208:wire(1), %w2543, %w653, %w2527  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:224:37-55", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:224:37-76"]
+    AND %w2543:wire(1), %w2030, %w1941, %w2533, %w2538  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:149:19-48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:149:19-40", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:149:19-61"]
+    OR %w2208:wire(1), %w1942, %w653, %w2543  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:224:37-55", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:224:37-76"]
     ICMP_WEQ %w2479:wire(1), #1'd0, %w2208  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:88:21-61", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:89:21-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:74:28-48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:75:27-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:156:14-44"]
     IF %b803:block, %b734:block, %w2201:wire(6), %w2479 {
       ZEXT %w2496:wire(6), %w893  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:88:44-61"]
@@ -321,93 +321,93 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
       YIELD #6'bxxxxxx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:88:21-61"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:88:21-61"]
     LOAD %w654:wire(1), %r677  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:202:30-41"]
-    LOAD %w2334:wire(1), %r500  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:202:30-41"]
+    LOAD %w1651:wire(1), %r500  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:202:30-41"]
     NOT %w1582:wire(1), %w654  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:202:43-48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:196:38-43"]
     OR %w1590:wire(1), %w1582, %w651  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:202:43-55"]
-    AND %w1589:wire(1), %w654, %w2334  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:202:30-41"]
+    AND %w1589:wire(1), %w654, %w1651  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:202:30-41"]
     IF %b746:block, %b534:block, %w2252:wire(6), %w2479 {
       CONCAT %w2258:wire(6), #4'd8, %w1589, %w1590  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:89:44-64"]
       YIELD %w2258  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:89:21-64"]
     }{
       YIELD #6'bxxxxxx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:89:21-64"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:89:21-64"]
-    NOT %w1689:wire(1), %w2508  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:209:25-35"]
-    SPLICE %w1833:wire(2), %w1986, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:78:11-37", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:53-71", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:22-95"]
-    ICMP_EQ %w1860:wire(1), %w1833, #2'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:37:3-21", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:53-71"]
-    SPLICE %w1618:wire(1), %w1986, #32'd2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:38:12-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:81:26-58", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:25-38"]
-    NOT %w1871:wire(1), %w1618  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:38:12-25"]
-    AND %w1873:wire(1), %w1795, %w1871  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:38:3-25"]
-    OR %w1875:wire(1), %w1873, %w1860, %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:35.2-37.22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:35.2-36.8", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:35.2-38.26"]
-    ICMP_WEQ %w239:wire(1), #1'd0, %w1875  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:40:18-67"]
-    IF %b623:block, %b624:block, %w1848:wire(1), %w239 {
-      AND %w232:wire(1), %w1689, %w637  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:40:47-65"]
-      YIELD %w232  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:40:18-67"]
-    }{
-      YIELD #1'bx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:40:18-67"]
-    }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:40:18-67"]
-    TRUNC %w2110:wire(2), %w1986  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:81:38-57"]
-    ICMP_EQ %w1754:wire(1), %w2110, #2'd3  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:81:38-57"]
+    SPLICE %w1618:wire(1), %w1986, #32'd2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:81:26-58", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:38:12-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:25-38"]
+    TRUNC %w364:wire(2), %w1986  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:81:38-57"]
+    ICMP_EQ %w1754:wire(1), %w364, #2'd3  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:81:38-57"]
     OR %w2171:wire(1), %w1754, %w1618  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:81:26-58"]
-    NOT %w1859:wire(1), %w1746  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:91:50-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:112:31-41", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:99:28-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_top.v:570:21-30"]
-    AND %w229:wire(1), %w1802, %w1859, %w2566  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:112:31-53", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:112:31-65"]
-    ICMP_WEQ %w2335:wire(1), #1'd1, %w229  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:22-66"]
-    IF %b771:block, %b589:block, %w2146:wire(1), %w2335 {
-      AND %w2163:wire(1), %w530, %w2171  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:33-57"]
-      YIELD %w2163  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:22-66"]
+    NOT %w646:wire(1), %w1941  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:91:50-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:112:31-41", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:99:28-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_top.v:570:21-30"]
+    AND %w1606:wire(1), %w646, %w2030, %w1826  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:112:31-53", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:112:31-65"]
+    ICMP_WEQ %w1956:wire(1), #1'd1, %w1606  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:22-66"]
+    IF %b655:block, %b791:block, %w2416:wire(1), %w1956 {
+      AND %w2432:wire(1), %w530, %w2171  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:33-57"]
+      YIELD %w2432  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:22-66"]
     }{
       YIELD #1'bx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:22-66"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:22-66"]
     LOAD %w1543:wire(1), %r652  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:87:66-87"]
     LOAD %w658:wire(1), %r649  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:70:48-64"]
+    NOT %w1743:wire(1), %w2487  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:209:25-35"]
+    SPLICE %w371:wire(2), %w1986, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:53-71", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:22-95", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:78:11-37", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:37:3-21"]
+    ICMP_EQ %w1808:wire(1), %w371, #2'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:53-71", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:37:3-21"]
+    NOT %w1871:wire(1), %w1618  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:38:12-25"]
+    AND %w1873:wire(1), %w1707, %w1871  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:38:3-25"]
+    OR %w1875:wire(1), %w1873, %w667, %w1808  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:35.2-37.22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:35.2-36.8", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:35.2-38.26"]
+    ICMP_WEQ %w239:wire(1), #1'd0, %w1875  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:40:18-67"]
+    IF %b623:block, %b624:block, %w1848:wire(1), %w239 {
+      AND %w232:wire(1), %w1743, %w637  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:40:47-65"]
+      YIELD %w232  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:40:18-67"]
+    }{
+      YIELD #1'bx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:40:18-67"]
+    }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:40:18-67"]
     ICMP_EQ %w1783:wire(1), %w1986, #3'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:84:21-39", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:80:26-44", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:85:21-39", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:83:21-39", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:82:21-39"]
-    ICMP_WEQ %w1907:wire(1), #1'd0, %w1783  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:92.20-94.17"]
-    IF %b588:block, %b596:block, %w2177:wire(1), %w1907 {
-      ASSUME %w1798:wire(1), %w1788, %w2455  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:93.6-94.17"]
-      MUX %w1772:wire(1), %w1987, %w1798, #1'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:93.6-94.17"]
-      YIELD %w1772  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:92.20-94.17"]
+    ICMP_WEQ %w1683:wire(1), #1'd0, %w1783  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:92.20-94.17"]
+    IF %b562:block, %b761:block, %w1701:wire(1), %w1683 {
+      ASSUME %w1860:wire(1), %w1788, %w2455  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:93.6-94.17"]
+      MUX %w1700:wire(1), %w1987, %w1860, #1'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:93.6-94.17"]
+      YIELD %w1700  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:92.20-94.17"]
     }{
       YIELD #1'bx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:92.20-94.17"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:92.20-94.17"]
-    LOAD %w1959:wire(1), %r620  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:78:22-42"]
+    LOAD %w1930:wire(1), %r620  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:78:22-42"]
     LOAD %w664:wire(1), %r676  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:46-51"]
-    TRUNC %w1916:wire(2), %w2065  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:86:36-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:72-89"]
-    AND %w2215:wire(1), %w1746, %w2566, %w2542  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:137:18-39", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:137:18-51"]
+    TRUNC %w1567:wire(2), %w2065  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:86:36-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:72-89"]
+    AND %w2215:wire(1), %w2030, %w1941, %w2542  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:137:18-39", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:137:18-51"]
     AND %w1553:wire(1), %w654, %w2533  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:190:29-41"]
-    OR %w2173:wire(1), %w2334, %w1553  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:190:21-42"]
+    OR %w2173:wire(1), %w1651, %w1553  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:190:21-42"]
     AND %w2182:wire(1), %w2173, %w2215  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:194:29-47"]
-    AND %w1755:wire(1), %w650, %w2182  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:129:19-43"]
+    AND %w1693:wire(1), %w650, %w2182  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:129:19-43"]
     ICMP_NE %w2368:wire(1), %w2320, #4'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:207:21-29"]
-    NOT %w1150:wire(1), %w2334  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:197:54-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:196:54-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:150:29-38"]
+    NOT %w1150:wire(1), %w1651  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:197:54-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:196:54-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:150:29-38"]
     AND %w1094:wire(1), %w1150, %w651, %w2215  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:197:29-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:197:29-59"]
     ICMP_WEQ %w2333:wire(1), #1'd1, %w1783  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:92.20-94.17"]
     TRUNC %w2463:wire(1), %w1422
-    ASSUME %w2589:wire(1), %w2463, %w2333  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:92.20-94.17"]
-    MUX %w2178:wire(1), %w1783, %w2589, %w2177  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:92.20-94.17"]
-    AND %w626:wire(1), %w2178, %w1094, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:86:11-29", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:86:8-40"]
+    ASSUME %w2585:wire(1), %w2463, %w2333  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:92.20-94.17"]
+    MUX %w1809:wire(1), %w1783, %w2585, %w1701  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:92.20-94.17"]
+    AND %w626:wire(1), %w1809, %w2368, %w1094  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:86:11-29", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:86:8-40"]
     NOT %w2247:wire(1), %w2215  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:29-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:29-43", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:29-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:54-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:38-43", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:46-51"]
-    OR %w877:wire(1), %w654, %w2334, %w664, %w2247  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:29-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:29-43", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:29-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:54-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:38-43", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:46-51"]
+    OR %w877:wire(1), %w654, %w1651, %w2247, %w664  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:29-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:29-43", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:29-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:54-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:38-43", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:46-51"]
     NOT %w675:wire(1), %w877  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:29-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:29-43", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:29-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:54-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:38-43", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:195:46-51"]
-    TRUNC %w1659:wire(1), %w2320
+    TRUNC %w2503:wire(1), %w2320
     ICMP_EQ %w2359:wire(1), %w1986, #3'd3  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:88:22-40"]
-    AND %w2361:wire(1), %w2359, %w1659  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:88:21-52"]
+    AND %w2361:wire(1), %w2359, %w2503  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:88:21-52"]
     ICMP_EQ %w807:wire(1), %w1986, #3'd2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:87:22-40"]
-    AND %w856:wire(1), %w1758, %w807  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:87:21-52"]
-    AND %w2365:wire(1), %w1758, %w1783  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:85:20-51"]
-    AND %w2348:wire(1), %w2365, %w1959  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:78:22-42"]
+    AND %w856:wire(1), %w2518, %w807  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:87:21-52"]
+    AND %w2365:wire(1), %w2518, %w1783  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:85:20-51"]
+    AND %w2348:wire(1), %w2365, %w1930  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:78:22-42"]
     OR %w630:wire(1), %w856, %w2361, %w2348  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:78:47-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:78:21-65"]
     AND %w2216:wire(1), %w675, %w630, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:84:25-44", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:84:22-56"]
-    OR %w628:wire(1), %w2216, %w626, %w1755  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:84.21-85.19", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:84.21-86.41"]
-    TRUNC %w1913:wire(1), %w2217
-    ICMP_WEQ %w1573:wire(1), #1'd0, %w2508  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:66:19-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:38-112"]
-    ASSUME %w1390:wire(1), %w1913, %w1573  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:66:19-50"]
-    ICMP_WEQ %w1570:wire(1), #1'd1, %w2508  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:66:19-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:38-112"]
+    OR %w628:wire(1), %w2216, %w1693, %w626  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:84.21-85.19", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:84.21-86.41"]
+    TRUNC %w351:wire(1), %w480
+    ICMP_WEQ %w1573:wire(1), #1'd0, %w2487  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:66:19-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:38-112"]
+    ASSUME %w1390:wire(1), %w351, %w1573  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:66:19-50"]
+    ICMP_WEQ %w1570:wire(1), #1'd1, %w2487  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:66:19-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:38-112"]
     SPLICE %w2501:wire(1), %w2483, #32'd4
     ASSUME %w1571:wire(1), %w2501, %w1570  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:66:19-50"]
-    MUX %w1576:wire(1), %w2508, %w1571, %w1390  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:66:19-50"]
-    ICMP_EQ %w1394:wire(1), %w1916, #2'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:68:21-51"]
+    MUX %w1576:wire(1), %w2487, %w1571, %w1390  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:66:19-50"]
+    ICMP_EQ %w1394:wire(1), %w1567, #2'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:68:21-51"]
     ICMP_WEQ %w1380:wire(1), #1'd0, %w1394  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:68.20-72.15"]
     IF %b250:block, %b775:block, %w408:wire(1), %w1380 {
-      ICMP_EQ %w1401:wire(1), %w1916, #2'd2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:69:7-37"]
+      ICMP_EQ %w1401:wire(1), %w1567, #2'd2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:69:7-37"]
       ICMP_WEQ %w1320:wire(1), #1'd1, %w1401  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:69.6-72.15"]
       IF %b58:block, %b59:block, %w631:wire(1), %w1320 {
         OR %w1560:wire(1), %w1576, %w628  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:69:41-52"]
@@ -417,7 +417,7 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
       }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:69.6-72.15"]
       ICMP_WEQ %w1881:wire(1), #1'd0, %w1401  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:69.6-72.15"]
       IF %b524:block, %b476:block, %w446:wire(1), %w1881 {
-        ICMP_EQ %w1882:wire(1), %w1916, #2'd3  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:70:7-37"]
+        ICMP_EQ %w1882:wire(1), %w1567, #2'd3  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:70:7-37"]
         ICMP_WEQ %w2442:wire(1), #1'd1, %w1882  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:70.6-72.15"]
         IF %b526:block, %b525:block, %w344:wire(1), %w2442 {
           NOT %w394:wire(1), %w1576  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:70:51-53"]
@@ -428,7 +428,7 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
         }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:70.6-72.15"]
         ICMP_WEQ %w348:wire(1), #1'd0, %w1882  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:70.6-72.15"]
         IF %b528:block, %b742:block, %w461:wire(1), %w348 {
-          ICMP_EQ %w495:wire(1), %w1916, #2'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:71:7-37"]
+          ICMP_EQ %w495:wire(1), %w1567, #2'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:71:7-37"]
           ASSUME %w464:wire(1), %w628, %w495  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:71.6-72.15"]
           YIELD %w464  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:70.6-72.15"]
         }{
@@ -445,39 +445,39 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
       YIELD #1'bx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:68.20-72.15"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:68.20-72.15"]
     ADD %w2492:wire(5), %w516, #5'd28  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:100:18-24", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:100:18-22"]
-    TRUNC %w1970:wire(1), %w2492  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:78:14-31"]
-    ICMP_WEQ %w2372:wire(1), #1'd0, %w1970  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:86.27-88.19", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:90:27-53"]
+    TRUNC %w1963:wire(1), %w2492  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:78:14-31"]
+    ICMP_WEQ %w2372:wire(1), #1'd0, %w1963  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:86.27-88.19", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:90:27-53"]
     MUX %w2210:wire(6), %w2208, #6'd35, %w2201  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:88:21-61"]
-    ASSUME %w2140:wire(6), %w2210, %w2372  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:90:27-53"]
-    ICMP_WEQ %w2563:wire(1), #1'd1, %w1970  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:86.27-88.19", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:90:27-53"]
+    ASSUME %w1604:wire(6), %w2210, %w2372  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:90:27-53"]
+    ICMP_WEQ %w2563:wire(1), #1'd1, %w1963  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:86.27-88.19", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:90:27-53"]
     MUX %w2260:wire(6), %w2208, #6'd34, %w2252  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:89:21-64"]
     ASSUME %w2261:wire(6), %w2260, %w2563  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:90:27-53"]
-    MUX %w2212:wire(6), %w1970, %w2261, %w2140  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:90:27-53"]
+    MUX %w2212:wire(6), %w1963, %w2261, %w1604  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:90:27-53"]
     SPLICE %w1596:wire(4), %w2492, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:94:14-46"]
     CONCAT %w2547:wire(10), %w2212, %w1596  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:94:14-46"]
     ASSUME %w2376:wire(2), %w1991, %w2372  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:86.27-88.19"]
-    TRUNC %w2503:wire(2), %w1988
-    ASSUME %w1963:wire(2), %w2503, %w2563  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:86.27-88.19"]
-    MUX %w2373:wire(2), %w1970, %w1963, %w2376  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:86.27-88.19"]
+    TRUNC %w1737:wire(2), %w1988
+    ASSUME %w1971:wire(2), %w1737, %w2563  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:86.27-88.19"]
+    MUX %w2373:wire(2), %w1963, %w1971, %w2376  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:86.27-88.19"]
+    AND %w2550:wire(1), %w1963, %w1884  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:98:40-55"]
     AND %w2554:wire(1), %w2317, %w1870  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:98:20-35"]
-    AND %w2550:wire(1), %w1970, %w1884  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:98:40-55"]
-    OR %w2546:wire(1), %w2550, %w2554  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:98:19-56"]
+    OR %w2546:wire(1), %w2554, %w2550  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:98:19-56"]
     ICMP_CEQ %w2596:wire(1), %w2546, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:23.7-24.29"]
-    IF %b845:block, %b493:block, %w1844:wire(1152), %w2596 {
+    IF %b845:block, %b493:block, %w2198:wire(1152), %w2596 {
       ZEXT %w2568:wire(32), %w2547  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:24:2-17"]
       GEP %2:ptr, #32'd0, %w2568, #32'd2, #32'h00000240  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:24:2-28"]
-      INSERT %w858:wire(1152), %w1648, %w2373, %2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:24:2-28"]
-      YIELD %w858  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:23.7-24.29"]
+      INSERT %w2200:wire(1152), %w1289, %w2373, %2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:24:2-28"]
+      YIELD %w2200  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:23.7-24.29"]
     }{
-      YIELD %w1648  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:23.7-24.29"]
+      YIELD %w1289  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:23.7-24.29"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:23.7-24.29"]
-    LOAD %w2179:wire(1), %r348  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
+    LOAD %w2199:wire(1), %r348  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
     TRUNC %w1558:wire(1), %w516  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:136:21-34"]
     SPLICE %w2485:wire(5), %w2483, #32'd4
     ZEXT %w2565:wire(6), %w2485  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:101:21-40"]
     ICMP_WEQ %w1619:wire(1), #1'd0, %w1558  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:120:26-52"]
     ASSUME %w2581:wire(6), %w2565, %w1619  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:120:26-52"]
-    AND %w2570:wire(1), %w651, %w1746, %w2566, %w2538  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:146:24-52", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:146:24-45", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:146:24-65"]
+    AND %w2570:wire(1), %w2030, %w651, %w1941, %w2538  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:146:24-52", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:146:24-45", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:146:24-65"]
     OR %w2184:wire(1), %w2570, %w2182, %w2208  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:122:21-36", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:122:21-47"]
     CONCAT %w2211:wire(2), %w1589, %w1590  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:202:29-56"]
     REPEAT %w1266:wire(2), %w2182  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:125:41-54"]
@@ -485,72 +485,72 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     CONCAT %w1717:wire(2), %w2570, #1'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:125:24-37"]
     NOT %w2202:wire(1), %w2184  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:122:19-48"]
     REPEAT %w1165:wire(2), %w2202  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:125:72-84"]
-    TRUNC %w364:wire(2), %w639
-    AND %w1128:wire(2), %w364, %w1165  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:125:72-103"]
+    TRUNC %w1815:wire(2), %w639
+    AND %w1128:wire(2), %w1815, %w1165  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:125:72-103"]
     ZEXT %w2204:wire(2), %w2208  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:125:8-21"]
     OR %w1124:wire(2), %w2204, %w1128, %w1717, %w1195  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:125:8-68", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:125:8-37", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:125:8-104"]
-    SPLICE %w1749:wire(3), %w639, #32'd2
+    SPLICE %w1745:wire(3), %w639, #32'd2
     REPEAT %w1605:wire(3), %w2202  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:124:27-39"]
-    AND %w1613:wire(3), %w1605, %w1749  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:124:8-39"]
+    AND %w1613:wire(3), %w1605, %w1745  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:124:8-39"]
     CONCAT %w1087:wire(6), %w2184, %w1613, %w1124  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:123.21-125.105"]
     ICMP_WEQ %w1615:wire(1), #1'd1, %w1558  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:120:26-52"]
     ASSUME %w1621:wire(6), %w1087, %w1615  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:120:26-52"]
     MUX %w1554:wire(6), %w1558, %w1621, %w2581  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:120:26-52"]
     SPLICE %w108:wire(4), %w516, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:124:14-46"]
     CONCAT %w2029:wire(10), %w1554, %w108  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:124:14-46"]
-    ICMP_WEQ %w2576:wire(1), #1'd1, %w2179  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
+    ICMP_WEQ %w2576:wire(1), #1'd1, %w2199  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
     IF %b846:block, %b836:block, %w1625:wire(2), %w2576 {
       ZEXT %w1623:wire(32), %w2029  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:24-39"]
       GEP %3:ptr, #32'd0, %w1623, #32'd2, #32'h00000240  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
-      SPLICE %w2011:wire(2), %w1648, %3  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
-      YIELD %w2011  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
+      SPLICE %w2305:wire(2), %w1289, %3  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
+      YIELD %w2305  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
     }{
       YIELD #2'bxx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
-    LOAD %w2008:wire(1), %r667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:96-99"]
+    LOAD %w2304:wire(1), %r667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:96-99"]
     NOT %w2478:wire(1), %w1838  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:161:16-35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:20-47", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:20-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:37-47"]
     ICMP_WEQ %w2017:wire(1), #1'd0, %w2478  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:64:23-63", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:66:10-43", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:67:22-42"]
     SPLICE %w2082:wire(30), %w642, #32'd2
     ICMP_WEQ %w1927:wire(1), #1'd1, %w2478  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:64:23-63", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:66:10-43", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:67:22-42"]
-    ZEXT %w2523:wire(2), %w2008  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:96-99"]
-    NOT %w2553:wire(1), %w2566  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:126:23-33", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:100:28-38"]
-    AND %w1653:wire(1), %w1783, %w1659  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:82:20-51"]
-    TRUNC %w1813:wire(2), %w1872  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:105:43-63", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:119:28-48"]
-    ICMP_EQ %w2139:wire(1), %w1813, #2'd3  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:105:68-88", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:119:28-48"]
-    ICMP_EQ %w2150:wire(1), %w1813, #2'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:105:43-63", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:220:32-52"]
-    OR %w2145:wire(1), %w2150, %w2139  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:105:42-89"]
-    AND %w2147:wire(1), %w1746, %w2145  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:105:29-90"]
+    ZEXT %w2523:wire(2), %w2304  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:96-99"]
+    NOT %w2553:wire(1), %w2030  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:126:23-33", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:100:28-38"]
+    AND %w1653:wire(1), %w1783, %w2503  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:82:20-51"]
+    TRUNC %w1659:wire(2), %w1872
+    ICMP_EQ %w2156:wire(1), %w1659, #2'd3  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:119:28-48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:105:68-88"]
+    ICMP_EQ %w2150:wire(1), %w1659, #2'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:105:43-63", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:220:32-52"]
+    OR %w2145:wire(1), %w2150, %w2156  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:105:42-89"]
+    AND %w2147:wire(1), %w1941, %w2145  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:105:29-90"]
     AND %w2296:wire(1), %w1653, %w2147  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:44:24-42"]
     NOT %w2522:wire(1), %w2296  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:83-91"]
     AND %w2516:wire(1), %w530, %w2522, %w2553  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:59-80", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:59-91"]
     ZEXT %w2520:wire(2), %w2516  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:52-93"]
-    SPLICE %w1555:wire(1), %w1872, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:118:27-48"]
-    NOT %w2401:wire(1), %w1555  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:99:42-52"]
-    AND %w2417:wire(1), %w1802, %w2401  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:99:42-64"]
-    OR %w2418:wire(1), %w1859, %w2417  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:99:28-65"]
-    AND %w1923:wire(1), %w2418, %w1913  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:26-47"]
+    SPLICE %w1552:wire(1), %w1872, #32'd1
+    NOT %w2401:wire(1), %w1552  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:99:42-52"]
+    AND %w2417:wire(1), %w1826, %w2401  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:99:42-64"]
+    OR %w2418:wire(1), %w646, %w2417  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:99:28-65"]
+    AND %w1923:wire(1), %w2418, %w351  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:26-47"]
     ZEXT %w2298:wire(2), %w1923  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:19-49"]
     ADD %w1627:wire(2), %w2298, %w2520, %w2523  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:19-93", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:19-99"]
     TRUNC %w1629:wire(1), %w1627  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:11-99"]
     ASSUME %w1084:wire(1), %w1629, %w1927  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:67:22-42", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:64:23-63"]
-    TRUNC %w371:wire(6), %w1646
-    ADD %w1821:wire(6), %w371, #6'd63  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:76:38-51"]
-    SPLICE %w67:wire(1), %w1646, #32'd7
-    CONCAT %w1824:wire(8), %w2097, %w67, %w1821  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:76:21-52"]
-    ICMP_WEQ %w1843:wire(1), #1'd1, %w2506  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:82.27-86.26"]
-    ASSUME %w1747:wire(8), %w1824, %w1843  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:82.27-86.26"]
-    MUX %w2118:wire(8), %w2506, %w1747, %w2117  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:82.27-86.26"]
-    SPLICE %w1847:wire(1), %w2118, #32'd5  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:88:11-35"]
-    OR %w2103:wire(1), %w1847, %w2508  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:125-147"]
-    AND %w2105:wire(1), %w1845, %w2273, %w2103  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:99-121", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:99-148"]
     NOT %w2102:wire(1), %w2100  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84.2-85.52", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:2-65", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84.2-85.64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:2-12", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:16-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:28-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:54-64", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:84:41-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:3-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:41-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:15-25", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:85:28-38"]
-    OR %w1679:wire(1), %w1746, %w2208  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:49-74"]
-    AND %w1681:wire(1), %w2102, %w1679  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:48-92"]
-    OR %w1790:wire(1), %w2478, %w1681  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:38-93"]
-    AND %w1687:wire(1), %w1790, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:26-94"]
-    OR %w520:wire(1), %w1687, %w2105  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:25-149"]
+    OR %w2329:wire(1), %w1941, %w2208  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:49-74"]
+    AND %w2163:wire(1), %w2102, %w2329  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:48-92"]
+    OR %w2109:wire(1), %w2478, %w2163  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:38-93"]
+    AND %w2110:wire(1), %w2368, %w2109  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:26-94"]
+    TRUNC %w1703:wire(6), %w2217
+    ADD %w1821:wire(6), %w1703, #6'd63  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:76:38-51"]
+    SPLICE %w1799:wire(1), %w2217, #32'd7
+    CONCAT %w1824:wire(8), %w2097, %w1799, %w1821  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:76:21-52"]
+    ICMP_WEQ %w1843:wire(1), #1'd1, %w2506  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:82.27-86.26"]
+    ASSUME %w1749:wire(8), %w1824, %w1843  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:82.27-86.26"]
+    MUX %w2118:wire(8), %w2506, %w1749, %w2117  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:82.27-86.26"]
+    SPLICE %w1847:wire(1), %w2118, #32'd5  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:88:11-35"]
+    OR %w2103:wire(1), %w1847, %w2487  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:125-147"]
+    AND %w2105:wire(1), %w2103, %w2527, %w1845  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:99-121", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:99-148"]
+    OR %w520:wire(1), %w2105, %w2110  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:139:25-149"]
     ICMP_CEQ %w1925:wire(1), %w520, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:63.6-64.77"]
-    IF %b638:block, %b511:block, %w2499:wire(30), %w1925 {
+    IF %b638:block, %b511:block, %w1854:wire(30), %w1925 {
       IF %b320:block, %b662:block, %w2018:wire(1), %w2017 {
         SPLICE %w2069:wire(1), %w642, #32'd31
         AND %w1933:wire(1), %w1836, %w2069  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:64:39-61"]
@@ -565,39 +565,39 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     }{
       YIELD %w2082  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:63.6-64.77"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:63.6-64.77"]
-    SPLICE %w1880:wire(1), %w642, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:67:21-52", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:42:54-71", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:44:63-72"]
+    SPLICE %w1633:wire(1), %w642, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:67:21-52", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:42:54-71", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:44:63-72"]
     TRUNC %w2025:wire(2), %w642
-    SPLICE %w1575:wire(1), %w2320, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:83:20-51"]
-    AND %w2330:wire(1), %w1783, %w1575  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:83:20-51"]
+    SPLICE %w1538:wire(1), %w2320, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:83:20-51"]
+    AND %w2330:wire(1), %w1783, %w1538  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:83:20-51"]
     OR %w1191:wire(1), %w2330, %w1653  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:66:20-35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:75:45-61"]
     ASSUME %w1086:wire(1), %w1191, %w1927  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:66:10-43"]
     ASSUME %w1066:wire(1), %w520, %w2017  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:66:10-43"]
     MUX %w1088:wire(1), %w1838, %w1066, %w1086  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:66:10-43"]
     ICMP_CEQ %w1009:wire(1), %w1088, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:66.6-67.53"]
-    IF %b758:block, %b510:block, %w2444:wire(2), %w1009 {
+    IF %b758:block, %b510:block, %w1469:wire(2), %w1009 {
       SPLICE %w2036:wire(1), %w642, #32'd2
       ASSUME %w1095:wire(1), %w2036, %w2017  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:67:22-42"]
       MUX %w949:wire(1), %w1838, %w1095, %w1084  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:67:22-42"]
-      CONCAT %w405:wire(2), %w949, %w1880  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:67:21-52"]
+      CONCAT %w405:wire(2), %w949, %w1633  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:67:21-52"]
       YIELD %w405  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:66.6-67.53"]
     }{
       YIELD %w2025  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:66.6-67.53"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:66.6-67.53"]
     ICMP_WEQ %w1979:wire(1), #1'd1, %w1845  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:22-95"]
     IF %b604:block, %b657:block, %w1814:wire(1), %w1979 {
-      AND %w1811:wire(1), %w2478, %w1860, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:36-49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:36-72"]
+      AND %w1811:wire(1), %w2478, %w1808, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:36-49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:36-72"]
       YIELD %w1811  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:22-95"]
     }{
       YIELD #1'bx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:22-95"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:22-95"]
-    OR %w1948:wire(1), %w1618, %w1880  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:25-34"]
-    SPLICE %w1815:wire(1), %w1986, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:81:38-57", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:9-22"]
-    OR %w1946:wire(1), %w1815, %w1880  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:25-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:9-22"]
-    TRUNC %w1965:wire(1), %w642  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:57:37-65", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:70:16-35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48:9-18"]
-    OR %w1940:wire(1), %w1880, %w1965  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48:9-30", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48:9-18", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48:21-30"]
-    OR %w1928:wire(1), %w1815, %w1618  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:9-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:25-38"]
-    OR %w1952:wire(1), %w1618, %w1965  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:25-34"]
-    AND %w1929:wire(1), %w1952, %w1928, %w1940, %w1946, %w1948  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48.8-51.35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48.8-50.35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48.8-49.39", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48.8-52.35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:25-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:25-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:25-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:9-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:25-38"]
+    TRUNC %w1966:wire(1), %w642  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:57:37-65", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:70:16-35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48:9-18"]
+    OR %w1940:wire(1), %w1633, %w1966  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48:9-30", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48:9-18", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48:21-30"]
+    SPLICE %w1936:wire(1), %w1986, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:9-22"]
+    OR %w1928:wire(1), %w1618, %w1936  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:9-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:25-38"]
+    OR %w1946:wire(1), %w1633, %w1936  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:25-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:9-22"]
+    OR %w1948:wire(1), %w1633, %w1618  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:25-34"]
+    OR %w1952:wire(1), %w1618, %w1966  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:25-34"]
+    AND %w1929:wire(1), %w1952, %w1948, %w1946, %w1928, %w1940  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48.8-51.35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48.8-50.35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48.8-49.39", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48.8-52.35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:25-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:25-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:25-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:9-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:25-38"]
     NOT %w1951:wire(1), %w1929  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48.8-51.35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48.8-50.35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48.8-49.39", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:48.8-52.35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:51:25-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:25-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:52:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:9-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:50:25-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:9-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:9-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:49:25-38"]
     ICMP_WEQ %w1817:wire(1), #1'd0, %w1845  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:22-95"]
     IF %b656:block, %b639:block, %w1949:wire(1), %w1817 {
@@ -617,28 +617,28 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     }{
       YIELD #1'bx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:75:22-109"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:75:22-109"]
-    AND %w2430:wire(1), %w520, %w1965  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:70:16-35"]
-    ICMP_WEQ %w2109:wire(1), #1'd0, %w229  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:22-66"]
-    ASSUME %w2329:wire(1), %w2430, %w2109  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:22-66"]
-    MUX %w2113:wire(1), %w229, %w2146, %w2329  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:22-66"]
-    ZEXT %w1761:wire(2), %w2113  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:87:57-65"]
+    AND %w2430:wire(1), %w1966, %w520  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:70:16-35"]
+    ICMP_WEQ %w2434:wire(1), #1'd0, %w1606  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:22-66"]
+    ASSUME %w1980:wire(1), %w2430, %w2434  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:22-66"]
+    MUX %w2405:wire(1), %w1606, %w2416, %w1980  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:86:22-66"]
+    ZEXT %w1761:wire(2), %w2405  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:87:57-65"]
     ZEXT %w1767:wire(2), %w1543  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:87:66-87"]
     TRUNC %w2456:wire(1), %w2458
-    TRUNC %w1693:wire(3), %w1872
-    ICMP_EQ %w2161:wire(1), %w1693, #3'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:118:27-48"]
-    SPLICE %w2156:wire(2), %w1872, #32'd3
-    ICMP_EQ %w1879:wire(1), %w2156, #2'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:121:28-48"]
-    AND %w265:wire(1), %w2334, %w1746, %w2566  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:120:28-49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:120:27-57"]
-    OR %w1809:wire(1), %w265, %w1879, %w2139, %w2161  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:118.26-120.57", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:118.26-119.49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:118.26-121.49"]
-    AND %w2166:wire(1), %w1809, %w2456  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:85:22-40"]
+    AND %w2189:wire(1), %w1651, %w2030, %w1941  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:120:28-49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:120:27-57"]
+    SPLICE %w1684:wire(2), %w1872, #32'd3
+    ICMP_EQ %w2119:wire(1), %w1684, #2'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:121:28-48"]
+    TRUNC %w1271:wire(3), %w1872
+    ICMP_EQ %w2161:wire(1), %w1271, #3'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:118:27-48"]
+    OR %w2120:wire(1), %w2161, %w2156, %w2119, %w2189  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:118.26-120.57", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:118.26-119.49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:118.26-121.49"]
+    AND %w2166:wire(1), %w2120, %w2456  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:85:22-40"]
     ZEXT %w1764:wire(2), %w2166  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:87:48-56"]
     ADD %w1769:wire(2), %w1764, %w1767, %w1761  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:87:48-65", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:87:48-87"]
     TRUNC %w1771:wire(1), %w1769  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:87:11-87"]
     NOT %w1774:wire(1), %w1653  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:97:59-66"]
     AND %w1776:wire(1), %w1774, %w1771  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:97:39-66"]
     ZEXT %w1778:wire(2), %w658  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:70:48-64"]
-    SPLICE %w1567:wire(1), %w2320, #32'd2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:84:20-51"]
-    AND %w1785:wire(1), %w1567, %w1783  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:84:20-51"]
+    SPLICE %w1917:wire(1), %w2320, #32'd2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:84:20-51"]
+    AND %w1785:wire(1), %w1917, %w1783  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:84:20-51"]
     ZEXT %w2349:wire(2), %w1785  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:70:41-47"]
     ZEXT %w2347:wire(2), %w2456  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:70:38-40"]
     ADD %w1779:wire(2), %w2347, %w2349, %w1778  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:70:38-47", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:70:38-64"]
@@ -654,81 +654,81 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     }{
       YIELD #1'bx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:75:22-109"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:75:22-109"]
-    STORE_DEFER %w1844, %r688, %0
-    AND %w325:wire(1), %w1802, %w1746  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:113:31-52", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:126:23-45", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:126:23-57"]
-    OR %w2561:wire(1), %w2231, %w1802  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:23-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:23-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:23-33", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:36-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:49-59"]
+    STORE_DEFER %w2198, %r688, %0
+    AND %w325:wire(1), %w1826, %w1941  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:113:31-52", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:126:23-45", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:126:23-57"]
+    OR %w2561:wire(1), %w1826, %w1959  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:23-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:23-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:23-33", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:36-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:49-59"]
     NOT %w2551:wire(1), %w2561  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:23-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:23-59", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:23-33", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:36-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:127:49-59"]
-    OR %w1657:wire(1), %w2566, %w325, %w2551  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:125.21-126.58", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:125.21-127.60"]
-    AND %w2172:wire(1), %w1657, %w1838  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:125:24-41"]
+    OR %w1657:wire(1), %w2030, %w325, %w2551  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:125.21-126.58", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:125.21-127.60"]
+    AND %w2172:wire(1), %w1838, %w1657  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:125:24-41"]
     ICMP_NE %w2425:wire(1), %w893, #5'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:62:36-47"]
-    AND %w2427:wire(1), %w2172, %w2425  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:62:24-48"]
-    OR %w1710:wire(1), %w2208, %w2427  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:91:38-53"]
+    AND %w2427:wire(1), %w2425, %w2172  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:62:24-48"]
+    OR %w1710:wire(1), %w2427, %w2208  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:91:38-53"]
     AND %w2183:wire(1), %w1710, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:91:26-54"]
-    ICMP_CEQ %w1578:wire(1), %w1970, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:103.7-106.10"]
-    MUX %w2106:wire(1), %w1578, %w2183, %w1870  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:103.7-106.10"]
-    STORE_DEFER %w2106, %r697, %0
+    ICMP_CEQ %w1578:wire(1), %w1963, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:103.7-106.10"]
+    MUX %w1842:wire(1), %w1578, %w2183, %w1870  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:103.7-106.10"]
+    STORE_DEFER %w1842, %r697, %0
     OR %w2228:wire(1), %w2182, %w2208  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:92:38-55"]
     AND %w2197:wire(1), %w2228, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:92:26-56"]
-    MUX %w2122:wire(1), %w1578, %w2197, %w1884  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:103.7-106.10"]
-    STORE_DEFER %w2122, %r698, %0
-    AND %w1508:wire(1), %w229, %w1776  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:83:20-57"]
+    MUX %w2179:wire(1), %w1578, %w2197, %w1884  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:103.7-106.10"]
+    STORE_DEFER %w2179, %r698, %0
+    AND %w1508:wire(1), %w1776, %w1606  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:83:20-57"]
     AND %w1727:wire(1), %w1780, %w325  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:83:62-92"]
     OR %w1728:wire(1), %w1727, %w1508  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:83:19-93"]
-    AND %w1076:wire(1), %w2215, %w628  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:68:8-35"]
-    NOT %w2280:wire(1), %w1802  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:221:43-53", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:225:65-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:91:25-35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:110:26-36"]
-    AND %w1863:wire(1), %w1859, %w2566, %w2280  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:91:25-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:91:25-47", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:91:25-73"]
+    AND %w1076:wire(1), %w628, %w2215  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:68:8-35"]
+    NOT %w2123:wire(1), %w1826  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:110:26-36", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:221:43-53", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:225:65-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:91:25-35"]
+    AND %w648:wire(1), %w646, %w2030, %w2123  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:91:25-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:91:25-47", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:91:25-73"]
+    XOR %w1690:wire(1), %w2097, %w351  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:31-45"]
+    AND %w189:wire(1), %w1690, %w229  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:30-67"]
+    AND %w265:wire(1), %w667, %w2097, %w351  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:72-98", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:72-106"]
+    OR %w190:wire(1), %w265, %w189  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:29-107"]
+    AND %w192:wire(1), %w190, %w2487  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:77:19-49"]
     ZEXT %w2185:wire(2), %w656  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:45:47-55"]
-    AND %w2269:wire(1), %w2231, %w1836  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:165:47-64"]
-    OR %w2271:wire(1), %w2269, %w1795, %w1746, %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:165:22-65", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:165:22-43", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:165:22-77"]
+    AND %w2269:wire(1), %w1959, %w1836  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:165:47-64"]
+    OR %w2271:wire(1), %w2269, %w1707, %w667, %w1941  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:165:22-65", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:165:22-43", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:165:22-77"]
     XOR %w2207:wire(1), %w2097, %w2271  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:43:23-40"]
     ZEXT %w2209:wire(2), %w2207  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:45:41-46"]
-    ZEXT %w1644:wire(2), %w1913  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:45:35-40"]
+    ZEXT %w1644:wire(2), %w351  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:45:35-40"]
     ADD %w2219:wire(2), %w1644, %w2209, %w2185  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:45:35-46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:45:35-55"]
     TRUNC %w1545:wire(1), %w2219  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:45:11-55"]
     ICMP_EQ %w1678:wire(1), %w2065, #3'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:231:31-47"]
-    AND %w1980:wire(1), %w1545, %w1678  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:75:19-48"]
+    AND %w1679:wire(1), %w1545, %w1678  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:75:19-48"]
     SPLICE %w2517:wire(2), %w2065, #32'd1
     ICMP_EQ %w2314:wire(1), %w2517, #2'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:232:31-51"]
-    AND %w1604:wire(1), %w1653, %w2035  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:67:27-41"]
-    AND %w2434:wire(1), %w1604, %w2314  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:76:19-48"]
-    AND %w2189:wire(1), %w2097, %w1913, %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:72-98", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:72-106"]
-    XOR %w1690:wire(1), %w2097, %w1913  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:31-45"]
-    AND %w2225:wire(1), %w1690, %w1606  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:30-67"]
-    OR %w2190:wire(1), %w2225, %w2189  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:65:29-107"]
-    AND %w2405:wire(1), %w2190, %w2508  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:77:19-49"]
-    OR %w2407:wire(1), %w2405, %w2434, %w2430, %w1980  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:74.18-76.49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:74.18-75.49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:74.18-77.50"]
-    AND %w866:wire(1), %w1863, %w2407  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:67:8-35"]
+    AND %w2140:wire(1), %w1653, %w2035  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:67:27-41"]
+    AND %w1790:wire(1), %w2140, %w2314  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:76:19-48"]
+    OR %w1879:wire(1), %w1790, %w1679, %w192, %w2430  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:74.18-76.49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:74.18-75.49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:74.18-77.50"]
+    AND %w866:wire(1), %w1879, %w648  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:67:8-35"]
+    ICMP_EQ %w1729:wire(1), %w2025, #2'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:93:14-27", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:44:26-40"]
+    SPLICE %w1878:wire(1), %w1646, #32'd8  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:93:10-45"]
+    AND %w1772:wire(1), %w1729, %w1878  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:93:10-45"]
+    ICMP_EQ %w1907:wire(1), %w2025, #2'd2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:92:14-27", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:43:26-40"]
+    SPLICE %w1903:wire(1), %w1646, #32'd16  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:92:10-47"]
+    AND %w1759:wire(1), %w1903, %w1907  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:92:10-47"]
+    TRUNC %w278:wire(1), %w2217  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:91:10-47", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:96:11-28"]
     ICMP_EQ %w1868:wire(1), %w2025, #2'd3  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:91:14-27", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:42:26-40"]
-    TRUNC %w278:wire(1), %w1646  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:91:10-47", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:96:11-28"]
-    AND %w1680:wire(1), %w278, %w1868  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:91:10-47"]
-    ICMP_EQ %w1683:wire(1), %w2025, #2'd2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:92:14-27", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:43:26-40"]
-    SPLICE %w1898:wire(1), %w1647, #32'd16  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:92:10-47"]
-    AND %w1697:wire(1), %w1898, %w1683  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:92:10-47"]
-    ICMP_EQ %w1701:wire(1), %w2025, #2'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:94:14-27", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:45:26-40"]
-    TRUNC %w1869:wire(1), %w1647  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:94:10-45"]
-    AND %w2409:wire(1), %w1701, %w1869  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:94:10-45"]
-    ICMP_EQ %w1685:wire(1), %w2025, #2'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:93:14-27", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:44:26-40"]
-    SPLICE %w1903:wire(1), %w1647, #32'd8  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:93:10-45"]
-    AND %w1700:wire(1), %w1685, %w1903  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:93:10-45"]
-    OR %w2441:wire(1), %w1700, %w2409, %w1697, %w1680  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:91.9-93.46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:91.9-92.48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:91.9-94.46"]
+    AND %w1748:wire(1), %w1868, %w278  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:91:10-47"]
+    ICMP_EQ %w2407:wire(1), %w2025, #2'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:94:14-27", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:45:26-40"]
+    TRUNC %w1833:wire(1), %w1646  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:94:10-45"]
+    AND %w2409:wire(1), %w2407, %w1833  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:94:10-45"]
+    OR %w2441:wire(1), %w2409, %w1748, %w1759, %w1772  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:91.9-93.46", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:91.9-92.48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:91.9-94.46"]
     ICMP_WEQ %w1637:wire(1), #1'd1, %w1875  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:40:18-67"]
     ASSUME %w1620:wire(1), %w2441, %w1637  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:40:18-67"]
     MUX %w1877:wire(1), %w1875, %w1620, %w1848  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:40:18-67"]
-    OR %w222:wire(1), %w1802, %w2566  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:92:26-49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:92:39-49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:92:26-36"]
+    OR %w222:wire(1), %w2030, %w1826  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:92:26-49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:92:39-49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:92:26-36"]
     NOT %w288:wire(1), %w222  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:92:26-49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:92:39-49", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:92:26-36"]
     AND %w852:wire(1), %w288, %w1877  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:69:8-35"]
     OR %w629:wire(1), %w852, %w866, %w1728, %w1076  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:67.8-69.35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:67.8-68.35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:67.8-70.33"]
     ASSUME %w1566:wire(1), %w629, %w2479  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:74:28-48"]
     ICMP_WEQ %w1562:wire(1), #1'd1, %w2208  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:74:28-48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:75:27-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:156:14-44"]
-    ICMP_WEQ %w1694:wire(1), #1'd0, %w1746  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:72:24-58", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:67-100"]
+    ICMP_WEQ %w1694:wire(1), #1'd0, %w1941  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:72:24-58", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:67-100"]
     ASSUME %w1551:wire(1), %w2430, %w1694  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:72:24-58"]
-    ICMP_WEQ %w1548:wire(1), #1'd1, %w1746  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:72:24-58", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:67-100"]
+    ICMP_WEQ %w1548:wire(1), #1'd1, %w1941  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:72:24-58", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:67-100"]
     ASSUME %w1695:wire(1), %w1776, %w1548  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:72:24-58"]
-    MUX %w1696:wire(1), %w1746, %w1695, %w1551  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:72:24-58"]
+    MUX %w1696:wire(1), %w1941, %w1695, %w1551  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:72:24-58"]
     ASSUME %w1563:wire(1), %w1696, %w1562  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:74:28-48"]
     MUX %w1568:wire(1), %w2208, %w1563, %w1566  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:74:28-48"]
-    SPLICE %w453:wire(1), %w1991, #32'd1
-    CONCAT %w1579:wire(2), %w1568, %w453  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:108:7-50"]
+    SPLICE %w1739:wire(1), %w1991, #32'd1
+    CONCAT %w1579:wire(2), %w1568, %w1739  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:108:7-50"]
     STORE_DEFER %w1579, %r695, %0
     ICMP_WEQ %w1398:wire(1), #1'd1, %w1394  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:68.20-72.15"]
     ASSUME %w490:wire(1), %w1576, %w1398  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:68.20-72.15"]
@@ -736,14 +736,14 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     ASSUME %w1252:wire(1), %w402, %w2479  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:75:27-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:156:14-44"]
     ASSUME %w954:wire(1), %w2456, %w1562  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:75:27-50"]
     MUX %w1223:wire(1), %w2208, %w954, %w1252  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_if.v:75:27-50"]
-    SPLICE %w2518:wire(2), %w1988, #32'd1
-    CONCAT %w1161:wire(3), %w1223, %w2518  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:109:7-52"]
+    SPLICE %w1975:wire(2), %w1988, #32'd1
+    CONCAT %w1161:wire(3), %w1223, %w1975  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:109:7-52"]
     STORE_DEFER %w1161, %r696, %0
-    SPLICE %w1617:wire(1), %w646, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:154:43-69", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:154:31-70"]
+    SPLICE %w1617:wire(1), %w2136, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:154:43-69", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:154:31-70"]
     ICMP_CEQ %w2579:wire(1), %w2317, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:154:31-70"]
-    MUX %w1854:wire(1), %w2579, %w1617, %w1883  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:154:31-70"]
-    STORE_DEFER %w1854, %r704, %0
-    ASSUME %w1557:wire(2), %w1625, %w2179  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
+    MUX %w2122:wire(1), %w2579, %w1617, %w1883  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:154:31-70"]
+    STORE_DEFER %w2122, %r704, %0
+    ASSUME %w1557:wire(2), %w1625, %w2199  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:25:16-55"]
     STORE_DEFER %w1557, %r689, %0
     ICMP_NE %w2513:wire(1), %w1554, #6'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:41:19-60"]
     NOT %w2600:wire(1), %w2513  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram.v:41:17-61"]
@@ -751,8 +751,8 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     SPLICE %w1559:wire(1), %w1627, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:52:11-99"]
     AND %w1926:wire(1), %w520, %w1559  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg.v:57:17-25"]
     STORE_DEFER %w1926, %r667, %0
-    CONCAT %w1850:wire(32), %w2499, %w2444
-    STORE_DEFER %w1850, %r14, %0
+    CONCAT %w2431:wire(32), %w1854, %w1469
+    STORE_DEFER %w2431, %r14, %0
     ICMP_WEQ %w1734:wire(1), #1'd0, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:81:22-43"]
     ASSUME %w1735:wire(1), %w2271, %w1734  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:81:22-43"]
     SPLICE %w1862:wire(1), %w2219, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:45:11-55"]
@@ -761,14 +761,14 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     MUX %w1736:wire(1), %w2368, %w1726, %w1735  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:81:22-43"]
     STORE_DEFER %w1736, %r640, %0
     ICMP_EQ %w2159:wire(1), %w2517, #2'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:204:25-45"]
-    AND %w2128:wire(1), %w1795, %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:206:29-50"]
-    AND %w1541:wire(1), %w2508, %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:206:55-76"]
+    AND %w2128:wire(1), %w1707, %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:206:29-50"]
+    AND %w1541:wire(1), %w667, %w2487  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:206:55-76"]
     OR %w32:wire(1), %w1541, %w2128  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:206:28-77"]
     NOT %w1544:wire(1), %w32  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:206:26-78"]
-    AND %w2266:wire(1), %w1544, %w1913  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:40:19-39"]
+    AND %w2266:wire(1), %w1544, %w351  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:40:19-39"]
     AND %w1642:wire(1), %w2097, %w1544  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:41:19-41"]
     NOT %w1650:wire(1), %w1642  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:47:30-38"]
-    ADD %w1789:wire(1), %w1650, %w2266, %w1862  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:47:21-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:47:21-47"]
+    ADD %w1789:wire(1), %w1650, %w1862, %w2266  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:47:21-38", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:47:21-47"]
     ICMP_WEQ %w1667:wire(1), #1'd0, %w2159  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:51:19-51"]
     ASSUME %w1670:wire(1), %w1789, %w1667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:51:19-51"]
     NOT %w2339:wire(1), %w1545  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:49:21-35"]
@@ -778,17 +778,17 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     ASSUME %w1655:wire(1), %w1654, %w1664  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:51:19-51"]
     MUX %w1656:wire(1), %w2159, %w1655, %w1670  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:51:19-51"]
     ICMP_CEQ %w1738:wire(1), %w2368, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:83.7-84.17"]
-    MUX %w2446:wire(1), %w1738, %w1656, %w2035  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:83.7-84.17"]
-    STORE_DEFER %w2446, %r638, %0
+    MUX %w2499:wire(1), %w1738, %w1656, %w2035  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_alu.v:83.7-84.17"]
+    STORE_DEFER %w2499, %r638, %0
     ICMP_CEQ %w1533:wire(1), %w1875, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:48.7-49.35"]
-    MUX %w2112:wire(1), %w1533, %w2441, %w637  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:48.7-49.35"]
-    STORE_DEFER %w2112, %r630, %0
-    LOAD %w2007:wire(1), %r6  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:123:23-62"]
+    MUX %w2444:wire(1), %w1533, %w2441, %w637  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:48.7-49.35"]
+    STORE_DEFER %w2444, %r630, %0
+    LOAD %w2307:wire(1), %r6  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:123:23-62"]
     AND %w2379:wire(1), %w2478, %w1987  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:98:21-40"]
     IF %b789:block, %b492:block, %w2176:wire(1), %w1570 {
       NOT %w1896:wire(1), %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:77-86"]
-      AND %w1876:wire(1), %w1896, %w2273  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:77-98"]
-      OR %w2083:wire(1), %w1876, %w2379  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:65-98"]
+      AND %w1876:wire(1), %w2527, %w1896  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:77-98"]
+      OR %w2083:wire(1), %w2379, %w1876  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:65-98"]
       AND %w2071:wire(1), %w1847, %w2083  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:52-99"]
       YIELD %w2071  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:38-112"]
     }{
@@ -796,28 +796,28 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:38-112"]
     LOAD %w2421:wire(1), %r13  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114.23-115.23"]
     LOAD %w2423:wire(1), %r691  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:57:21-34"]
-    AND %w1857:wire(1), %w1880, %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:57:70-87"]
-    OR %w2127:wire(1), %w1795, %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:57:49-64"]
-    AND %w2136:wire(1), %w2127, %w1965  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:57:37-65"]
-    OR %w1853:wire(1), %w2136, %w1857  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:57:36-88"]
-    OR %w1539:wire(1), %w1746, %w2566  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:88:25-48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:88:38-48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:88:25-35"]
+    AND %w1970:wire(1), %w2379, %w2314, %w648  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:117:13-40", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:117:13-52"]
+    OR %w1858:wire(1), %w1707, %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:57:49-64"]
+    AND %w1859:wire(1), %w1858, %w1966  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:57:37-65"]
+    AND %w1857:wire(1), %w667, %w1633  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:57:70-87"]
+    OR %w1853:wire(1), %w1857, %w1859  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:57:36-88"]
+    OR %w1539:wire(1), %w2030, %w1941  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:88:25-48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:88:38-48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:88:25-35"]
     NOT %w33:wire(1), %w1539  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:88:25-48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:88:38-48", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:88:25-35"]
     AND %w2371:wire(1), %w33, %w1853  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:106:8-36"]
-    XOR %w1673:wire(1), %w1795, %w1656  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:96:61-83"]
-    OR %w1675:wire(1), %w1673, %w1802  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:96:43-84"]
-    AND %w1676:wire(1), %w1675, %w1746  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:96:28-85"]
-    AND %w2364:wire(1), %w1676, %w1880  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:105:37-66"]
+    XOR %w1673:wire(1), %w1707, %w1656  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:96:61-83"]
+    OR %w1675:wire(1), %w1826, %w1673  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:96:43-84"]
+    AND %w1676:wire(1), %w1675, %w1941  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:96:28-85"]
+    AND %w2364:wire(1), %w1676, %w1633  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:105:37-66"]
     OR %w2605:wire(1), %w2364, %w2371  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:105.36-106.37"]
     NOT %w2382:wire(1), %w2605  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:116:40-53"]
-    AND %w1973:wire(1), %w2382, %w2379, %w1746  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:116:28-53", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:116:13-54"]
-    AND %w1968:wire(1), %w2379, %w1863, %w2314  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:117:13-40", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:117:13-52"]
-    ASSUME %w1745:wire(1), %w2379, %w1573  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:38-112"]
-    MUX %w1750:wire(1), %w2508, %w2176, %w1745  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:38-112"]
-    AND %w1752:wire(1), %w1845, %w1750  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:24-113"]
-    OR %w2481:wire(1), %w1752, %w1968, %w1973, %w2421  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114.23-116.55", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114.23-115.45", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114.23-115.23", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114.23-117.53", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:115:27-44"]
+    AND %w1969:wire(1), %w2382, %w1941, %w2379  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:116:28-53", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:116:13-54"]
+    ASSUME %w1750:wire(1), %w2379, %w1573  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:38-112"]
+    MUX %w1752:wire(1), %w2487, %w2176, %w1750  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:38-112"]
+    AND %w1965:wire(1), %w1752, %w1845  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114:24-113"]
+    OR %w2481:wire(1), %w1965, %w1969, %w2421, %w1970  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114.23-116.55", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114.23-115.45", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114.23-115.23", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:114.23-117.53", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:115:27-44"]
     AND %w625:wire(1), %w2379, %w2605  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:123:37-61"]
-    OR %w627:wire(1), %w625, %w2007  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:123:23-62"]
-    OR %w2391:wire(1), %w627, %w2481  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:164:11-26"]
+    OR %w627:wire(1), %w625, %w2307  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:123:23-62"]
+    OR %w2391:wire(1), %w2481, %w627  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:164:11-26"]
     ICMP_CEQ %w2393:wire(1), %w2391, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:164.7-165.40"]
     IF %b784:block, %b495:block, %w2611:wire(5), %w2393 {
       CONCAT %w2597:wire(5), #3'd0, %w2481, #1'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:165:11-39"]
@@ -827,20 +827,20 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
       YIELD %w2603  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:164.7-165.40"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:164.7-165.40"]
     LOAD %w2500:wire(1), %r705  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:168:7-21"]
-    ICMP_CEQ %w480:wire(1), %w1558, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:171.7-172.20"]
-    IF %b494:block, %b583:block, %w2378:wire(2), %w480 {
-      YIELD %w646  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:171.7-172.20"]
+    ICMP_CEQ %w1698:wire(1), %w1558, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:171.7-172.20"]
+    IF %b494:block, %b583:block, %w2378:wire(2), %w1698 {
+      YIELD %w2136  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:171.7-172.20"]
     }{
-      SPLICE %w660:wire(1), %w2217, #32'd1
-      ZEXT %w2395:wire(2), %w660  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:170:17-47"]
+      SPLICE %w226:wire(1), %w480, #32'd1
+      ZEXT %w2395:wire(2), %w226  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:170:17-47"]
       YIELD %w2395  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:171.7-172.20"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:171.7-172.20"]
-    LOAD %w192:wire(1), %r1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:174.7-181.10"]
-    ICMP_CEQ %w2400:wire(1), %w192, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:174.7-181.10", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:165.7-170.10", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:201.6-204.9", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:157.7-161.5"]
+    LOAD %w1660:wire(1), %r1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:174.7-181.10"]
+    ICMP_CEQ %w2400:wire(1), %w1660, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:174.7-181.10", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:165.7-170.10", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:201.6-204.9", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:157.7-161.5"]
     ICMP_EQ %w2385:wire(1), %w516, #5'd31  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:159:11-16"]
     OR %w2394:wire(1), %w627, %w2385  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:159:11-25"]
     ICMP_CEQ %w2495:wire(1), %w2394, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:159.7-160.18"]
-    MUX %w638:wire(1), %w2495, %w627, %w2179  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:159.7-160.18"]
+    MUX %w638:wire(1), %w2495, %w627, %w2199  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:159.7-160.18"]
     MUX %w2410:wire(1), %w2400, #1'd0, %w638  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:174.7-181.10"]
     STORE_DEFER %w2410, %r348, %0
     STORE_DEFER %w1558, %r693, %0
@@ -854,18 +854,18 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     LOAD %w524:wire(1), %r682  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:141:24-41"]
     MUX %w1964:wire(1), %w1835, %w1830, %w1962  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:75:22-109"]
     AND %w2515:wire(1), %w1838, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:76:27-45"]
-    OR %w1711:wire(1), %w192, %w2515  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:111:7-22", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:158:14-34"]
-    ICMP_CEQ %w802:wire(1), %w1711, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:111.3-112.65"]
-    IF %b847:block, %b601:block, %w1698:wire(32), %w802 {
-      ICMP_WEQ %w1908:wire(1), #1'd0, %w192  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:112:19-64"]
-      IF %b805:block, %b848:block, %w2606:wire(32), %w1908 {
-        SPLICE %w2619:wire(31), %w2458, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:112:19-64"]
-        CONCAT %w636:wire(32), %w1964, %w2619  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:112:19-64"]
+    OR %w2232:wire(1), %w1660, %w2515  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:158:14-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:111:7-22"]
+    ICMP_CEQ %w802:wire(1), %w2232, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:111.3-112.65"]
+    IF %b847:block, %b601:block, %w1973:wire(32), %w802 {
+      ICMP_WEQ %w2153:wire(1), #1'd0, %w1660  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:112:19-64"]
+      IF %b805:block, %b848:block, %w2606:wire(32), %w2153 {
+        SPLICE %w2609:wire(31), %w2458, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:112:19-64"]
+        CONCAT %w636:wire(32), %w1964, %w2609  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:112:19-64"]
         YIELD %w636  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:112:19-64"]
       }{
         YIELD #32'hffffffff?ffffffff  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:112:19-64"]
       }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:112:19-64"]
-      MUX %w2612:wire(32), %w192, #32'd0, %w2606  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:112:19-64"]
+      MUX %w2612:wire(32), %w1660, #32'd0, %w2606  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:112:19-64"]
       YIELD %w2612  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:111.3-112.65"]
     }{
       YIELD %w2458  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:111.3-112.65"]
@@ -876,60 +876,60 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     SPLICE %w1765:wire(1), %w1769, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:87:11-87"]
     AND %w2616:wire(1), %w1765, %w2515  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_ctrl.v:105:30-57"]
     STORE_DEFER %w2616, %r652, %0
-    STORE_DEFER %w1698, %r3, %0
+    STORE_DEFER %w1973, %r3, %0
     ICMP_CEQ %w1671:wire(1), %w1987, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:160.7-163.10"]
-    IF %b813:block, %b249:block, %w34:wire(1), %w1289:wire(1), %w1671 {
+    IF %b813:block, %b249:block, %w34:wire(1), %w1864:wire(1), %w1671 {
       AND %w1733:wire(1), %w2478, %w1676  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:162:18-38"]
       YIELD %w2478, %w1733  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:160.7-163.10"]
     }{
-      YIELD %w2273, %w1782  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:160.7-163.10"]
+      YIELD %w2527, %w1782  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:160.7-163.10"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:160.7-163.10"]
-    OR %w1530:wire(1), %w2007, %w192, %w1987  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:157:11-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:157:11-42", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:231:10-33", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:231:10-41"]
+    OR %w1530:wire(1), %w2307, %w1660, %w1987  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:157:11-34", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:157:11-42", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:231:10-33", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:231:10-41"]
     ICMP_CEQ %w1531:wire(1), %w1530, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:157.7-158.35", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:231.6-232.105"]
     IF %b248:block, %b849:block, %w66:wire(1), %w1531 {
       AND %w2621:wire(1), %w2478, %w2605  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:232:58-79"]
       OR %w2367:wire(1), %w2621, %w653  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:232:57-103"]
-      OR %w2519:wire(1), %w2007, %w192  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:232:34-52"]
+      OR %w2519:wire(1), %w2307, %w1660  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:232:34-52"]
       NOT %w2370:wire(1), %w2519  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:232:32-53"]
       AND %w2374:wire(1), %w2370, %w2367  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:232:32-104"]
       YIELD %w2374  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:231.6-232.105"]
     }{
       YIELD %w653  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:231.6-232.105"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:231.6-232.105"]
-    MUX %w1967:wire(1), %w1531, %w1711, %w524  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:157.7-158.35"]
-    STORE_DEFER %w1967, %r682, %0
-    MUX %w2175:wire(1), %w2400, #1'd0, %w34  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:165.7-170.10"]
-    STORE_DEFER %w2175, %r680, %0
-    MUX %w1958:wire(1), %w2400, #1'd0, %w1289  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:165.7-170.10"]
-    STORE_DEFER %w1958, %r502, %0
+    MUX %w1630:wire(1), %w1531, %w2232, %w524  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:157.7-158.35"]
+    STORE_DEFER %w1630, %r682, %0
+    MUX %w2404:wire(1), %w2400, #1'd0, %w34  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:165.7-170.10"]
+    STORE_DEFER %w2404, %r680, %0
+    MUX %w1798:wire(1), %w2400, #1'd0, %w1864  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:165.7-170.10"]
+    STORE_DEFER %w1798, %r502, %0
     STORE_DEFER %w66, %r687, %0
-    ZEXT %w2462:wire(3), %w1758  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:199:30-45"]
+    ZEXT %w2462:wire(3), %w2518  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:199:30-45"]
     ADD %w398:wire(3), %w1986, %w2462  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:199:22-45"]
     MUX %w1408:wire(3), %w2400, #3'd0, %w398  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:201.6-204.9"]
     STORE_DEFER %w1408, %r681, %0
-    OR %w1974:wire(1), %w2423, %w2481  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:57:21-34"]
+    OR %w1972:wire(1), %w2481, %w2423  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_rf_ram_if.v:57:21-34"]
     NOT %w2608:wire(1), %w1987  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:200:52-63"]
-    AND %w2465:wire(1), %w1758, %w2608  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:200:39-63"]
-    OR %w2467:wire(1), %w2465, %w1974  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:200:38-77"]
+    AND %w2465:wire(1), %w2518, %w2608  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:200:39-63"]
+    OR %w2467:wire(1), %w2465, %w1972  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:200:38-77"]
     TRUNC %w1628:wire(3), %w2320
     CONCAT %w1626:wire(4), %w1628, %w2467  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:200:24-78"]
     MUX %w122:wire(4), %w2400, #4'd0, %w1626  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:201.6-204.9"]
     STORE_DEFER %w122, %r686, %0
     LOAD %w2505:wire(30), %r5, #32'd2
-    ICMP_CEQ %w1915:wire(1), %w2007, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:243.13-252.16", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:50.6-53.9", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:99.7-102.10"]
+    ICMP_CEQ %w1915:wire(1), %w2307, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:243.13-252.16", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:50.6-53.9", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:99.7-102.10"]
     SPLICE %w2484:wire(1), %w2505, #32'd18  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
     IF %b366:block, %b799:block, %w1796:wire(3), %w1624:wire(1), %w1801:wire(1), %w1911:wire(5), %w1757:wire(1), %w1794:wire(1), %w1800:wire(1), %w2476:wire(1), %w1915 {
       SPLICE %w584:wire(1), %w2505, #32'd24
       SPLICE %w1699:wire(1), %w2505, #32'd20
-      SPLICE %w632:wire(1), %w2505, #32'd19
+      SPLICE %w1535:wire(1), %w2505, #32'd19
       TRUNC %w2534:wire(5), %w2505
-      SPLICE %w892:wire(1), %w2505, #32'd23
-      SPLICE %w2121:wire(1), %w2505, #32'd28
+      SPLICE %w1575:wire(1), %w2505, #32'd23
+      SPLICE %w1663:wire(1), %w2505, #32'd28
       SPLICE %w1751:wire(3), %w2505, #32'd10
-      YIELD %w1751, %w2121, %w892, %w2534, %w2484, %w632, %w1699, %w584  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:243.13-252.16"]
+      YIELD %w1751, %w1663, %w1575, %w2534, %w2484, %w1535, %w1699, %w584  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:243.13-252.16"]
     }{
-      LOAD %w2466:wire(1), %r678  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:243.13-252.16"]
-      YIELD %w2065, %w1836, %w2466, %w1872, %w2334, %w651, %w664, %w654  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:243.13-252.16"]
+      LOAD %w1795:wire(1), %r678  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:243.13-252.16"]
+      YIELD %w2065, %w1836, %w1795, %w1872, %w1651, %w651, %w664, %w654  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:243.13-252.16"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:243.13-252.16"]
     STORE_DEFER %w1796, %r16, %0
     STORE_DEFER %w1624, %r529, %0
@@ -941,266 +941,267 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     STORE_DEFER %w2476, %r677, %0
     LOAD %w1912:wire(6), %r672
     LOAD %w2488:wire(1), %r671
-    IF %b321:block, %b765:block, %w2108:wire(1), %w1915 {
-      SPLICE %w193:wire(1), %w2505, #32'd29
-      YIELD %w193  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:50.6-53.9"]
+    IF %b321:block, %b765:block, %w1856:wire(1), %w1915 {
+      SPLICE %w1755:wire(1), %w2505, #32'd29
+      YIELD %w1755  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:50.6-53.9"]
     }{
-      YIELD %w1652  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:50.6-53.9"]
+      YIELD %w1647  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:50.6-53.9"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:50.6-53.9"]
-    ICMP_WEQ %w1799:wire(1), #1'd0, %w2007  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:57:23-73", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:23-123", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
-    ICMP_WEQ %w1703:wire(1), #1'd1, %w2007  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:57:23-73", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:23-123", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
-    AND %w2299:wire(1), %w1802, %w2566  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:227:55-76"]
-    SPLICE %w1739:wire(2), %w1872, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:227:30-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:220:57-77"]
-    ICMP_EQ %w2290:wire(1), %w1739, #2'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:227:30-50"]
-    OR %w2301:wire(1), %w2583, %w2290, %w2299  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:227:29-77", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:227:29-93"]
-    AND %w2030:wire(1), %w2368, %w2301  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:54:21-46"]
-    OR %w1826:wire(1), %w2030, %w2007  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:54:10-47"]
-    ICMP_CEQ %w1917:wire(1), %w1826, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:54.6-55.120"]
-    IF %b545:block, %b478:block, %w2024:wire(9), %w1917 {
-      IF %b766:block, %b795:block, %w1706:wire(9), %w1703 {
+    ICMP_WEQ %w1810:wire(1), #1'd0, %w2307  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:57:23-73", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:23-123", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
+    ICMP_WEQ %w1898:wire(1), #1'd1, %w2307  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:57:23-73", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:23-123", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
+    SPLICE %w1816:wire(2), %w1872, #32'd1
+    ICMP_EQ %w2290:wire(1), %w1816, #2'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:227:30-50"]
+    AND %w2299:wire(1), %w2030, %w1826  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:227:55-76"]
+    OR %w2301:wire(1), %w2583, %w2299, %w2290  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:227:29-77", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:227:29-93"]
+    AND %w193:wire(1), %w2301, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:54:21-46"]
+    OR %w118:wire(1), %w193, %w2307  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:54:10-47"]
+    ICMP_CEQ %w67:wire(1), %w118, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:54.6-55.120"]
+    IF %b545:block, %b478:block, %w2321:wire(9), %w67 {
+      IF %b766:block, %b795:block, %w1805:wire(9), %w1898 {
         SPLICE %w2474:wire(8), %w2505, #32'd10  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
-        CONCAT %w1975:wire(9), %w2474, %w2484  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
-        YIELD %w1975  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
+        CONCAT %w1115:wire(9), %w2474, %w2484  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
+        YIELD %w1115  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
       }{
         YIELD #9'h1ff?1ff  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
       }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
-      IF %b487:block, %b796:block, %w1426:wire(9), %w1799 {
-        SPLICE %w2038:wire(8), %w2483, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:66-119"]
-        ASSUME %w1791:wire(1), %w1744, %w1694  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:67-100"]
-        ASSUME %w1930:wire(1), %w2253, %w1548  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:67-100"]
-        MUX %w2591:wire(1), %w1746, %w1930, %w1791  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:67-100"]
-        CONCAT %w1552:wire(9), %w2591, %w2038  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:66-119"]
-        YIELD %w1552  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
+      IF %b487:block, %b796:block, %w1426:wire(9), %w1810 {
+        SPLICE %w2263:wire(8), %w2483, #32'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:66-119"]
+        ASSUME %w1791:wire(1), %w1746, %w1694  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:67-100"]
+        ASSUME %w1934:wire(1), %w2253, %w1548  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:67-100"]
+        MUX %w2591:wire(1), %w1941, %w1934, %w1791  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:67-100"]
+        CONCAT %w1555:wire(9), %w2591, %w2263  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:66-119"]
+        YIELD %w1555  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
       }{
         YIELD #9'h1ff?1ff  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
       }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
-      MUX %w2129:wire(9), %w2007, %w1706, %w1426  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
-      YIELD %w2129  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:54.6-55.120"]
+      MUX %w2218:wire(9), %w2307, %w1805, %w1426  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:55:23-119"]
+      YIELD %w2218  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:54.6-55.120"]
     }{
       YIELD %w2483  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:54.6-55.120"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:54.6-55.120"]
-    OR %w2027:wire(1), %w2007, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:56:10-30"]
-    ICMP_CEQ %w2582:wire(1), %w2027, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:56.6-57.74"]
-    IF %b797:block, %b514:block, %w2005:wire(1), %w2582 {
-      ASSUME %w2023:wire(1), %w2253, %w1799  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:57:23-73"]
-      SPLICE %w2048:wire(1), %w2505, #32'd5
-      ASSUME %w2026:wire(1), %w2048, %w1703  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:57:23-73"]
-      MUX %w2043:wire(1), %w2007, %w2026, %w2023  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:57:23-73"]
-      YIELD %w2043  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:56.6-57.74"]
+    OR %w2008:wire(1), %w2307, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:56:10-30"]
+    ICMP_CEQ %w2011:wire(1), %w2008, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:56.6-57.74"]
+    IF %b797:block, %b514:block, %w2262:wire(1), %w2011 {
+      ASSUME %w2007:wire(1), %w2253, %w1810  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:57:23-73"]
+      SPLICE %w2023:wire(1), %w2505, #32'd5
+      ASSUME %w2024:wire(1), %w2023, %w1898  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:57:23-73"]
+      MUX %w2027:wire(1), %w2307, %w2024, %w2007  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:57:23-73"]
+      YIELD %w2027  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:56.6-57.74"]
     }{
       YIELD %w2488  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:56.6-57.74"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:56.6-57.74"]
-    AND %w2268:wire(1), %w1746, %w2280  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:221:31-53"]
-    ICMP_EQ %w2241:wire(1), %w1739, #2'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:220:57-77"]
+    AND %w2268:wire(1), %w1941, %w2123  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:221:31-53"]
+    ICMP_EQ %w2241:wire(1), %w1816, #2'd0  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:220:57-77"]
     OR %w2242:wire(1), %w2150, %w2241  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:220:31-78"]
-    OR %w2282:wire(1), %w2231, %w1746, %w2566, %w2280  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:225:29-62", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:225:29-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:225:29-75"]
-    AND %w2051:wire(1), %w2282, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:59:21-46"]
-    OR %w2042:wire(1), %w2051, %w2007  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:59:10-47"]
-    ICMP_CEQ %w1786:wire(1), %w2042, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:59.6-60.124"]
-    IF %b600:block, %b499:block, %w2497:wire(6), %w1786 {
-      IF %b603:block, %b500:block, %w2524:wire(6), %w1799 {
-        ICMP_WEQ %w2068:wire(1), #1'd0, %w2268  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:52-107"]
-        IF %b850:block, %b496:block, %w1645:wire(1), %w2068 {
-          ICMP_WEQ %w2047:wire(1), #1'd0, %w2242  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:71-107"]
-          TRUNC %w2585:wire(1), %w2483
-          ASSUME %w2067:wire(1), %w2585, %w2047  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:71-107"]
-          ICMP_WEQ %w2084:wire(1), #1'd1, %w2242  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:71-107"]
-          ASSUME %w2070:wire(1), %w2253, %w2084  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:71-107"]
-          MUX %w2174:wire(1), %w2242, %w2070, %w2067  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:71-107"]
-          YIELD %w2174  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:52-107"]
+    OR %w2282:wire(1), %w2030, %w1959, %w1941, %w2123  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:225:29-62", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:225:29-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:225:29-75"]
+    AND %w2038:wire(1), %w2282, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:59:21-46"]
+    OR %w2026:wire(1), %w2038, %w2307  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:59:10-47"]
+    ICMP_CEQ %w2043:wire(1), %w2026, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:59.6-60.124"]
+    IF %b600:block, %b499:block, %w645:wire(6), %w2043 {
+      IF %b603:block, %b500:block, %w887:wire(6), %w1810 {
+        ICMP_WEQ %w2048:wire(1), #1'd0, %w2268  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:52-107"]
+        IF %b850:block, %b496:block, %w1787:wire(1), %w2048 {
+          ICMP_WEQ %w2042:wire(1), #1'd0, %w2242  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:71-107"]
+          TRUNC %w1423:wire(1), %w2483
+          ASSUME %w2037:wire(1), %w1423, %w2042  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:71-107"]
+          ICMP_WEQ %w2068:wire(1), #1'd1, %w2242  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:71-107"]
+          ASSUME %w2040:wire(1), %w2253, %w2068  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:71-107"]
+          MUX %w2047:wire(1), %w2242, %w2040, %w2037  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:71-107"]
+          YIELD %w2047  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:52-107"]
         }{
           YIELD #1'bx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:52-107"]
         }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:52-107"]
-        SPLICE %w2162:wire(5), %w1912, #32'd1
-        ICMP_WEQ %w1423:wire(1), #1'd1, %w2268  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:52-107"]
-        ASSUME %w1444:wire(1), %w2488, %w1423  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:52-107"]
-        MUX %w2315:wire(1), %w2268, %w1444, %w1645  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:52-107"]
-        CONCAT %w645:wire(6), %w2315, %w2162  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:51-123"]
-        YIELD %w645  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:23-123"]
+        SPLICE %w2067:wire(5), %w1912, #32'd1
+        ICMP_WEQ %w2084:wire(1), #1'd1, %w2268  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:52-107"]
+        ASSUME %w2070:wire(1), %w2488, %w2084  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:52-107"]
+        MUX %w2174:wire(1), %w2268, %w2070, %w1787  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:52-107"]
+        CONCAT %w1641:wire(6), %w2174, %w2067  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:51-123"]
+        YIELD %w1641  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:23-123"]
       }{
         YIELD #6'bxxxxxx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:23-123"]
       }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:23-123"]
-      SPLICE %w649:wire(6), %w2505, #32'd23
-      ASSUME %w2276:wire(6), %w649, %w1703  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:23-123"]
-      MUX %w2278:wire(6), %w2007, %w2276, %w2524  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:23-123"]
-      YIELD %w2278  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:59.6-60.124"]
+      SPLICE %w2315:wire(6), %w2505, #32'd23
+      ASSUME %w1444:wire(6), %w2315, %w1898  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:23-123"]
+      MUX %w641:wire(6), %w2307, %w1444, %w887  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:60:23-123"]
+      YIELD %w641  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:59.6-60.124"]
     }{
       YIELD %w1912  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:59.6-60.124"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:59.6-60.124"]
-    TRUNC %w2459:wire(1), %w1912
-    NOT %w2293:wire(1), %w2231  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:226:55-65"]
-    AND %w2259:wire(1), %w1746, %w2566  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:226:30-51"]
-    OR %w2283:wire(1), %w2259, %w1802, %w2293  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:226:29-65", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:226:29-77"]
-    AND %w648:wire(1), %w2283, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:62:21-46"]
-    OR %w2457:wire(1), %w648, %w2007  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:62:10-47"]
-    ICMP_CEQ %w1707:wire(1), %w2457, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:62.6-63.80"]
-    IF %b502:block, %b627:block, %w1661:wire(5), %w1707 {
-      IF %b501:block, %b628:block, %w652:wire(5), %w1799 {
-        SPLICE %w1812:wire(4), %w639, #32'd1
-        CONCAT %w2614:wire(5), %w2459, %w1812  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79"]
-        YIELD %w2614  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79"]
+    TRUNC %w2131:wire(1), %w1912
+    NOT %w2293:wire(1), %w1959  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:226:55-65"]
+    AND %w2259:wire(1), %w2030, %w1941  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:226:30-51"]
+    OR %w2283:wire(1), %w1826, %w2259, %w2293  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:226:29-65", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:226:29-77"]
+    AND %w2108:wire(1), %w2283, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:62:21-46"]
+    OR %w2524:wire(1), %w2108, %w2307  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:62:10-47"]
+    ICMP_CEQ %w2497:wire(1), %w2524, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:62.6-63.80"]
+    IF %b502:block, %b627:block, %w2457:wire(5), %w2497 {
+      IF %b501:block, %b628:block, %w2466:wire(5), %w1810 {
+        SPLICE %w2459:wire(4), %w639, #32'd1
+        CONCAT %w2460:wire(5), %w2131, %w2459  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79"]
+        YIELD %w2460  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79"]
       }{
         YIELD #5'bxxxxx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79"]
       }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79"]
-      SPLICE %w2449:wire(5), %w2505, #32'd18
-      ASSUME %w2104:wire(5), %w2449, %w1703  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79"]
-      MUX %w2094:wire(5), %w2007, %w2104, %w652  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79"]
-      YIELD %w2094  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:62.6-63.80"]
+      SPLICE %w2139:wire(5), %w2505, #32'd18
+      ASSUME %w649:wire(5), %w2139, %w1898  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79"]
+      MUX %w2137:wire(5), %w2307, %w649, %w2466  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:63:23-79"]
+      YIELD %w2137  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:62.6-63.80"]
     }{
       YIELD %w639  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:62.6-63.80"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:62.6-63.80"]
     NOT %w2303:wire(1), %w1657  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:228:29-38"]
-    AND %w1832:wire(1), %w2303, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:65:21-46"]
-    OR %w2502:wire(1), %w1832, %w2007  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:65:10-47"]
-    ICMP_CEQ %w1741:wire(1), %w2502, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:65.6-66.78"]
-    IF %b633:block, %b669:block, %w1969:wire(5), %w1741 {
-      IF %b632:block, %b670:block, %w1934:wire(5), %w1799 {
-        SPLICE %w1966:wire(4), %w893, #32'd1
-        CONCAT %w1668:wire(5), %w2459, %w1966  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
-        YIELD %w1668  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
+    AND %w632:wire(1), %w2303, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:65:21-46"]
+    OR %w652:wire(1), %w632, %w2307  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:65:10-47"]
+    ICMP_CEQ %w586:wire(1), %w652, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:65.6-66.78"]
+    IF %b633:block, %b669:block, %w1741:wire(5), %w586 {
+      IF %b632:block, %b670:block, %w1661:wire(5), %w1810 {
+        SPLICE %w2104:wire(4), %w893, #32'd1
+        CONCAT %w2094:wire(5), %w2131, %w2104  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
+        YIELD %w2094  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
       }{
         YIELD #5'bxxxxx  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
       }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
       SPLICE %w1902:wire(5), %w2505, #32'd5
-      ASSUME %w2383:wire(5), %w1902, %w1703  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
-      MUX %w1587:wire(5), %w2007, %w2383, %w1934  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
-      YIELD %w1587  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:65.6-66.78"]
+      ASSUME %w1832:wire(5), %w1902, %w1898  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
+      MUX %w1827:wire(5), %w2307, %w1832, %w1661  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:66:23-77"]
+      YIELD %w1827  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:65.6-66.78"]
     }{
       YIELD %w893  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:65.6-66.78"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_immdec.v:65.6-66.78"]
-    STORE_DEFER %w2108, %r669, %0
-    STORE_DEFER %w2024, %r670, %0
-    STORE_DEFER %w2005, %r671, %0
-    STORE_DEFER %w2497, %r672, %0
-    STORE_DEFER %w1661, %r555, %0
-    STORE_DEFER %w1969, %r589, %0
-    LOAD %w2137:wire(32), %r12
+    STORE_DEFER %w1856, %r669, %0
+    STORE_DEFER %w2321, %r670, %0
+    STORE_DEFER %w2262, %r671, %0
+    STORE_DEFER %w645, %r672, %0
+    STORE_DEFER %w2457, %r555, %0
+    STORE_DEFER %w1741, %r589, %0
+    LOAD %w1852:wire(32), %r12
     ICMP_EQ %w2343:wire(1), %w1986, #3'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:86:21-39"]
-    AND %w2345:wire(1), %w1758, %w2343  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:86:20-51"]
-    ICMP_WEQ %w1855:wire(1), #1'd1, %w2421  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:9-96", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
-    ICMP_WEQ %w1858:wire(1), #1'd0, %w2421  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:9-96", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
+    AND %w2345:wire(1), %w2518, %w2343  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:86:20-51"]
+    ICMP_WEQ %w2112:wire(1), #1'd1, %w2421  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:9-96", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
+    ICMP_WEQ %w1828:wire(1), #1'd0, %w2421  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:9-96", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
     MUX %w1955:wire(1), %w1845, %w1814, %w1949  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:56:22-95"]
-    OR %w1852:wire(1), %w2506, %w1955, %w2421  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:99:11-28", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:99:11-37"]
-    ICMP_CEQ %w2131:wire(1), %w1852, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:99.7-100.97"]
-    IF %b663:block, %b565:block, %w2003:wire(8), %w2131 {
-      IF %b563:block, %b664:block, %w1994:wire(8), %w1858 {
-        NOT %w2152:wire(1), %w2506  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:77-84"]
-        AND %w2254:wire(1), %w2152, %w1845, %w2345  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:55-74", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:55-84"]
-        NOT %w2004:wire(1), %w2254  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:53-85"]
+    OR %w1850:wire(1), %w1955, %w2506, %w2421  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:99:11-28", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:99:11-37"]
+    ICMP_CEQ %w1855:wire(1), %w1850, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:99.7-100.97"]
+    IF %b663:block, %b565:block, %w2003:wire(8), %w1855 {
+      IF %b563:block, %b664:block, %w1994:wire(8), %w1828 {
+        NOT %w2162:wire(1), %w2506  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:77-84"]
+        AND %w2151:wire(1), %w2162, %w2345, %w1845  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:55-74", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:55-84"]
+        NOT %w2004:wire(1), %w2151  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:53-85"]
         CONCAT %w1999:wire(8), #2'd3, %w2004, #5'd31  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:45-96"]
-        AND %w1224:wire(8), %w1999, %w2118  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:33-96"]
-        YIELD %w1224  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:9-96"]
+        AND %w1286:wire(8), %w1999, %w2118  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:33-96"]
+        YIELD %w1286  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:9-96"]
       }{
         YIELD #8'hff?ff  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:9-96"]
       }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:9-96"]
-      SPLICE %w1996:wire(8), %w2137, #32'd24
-      ASSUME %w1997:wire(8), %w1996, %w1855  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:9-96"]
-      MUX %w2262:wire(8), %w2421, %w1997, %w1994  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:9-96"]
-      YIELD %w2262  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:99.7-100.97"]
+      SPLICE %w1996:wire(8), %w1852, #32'd24
+      ASSUME %w1997:wire(8), %w1996, %w2112  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:9-96"]
+      MUX %w2129:wire(8), %w2421, %w1997, %w1994  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:100:9-96"]
+      YIELD %w2129  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:99.7-100.97"]
     }{
-      YIELD %w1646  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:99.7-100.97"]
+      YIELD %w2217  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:99.7-100.97"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:99.7-100.97"]
-    OR %w2413:wire(1), %w1955, %w2421  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:101:11-28"]
-    ICMP_CEQ %w2143:wire(1), %w2413, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:101.7-102.54"]
-    IF %b665:block, %b673:block, %w2006:wire(24), %w2143 {
-      IF %b667:block, %b666:block, %w1805:wire(24), %w1858 {
-        SPLICE %w2002:wire(23), %w1647, #32'd1
-        CONCAT %w1286:wire(24), %w278, %w2002  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
-        YIELD %w1286  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
+    OR %w1593:wire(1), %w1955, %w2421  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:101:11-28"]
+    ICMP_CEQ %w2223:wire(1), %w1593, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:101.7-102.54"]
+    IF %b665:block, %b673:block, %w2006:wire(24), %w2223 {
+      IF %b667:block, %b666:block, %w2328:wire(24), %w1828 {
+        SPLICE %w2002:wire(23), %w1646, #32'd1
+        CONCAT %w2099:wire(24), %w278, %w2002  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
+        YIELD %w2099  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
       }{
         YIELD #24'hffffff?ffffff  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
       }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
-      TRUNC %w2009:wire(24), %w2137
-      ASSUME %w1611:wire(24), %w2009, %w1855  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
-      MUX %w2001:wire(24), %w2421, %w1611, %w1805  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
+      TRUNC %w2009:wire(24), %w1852
+      ASSUME %w2157:wire(24), %w2009, %w2112  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
+      MUX %w2001:wire(24), %w2421, %w2157, %w2328  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:102:9-53"]
       YIELD %w2001  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:101.7-102.54"]
     }{
-      YIELD %w1647  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:101.7-102.54"]
+      YIELD %w1646  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:101.7-102.54"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_bufreg2.v:101.7-102.54"]
     STORE_DEFER %w2003, %r658, %0
     STORE_DEFER %w2006, %r659, %0
     LOAD %w1990:wire(1), %r2  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:90:22-42"]
-    LOAD %w2263:wire(1), %r622  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:90:22-53"]
-    LOAD %w1942:wire(1), %r626
+    LOAD %w2254:wire(1), %r622  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:90:22-53"]
+    LOAD %w2121:wire(1), %r626
     LOAD %w2471:wire(1), %r621
-    AND %w1379:wire(1), %w1990, %w1959, %w2263  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:90:22-42", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:90:22-53"]
-    IF %b479:block, %b625:block, %w1905:wire(1), %w1941:wire(1), %w1915 {
-      NOT %w1890:wire(1), %w1942  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:101:30-42"]
-      AND %w2205:wire(1), %w1379, %w1890  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:101:18-42"]
-      YIELD %w1379, %w2205  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:99.7-102.10"]
+    AND %w2251:wire(1), %w1990, %w1930, %w2254  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:90:22-42", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:90:22-53"]
+    IF %b479:block, %b625:block, %w1905:wire(1), %w2143:wire(1), %w1915 {
+      NOT %w1890:wire(1), %w2121  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:101:30-42"]
+      AND %w2270:wire(1), %w2251, %w1890  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:101:18-42"]
+      YIELD %w2251, %w2270  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:99.7-102.10"]
     }{
-      YIELD %w1942, %w2527  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:99.7-102.10"]
+      YIELD %w2121, %w1942  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:99.7-102.10"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:99.7-102.10"]
-    NOT %w1643:wire(1), %w2208  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:118:17-24", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:150:43-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:151:43-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:152:66-73", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:153:41-48"]
+    NOT %w2206:wire(1), %w2208  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:118:17-24", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:150:43-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:151:43-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:152:66-73", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:153:41-48"]
     AND %w1919:wire(1), %w2208, %w1987  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117:12-31", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:124:11-30", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149:45-64"]
-    AND %w2123:wire(1), %w2365, %w675, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117:35-56", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117:35-63"]
-    OR %w1592:wire(1), %w2570, %w2123, %w1919  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117:11-63", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117:11-72"]
-    ICMP_CEQ %w1918:wire(1), %w1592, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117.7-118.64"]
+    AND %w2537:wire(1), %w2365, %w675, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117:35-56", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117:35-63"]
+    OR %w2532:wire(1), %w2570, %w1919, %w2537  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117:11-63", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117:11-72"]
+    ICMP_CEQ %w1918:wire(1), %w2532, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117.7-118.64"]
     IF %b630:block, %b629:block, %w2016:wire(1), %w1918 {
-      ICMP_WEQ %w1593:wire(1), #1'd0, %w2570  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:118:28-62"]
-      ASSUME %w1893:wire(1), %w402, %w1593  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:118:28-62"]
+      ICMP_WEQ %w2366:wire(1), #1'd0, %w2570  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:118:28-62"]
+      ASSUME %w1893:wire(1), %w402, %w2366  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:118:28-62"]
       ICMP_WEQ %w1920:wire(1), #1'd1, %w2570  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:118:28-62"]
       ASSUME %w2322:wire(1), %w2471, %w1920  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:118:28-62"]
       MUX %w2012:wire(1), %w2570, %w2322, %w1893  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:118:28-62"]
-      AND %w2014:wire(1), %w2012, %w1643  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:118:17-63"]
+      AND %w2014:wire(1), %w2012, %w2206  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:118:17-63"]
       YIELD %w2014  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117.7-118.64"]
     }{
-      YIELD %w1959  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117.7-118.64"]
+      YIELD %w1930  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117.7-118.64"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:117.7-118.64"]
-    AND %w2255:wire(1), %w1783, %w1094, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149:11-29", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149:11-41"]
-    OR %w1998:wire(1), %w2255, %w1919  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149:11-65"]
-    ICMP_CEQ %w2328:wire(1), %w1998, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149.7-154.10"]
-    IF %b579:block, %b631:block, %w2186:wire(4), %w2328 {
+    AND %w2582:wire(1), %w1783, %w2368, %w1094  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149:11-29", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149:11-41"]
+    OR %w1998:wire(1), %w1919, %w2582  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149:11-65"]
+    ICMP_CEQ %w2180:wire(1), %w1998, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149.7-154.10"]
+    IF %b579:block, %b631:block, %w2186:wire(4), %w2180 {
       SPLICE %w2033:wire(1), %w1422, #32'd1
-      AND %w2034:wire(1), %w1643, %w2033  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:153:41-88"]
-      OR %w1787:wire(1), %w2034, %w2543, %w2527  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:153:19-37", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:153:19-89"]
+      AND %w2034:wire(1), %w2206, %w2033  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:153:41-88"]
+      OR %w1786:wire(1), %w2034, %w1942, %w2543  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:153:19-37", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:153:19-89"]
+      AND %w2525:wire(1), %w646, %w1959  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:152:41-61"]
       SPLICE %w2044:wire(1), %w1422, #32'd2
-      AND %w2053:wire(1), %w2044, %w1643  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:152:66-128"]
-      AND %w1014:wire(1), %w2231, %w1859  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:152:41-61"]
-      OR %w1633:wire(1), %w2543, %w1014, %w2053, %w2527  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:152:19-62", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:152:19-37", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:152:19-129"]
+      AND %w2053:wire(1), %w2044, %w2206  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:152:66-128"]
+      OR %w2413:wire(1), %w1942, %w2053, %w2525, %w2543  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:152:19-62", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:152:19-37", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:152:19-129"]
       SPLICE %w2049:wire(1), %w1422, #32'd3
-      AND %w1565:wire(1), %w1643, %w2049  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:151:43-105"]
-      OR %w2013:wire(1), %w1859, %w2527, %w1565  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:151:19-39", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:151:19-106"]
+      AND %w2529:wire(1), %w2206, %w2049  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:151:43-105"]
+      OR %w2013:wire(1), %w646, %w1942, %w2529  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:151:19-39", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:151:19-106"]
       AND %w2187:wire(1), %w1150, %w2543  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:150:20-38"]
-      AND %w2052:wire(1), %w402, %w1643  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:150:43-62"]
-      OR %w1616:wire(1), %w2052, %w2187  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:150:19-63"]
-      CONCAT %w2041:wire(4), %w1616, %w2013, %w1633, %w1787  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149.7-154.10"]
+      AND %w2052:wire(1), %w402, %w2206  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:150:43-62"]
+      OR %w858:wire(1), %w2052, %w2187  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:150:19-63"]
+      CONCAT %w2041:wire(4), %w858, %w2013, %w2413, %w1786  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149.7-154.10"]
       YIELD %w2041  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149.7-154.10"]
     }{
       YIELD %w1422  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149.7-154.10"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:149.7-154.10"]
-    AND %w2054:wire(1), %w1094, %w1987  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:155:11-35"]
+    AND %w2054:wire(1), %w1987, %w1094  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:155:11-35"]
     OR %w2056:wire(1), %w2054, %w2208  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:155:11-44"]
-    ICMP_CEQ %w2525:wire(1), %w2056, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:155.7-156.45"]
-    IF %b635:block, %b634:block, %w2064:wire(1), %w2525 {
-      ASSUME %w2267:wire(1), %w2527, %w1562  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:156:14-44"]
-      MUX %w2061:wire(1), %w2208, %w2267, %w1252  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:156:14-44"]
+    ICMP_CEQ %w1594:wire(1), %w2056, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:155.7-156.45"]
+    IF %b635:block, %b634:block, %w2064:wire(1), %w1594 {
+      ASSUME %w2363:wire(1), %w1942, %w1562  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:156:14-44"]
+      MUX %w2061:wire(1), %w2208, %w2363, %w1252  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:156:14-44"]
       YIELD %w2061  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:155.7-156.45"]
     }{
       YIELD %w1788  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:155.7-156.45"]
     }  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:155.7-156.45"]
     STORE_DEFER %w1905, %r626, %0
-    MUX %w1807:wire(1), %w2400, #1'd0, %w1941  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:157.7-161.5"]
-    STORE_DEFER %w1807, %r610, %0
+    MUX %w2152:wire(1), %w2400, #1'd0, %w2143  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:157.7-161.5"]
+    STORE_DEFER %w2152, %r610, %0
     AND %w2148:wire(1), %w1582, %w1150, %w2215, %w664  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:196:29-51", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:196:29-43", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_decode.v:196:29-59"]
-    AND %w1899:wire(1), %w2345, %w2148  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:104:11-28"]
+    AND %w1899:wire(1), %w2148, %w2345  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:104:11-28"]
     ICMP_CEQ %w1900:wire(1), %w1899, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:104.7-105.24"]
-    MUX %w2028:wire(1), %w1900, %w402, %w2263  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:104.7-105.24"]
+    MUX %w2028:wire(1), %w1900, %w402, %w2254  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:104.7-105.24"]
     MUX %w2072:wire(1), %w2400, #1'd0, %w2028  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:157.7-161.5"]
     STORE_DEFER %w2072, %r622, %0
     STORE_DEFER %w2016, %r620, %0
-    ICMP_CEQ %w2584:wire(1), %w1919, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:124.7-125.30"]
-    MUX %w2045:wire(1), %w2584, %w1959, %w2471  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:124.7-125.30"]
+    ICMP_CEQ %w1592:wire(1), %w1919, #1'd1  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:124.7-125.30"]
+    MUX %w2045:wire(1), %w1592, %w1930, %w2471  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_csr.v:124.7-125.30"]
     STORE_DEFER %w2045, %r621, %0
     STORE_DEFER %w2186, %r624, %0
     STORE_DEFER %w2064, %r623, %0
-    CONCAT %w1944:wire(3), %w2508, %w2314, %w1678
+    CONCAT %w1944:wire(3), %w2487, %w2314, %w1678
     STORE %w1944, %r470
     STORE %w2314, %r613
-    STORE %w2231, %r460
-    STORE %w646, %r349
+    STORE %w648, %r481
+    STORE %w1959, %r460
+    STORE %w2136, %r349
     STORE %w650, %r343
-    CONCAT %w2063:wire(4), %w1746, %w2268, %w2242, %w2587
+    CONCAT %w2063:wire(4), %w1941, %w2268, %w2242, %w2587
     STORE %w2063, %r559
     STORE %w2583, %r606
     STORE %w2253, %r673
@@ -1208,25 +1209,25 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     STORE %w530, %r512
     STORE %w2097, %r456
     STORE %w1824, %r663
-    STORE %w2508, %r543
+    STORE %w2487, %r543
     STORE %w1845, %r492
     STORE %w2102, %r505
     STORE %w2478, %r531
     STORE %w2506, %r662
     STORE %w2118, %r664
     STORE %w1847, %r358
-    STORE %w1863, %r481
+    STORE %w1941, %r491
     STORE %w2025, %r611
-    STORE %w1880, %r612
-    STORE %w1795, %r457
+    STORE %w1633, %r612
+    STORE %w1707, %r457
     STORE %w667, %r458
     STORE %w1853, %r595
     STORE %w33, %r609
-    STORE %w2280, %r537
-    STORE %w1795, %r538
+    STORE %w1707, %r538
+    STORE %w2123, %r537
     STORE %w2159, %r508
     STORE %w1544, %r496
-    STORE %w1913, %r342
+    STORE %w351, %r342
     STORE %w2266, %r641
     STORE %w1642, %r642
     STORE %w2271, %r514
@@ -1237,13 +1238,12 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     STORE %w1653, %r525
     STORE %w1654, %r645
     STORE %w1656, %r487
-    STORE %w1746, %r491
     STORE %w1676, %r683
     STORE %w2605, %r685
     STORE %w2379, %r684
     STORE %w2368, %r526
     STORE %w2492, %r694
-    STORE %w1970, %r699
+    STORE %w1963, %r699
     STORE %w2373, %r345
     STORE %w2543, %r506
     STORE %w2208, %r528
@@ -1261,27 +1261,15 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     STORE %w2215, %r490
     STORE %w2182, %r603
     STORE %w2197, %r336
-    STORE %w1604, %r637
-    STORE %w1916, %r511
-    STORE %w2190, %r646
-    STORE %w520, %r521
-    STORE %w2430, %r494
-    STORE %w2407, %r480
-    STORE %w1689, %r459
-    CONCAT %w114:wire(32), %w1646, %w1647  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_top.v:670:10-32"]
-    STORE %w114, %r8
-    STORE %w2441, %r495
-    STORE %w1833, %r365
-    STORE %w1875, %r631
-    STORE %w1877, %r497
-    STORE %w288, %r489
     STORE %w325, %r501
-    STORE %w229, %r503
-    STORE %w1809, %r523
+    STORE %w1606, %r503
+    STORE %w2120, %r523
     STORE %w2456, %r654
     STORE %w2166, %r656
     STORE %w2171, %r527
-    STORE %w2113, %r657
+    STORE %w520, %r521
+    STORE %w2430, %r494
+    STORE %w2405, %r657
     STORE %w1771, %r650
     STORE %w1765, %r651
     STORE %w1776, %r596
@@ -1289,9 +1277,21 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     STORE %w1780, %r647
     STORE %w1781, %r648
     STORE %w1728, %r504
-    STORE %w1755, %r608
+    STORE %w1743, %r459
+    CONCAT %w114:wire(32), %w2217, %w1646  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_top.v:670:10-32"]
+    STORE %w114, %r8
+    STORE %w2441, %r495
+    STORE %w371, %r365
+    STORE %w1875, %r631
+    STORE %w1877, %r497
+    STORE %w288, %r489
+    STORE %w2140, %r637
+    STORE %w1567, %r511
+    STORE %w190, %r646
+    STORE %w1879, %r480
+    STORE %w1693, %r608
     STORE %w1783, %r493
-    STORE %w2178, %r625
+    STORE %w1809, %r625
     STORE %w856, %r518
     STORE %w2361, %r519
     STORE %w2365, %r516
@@ -1300,13 +1300,13 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     STORE %w675, %r597
     STORE %w628, %r498
     STORE %w629, %r633
-    STORE %w1746, %r499
+    STORE %w1941, %r499
     STORE %w1696, %r634
     STORE %w1568, %r337
     STORE %w2456, %r618
-    STORE %w1916, %r600
+    STORE %w1567, %r600
     STORE %w2501, %r601
-    STORE %w2508, %r602
+    STORE %w2487, %r602
     STORE %w1576, %r627
     STORE %w402, %r607
     STORE %w1223, %r338
@@ -1322,18 +1322,18 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     STORE %w2330, %r515
     STORE %w2345, %r517
     STORE #1'd0, %r19
-    NOT %w1572:wire(1), %w2273  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:50-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-57", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-45", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:60-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-33", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:161:25-35"]
-    OR %w2578:wire(1), %w1853, %w1539, %w1572, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-57", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-45", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:50-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:60-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-33"]
-    NOT %w1740:wire(1), %w2578  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-57", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-45", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:50-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:60-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-33"]
-    STORE %w1740, %r11
+    NOT %w640:wire(1), %w2527  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:50-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-57", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-45", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:60-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-33", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:161:25-35"]
+    OR %w1564:wire(1), %w1539, %w1853, %w640, %w2368  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-57", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-45", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:50-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:60-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-33"]
+    NOT %w1572:wire(1), %w1564  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-57", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-45", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:143:50-60", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:60-75", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:119:24-33"]
+    STORE %w1572, %r11
     STORE %w2418, %r530
     STORE %w2553, %r532
     STORE %w2147, %r507
     STORE %w2148, %r598
-    STORE %w2231, %r10
+    STORE %w1959, %r10
     CONCAT %w2032:wire(4), %w2282, %w2283, %w2301, %w2303
     STORE %w2032, %r560
-    TRUNC %w2101:wire(3), %w1646
+    TRUNC %w2101:wire(3), %w2217
     STORE %w2101, %r616
     STORE %w2296, %r668
     STORE %w1629, %r666
@@ -1344,24 +1344,24 @@ MODULE_DEF %serv_rf_top:module("serv_rf_top"), %b0:block {
     STORE %w1955, %r661
     STORE %w1835, %r617
     STORE %w1964, %r655
-    NOT %w241:wire(1), %w1880  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:44:63-72"]
-    AND %w120:wire(1), %w1795, %w241  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:44:54-72"]
-    OR %w1709:wire(1), %w1685, %w120, %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:44:25-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:44:25-73"]
-    OR %w188:wire(1), %w1683, %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:43:25-50"]
-    AND %w1708:wire(1), %w1795, %w1880  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:42:54-71"]
-    OR %w1704:wire(1), %w1708, %w1868, %w667  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:42:25-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:42:25-72"]
-    CONCAT %w2059:wire(4), %w1704, %w188, %w1709, %w1701
+    NOT %w241:wire(1), %w1633  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:44:63-72"]
+    AND %w120:wire(1), %w241, %w1707  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:44:54-72"]
+    OR %w1709:wire(1), %w120, %w667, %w1729  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:44:25-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:44:25-73"]
+    OR %w188:wire(1), %w667, %w1907  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:43:25-50"]
+    AND %w1708:wire(1), %w1707, %w1633  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:42:54-71"]
+    OR %w1704:wire(1), %w667, %w1868, %w1708  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:42:25-50", "../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_mem_if.v:42:25-72"]
+    CONCAT %w2059:wire(4), %w1704, %w188, %w1709, %w2407
     STORE %w2059, %r9
     STORE %w114, %r15
     STORE %w627, %r332
     STORE %w2481, %r331
-    STORE %w1974, %r341
-    NOT %w1660:wire(1), %w192  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:141:35-41"]
-    AND %w2618:wire(1), %w524, %w1660  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:141:24-41"]
+    STORE %w1972, %r341
+    NOT %w1967:wire(1), %w1660  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:141:35-41"]
+    AND %w2618:wire(1), %w524, %w1967  ["../../../../test/dyno-sv-test/designs/serv/serv/rtl/serv_state.v:141:24-41"]
     STORE %w2618, %r4
     STORE %w2505, %r614
     SPLICE %w2486:wire(25), %w2505, #32'd5
     STORE %w2486, %r615
-    STORE %w1379, %r629
+    STORE %w2251, %r629
   }
 }

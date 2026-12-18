@@ -2,85 +2,94 @@
   <rect width="960" height="432" fill="#ffffff"/>
   <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
     <text x="90" y="30" font-size="20" font-weight="600" fill="#111827">Simulation Time</text>
-    <line x1="90" y1="296.78" x2="870" y2="296.78" stroke="#e5e7eb" stroke-width="1"/>
-    <text x="82" y="300.78" text-anchor="end" font-size="11" fill="#4b5563">200s</text>
-    <line x1="90" y1="228.44" x2="870" y2="228.44" stroke="#e5e7eb" stroke-width="1"/>
-    <text x="82" y="232.44" text-anchor="end" font-size="11" fill="#4b5563">220s</text>
-    <line x1="90" y1="160.10" x2="870" y2="160.10" stroke="#e5e7eb" stroke-width="1"/>
-    <text x="82" y="164.10" text-anchor="end" font-size="11" fill="#4b5563">240s</text>
-    <line x1="90" y1="91.75" x2="870" y2="91.75" stroke="#e5e7eb" stroke-width="1"/>
-    <text x="82" y="95.75" text-anchor="end" font-size="11" fill="#4b5563">260s</text>
+    <line x1="90" y1="296.63" x2="870" y2="296.63" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="82" y="300.63" text-anchor="end" font-size="11" fill="#4b5563">200s</text>
+    <line x1="90" y1="230.21" x2="870" y2="230.21" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="82" y="234.21" text-anchor="end" font-size="11" fill="#4b5563">220s</text>
+    <line x1="90" y1="163.80" x2="870" y2="163.80" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="82" y="167.80" text-anchor="end" font-size="11" fill="#4b5563">240s</text>
+    <line x1="90" y1="97.39" x2="870" y2="97.39" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="82" y="101.39" text-anchor="end" font-size="11" fill="#4b5563">260s</text>
     <line x1="90" y1="338" x2="870" y2="338" stroke="#374151" stroke-width="1"/>
     <text x="22" y="198.0" text-anchor="middle" font-size="12" fill="#374151" transform="rotate(-90 22 198.0)">Time (s)</text>
     <line x1="90.00" y1="338" x2="90.00" y2="342" stroke="#374151" stroke-width="1"/>
     <text x="90.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">bump dyno-sv-test</text>
     <text x="90.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">d4779b1</text>
     <text x="90.00" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-11-30</text>
-    <line x1="220.00" y1="338" x2="220.00" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="220.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">SIMD Lexer (#15)</text>
-    <text x="220.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">9f6c3ac</text>
-    <text x="220.00" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-02</text>
-    <line x1="350.00" y1="338" x2="350.00" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="350.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">auto update</text>
-    <text x="350.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">dyno-explorer</text>
-    <text x="350.00" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">c845e70</text>
-    <text x="350.00" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-02</text>
-    <line x1="480.00" y1="338" x2="480.00" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="480.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">CSE in InstCombine</text>
-    <text x="480.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">(#16)</text>
-    <text x="480.00" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">5e7282a</text>
-    <text x="480.00" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-14</text>
-    <line x1="610.00" y1="338" x2="610.00" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="610.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Clean comb process</text>
-    <text x="610.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">scheduling semantics</text>
-    <text x="610.00" y="375.00" text-anchor="middle" font-size="9" fill="#374151">(#17)</text>
-    <text x="610.00" y="386.00" text-anchor="middle" font-size="8" fill="#6b7280">724560f</text>
-    <text x="610.00" y="396.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-14</text>
-    <line x1="740.00" y1="338" x2="740.00" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="740.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Use SparseObjMap for</text>
-    <text x="740.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">SSAConstruct (#18)</text>
-    <text x="740.00" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">8cb754d</text>
-    <text x="740.00" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-14</text>
+    <line x1="201.43" y1="338" x2="201.43" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="201.43" y="353.00" text-anchor="middle" font-size="9" fill="#374151">SIMD Lexer (#15)</text>
+    <text x="201.43" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">9f6c3ac</text>
+    <text x="201.43" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-02</text>
+    <line x1="312.86" y1="338" x2="312.86" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="312.86" y="353.00" text-anchor="middle" font-size="9" fill="#374151">auto update</text>
+    <text x="312.86" y="364.00" text-anchor="middle" font-size="9" fill="#374151">dyno-explorer</text>
+    <text x="312.86" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">c845e70</text>
+    <text x="312.86" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-02</text>
+    <line x1="424.29" y1="338" x2="424.29" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="424.29" y="353.00" text-anchor="middle" font-size="9" fill="#374151">CSE in InstCombine</text>
+    <text x="424.29" y="364.00" text-anchor="middle" font-size="9" fill="#374151">(#16)</text>
+    <text x="424.29" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">5e7282a</text>
+    <text x="424.29" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-14</text>
+    <line x1="535.71" y1="338" x2="535.71" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="535.71" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Clean comb process</text>
+    <text x="535.71" y="364.00" text-anchor="middle" font-size="9" fill="#374151">scheduling semantics</text>
+    <text x="535.71" y="375.00" text-anchor="middle" font-size="9" fill="#374151">(#17)</text>
+    <text x="535.71" y="386.00" text-anchor="middle" font-size="8" fill="#6b7280">724560f</text>
+    <text x="535.71" y="396.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-14</text>
+    <line x1="647.14" y1="338" x2="647.14" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="647.14" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Use SparseObjMap for</text>
+    <text x="647.14" y="364.00" text-anchor="middle" font-size="9" fill="#374151">SSAConstruct (#18)</text>
+    <text x="647.14" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">8cb754d</text>
+    <text x="647.14" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-14</text>
+    <line x1="758.57" y1="338" x2="758.57" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="758.57" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Optimize ctest</text>
+    <text x="758.57" y="364.00" text-anchor="middle" font-size="9" fill="#374151">runtime (#19)</text>
+    <text x="758.57" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">aa6585d</text>
+    <text x="758.57" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
     <line x1="870.00" y1="338" x2="870.00" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="870.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Optimize ctest runtime</text>
-    <text x="870.00" y="364.00" text-anchor="middle" font-size="9" fill="#374151">(#19)</text>
-    <text x="870.00" y="375.00" text-anchor="middle" font-size="8" fill="#6b7280">aa6585d</text>
-    <text x="870.00" y="385.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
-    <polyline points="90.00,280.04 220.00,289.11 350.00,283.15 480.00,291.33 610.00,126.95 740.00,124.60 870.00,104.67" fill="none" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="90.00" cy="280.04" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>bump dyno-sv-test
+    <text x="870.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">clean up flow.dyno</text>
+    <text x="870.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">bd6a9f4</text>
+    <text x="870.00" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
+    <polyline points="90.00,280.36 201.43,289.17 312.86,283.38 424.29,291.33 535.71,131.59 647.14,129.31 758.57,109.94 870.00,104.67" fill="none" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="90.00" cy="280.36" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>bump dyno-sv-test
 commit d4779b12defe255453232cf46ee53975457c625d
 2026-11-30T02:52:54Z
 Simulation Time: 204.9 s (3.4 min)</title></circle>
-    <text x="96.00" y="272.04" text-anchor="start" font-size="10" fill="#374151">204.9s</text>
-    <circle cx="220.00" cy="289.11" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>SIMD Lexer (#15)
+    <text x="96.00" y="272.36" text-anchor="start" font-size="10" fill="#374151">204.9s</text>
+    <circle cx="201.43" cy="289.17" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>SIMD Lexer (#15)
 commit 9f6c3ac50c6be13f7568d88dd2fcd0505918ca4b
 2026-12-02T18:24:58Z
 Simulation Time: 202.2 s (3.4 min)</title></circle>
-    <text x="220.00" y="281.11" text-anchor="middle" font-size="10" fill="#374151">202.2s</text>
-    <circle cx="350.00" cy="283.15" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>auto update dyno-explorer
+    <text x="201.43" y="281.17" text-anchor="middle" font-size="10" fill="#374151">202.2s</text>
+    <circle cx="312.86" cy="283.38" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>auto update dyno-explorer
 commit c845e702e6dc82a28bf1822520e1dbfba20fa41c
 2026-12-02T18:48:54Z
 Simulation Time: 204.0 s (3.4 min)</title></circle>
-    <text x="350.00" y="275.15" text-anchor="middle" font-size="10" fill="#374151">204.0s</text>
-    <circle cx="480.00" cy="291.33" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>CSE in InstCombine (#16)
+    <text x="312.86" y="275.38" text-anchor="middle" font-size="10" fill="#374151">204.0s</text>
+    <circle cx="424.29" cy="291.33" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>CSE in InstCombine (#16)
 commit 5e7282a12fd87dfa3e724cdeeb0005b7743f5c4c
 2026-12-14T08:29:32Z
 Simulation Time: 201.6 s (3.4 min)</title></circle>
-    <text x="480.00" y="283.33" text-anchor="middle" font-size="10" fill="#374151">201.6s</text>
-    <circle cx="610.00" cy="126.95" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>Clean comb process scheduling semantics  (#17)
+    <text x="424.29" y="283.33" text-anchor="middle" font-size="10" fill="#374151">201.6s</text>
+    <circle cx="535.71" cy="131.59" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>Clean comb process scheduling semantics  (#17)
 commit 724560fcd7fc26a86480ba8a829caaa1f10b5703
 2026-12-14T08:55:57Z
 Simulation Time: 249.7 s (4.2 min)</title></circle>
-    <text x="610.00" y="118.95" text-anchor="middle" font-size="10" fill="#374151">249.7s</text>
-    <circle cx="740.00" cy="124.60" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>Use SparseObjMap for SSAConstruct (#18)
+    <text x="535.71" y="123.59" text-anchor="middle" font-size="10" fill="#374151">249.7s</text>
+    <circle cx="647.14" cy="129.31" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>Use SparseObjMap for SSAConstruct (#18)
 commit 8cb754d2eb2a6d550d89c8c62e61a57f928dbe82
 2026-12-14T09:22:38Z
 Simulation Time: 250.4 s (4.2 min)</title></circle>
-    <text x="740.00" y="116.60" text-anchor="middle" font-size="10" fill="#374151">250.4s</text>
-    <circle cx="870.00" cy="104.67" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>Optimize ctest runtime (#19)
+    <text x="647.14" y="121.31" text-anchor="middle" font-size="10" fill="#374151">250.4s</text>
+    <circle cx="758.57" cy="109.94" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>Optimize ctest runtime (#19)
 commit aa6585d76c1b512e93456ee5571fef869a9e6843
 2026-12-18T03:46:35Z
 Simulation Time: 256.2 s (4.3 min)</title></circle>
-    <text x="864.00" y="96.67" text-anchor="end" font-size="10" fill="#374151">256.2s</text>
+    <text x="758.57" y="101.94" text-anchor="middle" font-size="10" fill="#374151">256.2s</text>
+    <circle cx="870.00" cy="104.67" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1"><title>clean up flow.dyno
+commit bd6a9f4d178f9c5645156c5cf7f971c8593472a9
+2026-12-18T04:24:05Z
+Simulation Time: 257.8 s (4.3 min)</title></circle>
+    <text x="864.00" y="96.67" text-anchor="end" font-size="10" fill="#374151">257.8s</text>
   </g>
 </svg>
