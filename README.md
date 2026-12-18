@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `9466723` — [DSL] Elaboration 2 at `2026-12-18T05:01:37Z`.
+Latest run: `3a00fdb` — Merge DSLLexer into DynoLexer at `2026-12-18T05:39:09Z`.
 
 ## Cell Count
 
