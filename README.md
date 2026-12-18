@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `3a00fdb` — Merge DSLLexer into DynoLexer at `2026-12-18T05:39:09Z`.
+Latest run: `3893e4d` — [DSL] IR pattern parsing at `2026-12-18T06:16:55Z`.
 
 ## Cell Count
 

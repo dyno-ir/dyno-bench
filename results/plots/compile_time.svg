@@ -16,38 +16,47 @@
     <text x="90.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Optimize ctest runtime (#19)</text>
     <text x="90.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">aa6585d</text>
     <text x="90.00" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
-    <line x1="350.00" y1="338" x2="350.00" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="350.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">clean up flow.dyno</text>
-    <text x="350.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">bd6a9f4</text>
-    <text x="350.00" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
-    <line x1="610.00" y1="338" x2="610.00" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="610.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">[DSL] Elaboration 2</text>
-    <text x="610.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">9466723</text>
-    <text x="610.00" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
+    <line x1="285.00" y1="338" x2="285.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="285.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">clean up flow.dyno</text>
+    <text x="285.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">bd6a9f4</text>
+    <text x="285.00" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
+    <line x1="480.00" y1="338" x2="480.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="480.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">[DSL] Elaboration 2</text>
+    <text x="480.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">9466723</text>
+    <text x="480.00" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
+    <line x1="675.00" y1="338" x2="675.00" y2="342" stroke="#374151" stroke-width="1"/>
+    <text x="675.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Merge DSLLexer into DynoLexer</text>
+    <text x="675.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">3a00fdb</text>
+    <text x="675.00" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
     <line x1="870.00" y1="338" x2="870.00" y2="342" stroke="#374151" stroke-width="1"/>
-    <text x="870.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">Merge DSLLexer into DynoLexer</text>
-    <text x="870.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">3a00fdb</text>
+    <text x="870.00" y="353.00" text-anchor="middle" font-size="9" fill="#374151">[DSL] IR pattern parsing</text>
+    <text x="870.00" y="364.00" text-anchor="middle" font-size="8" fill="#6b7280">3893e4d</text>
     <text x="870.00" y="374.00" text-anchor="middle" font-size="8" fill="#9ca3af">2026-12-18</text>
-    <polyline points="90.00,104.67 350.00,286.85 610.00,268.88 870.00,291.33" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="90.00,104.67 285.00,286.85 480.00,268.88 675.00,291.33 870.00,191.49" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     <circle cx="90.00" cy="104.67" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="1"><title>Optimize ctest runtime (#19)
 commit aa6585d76c1b512e93456ee5571fef869a9e6843
 2026-12-18T03:46:35Z
 Dyno Compile Time: 72.0 s (1.2 min)</title></circle>
     <text x="96.00" y="96.67" text-anchor="start" font-size="10" fill="#374151">72.0s</text>
-    <circle cx="350.00" cy="286.85" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="1"><title>clean up flow.dyno
+    <circle cx="285.00" cy="286.85" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="1"><title>clean up flow.dyno
 commit bd6a9f4d178f9c5645156c5cf7f971c8593472a9
 2026-12-18T04:24:05Z
 Dyno Compile Time: 69.1 s (1.2 min)</title></circle>
-    <text x="350.00" y="278.85" text-anchor="middle" font-size="10" fill="#374151">69.1s</text>
-    <circle cx="610.00" cy="268.88" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="1"><title>[DSL] Elaboration 2
+    <text x="285.00" y="278.85" text-anchor="middle" font-size="10" fill="#374151">69.1s</text>
+    <circle cx="480.00" cy="268.88" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="1"><title>[DSL] Elaboration 2
 commit 9466723fff3830a181188a18a5a56b80102b7634
 2026-12-18T05:01:37Z
 Dyno Compile Time: 69.4 s (1.2 min)</title></circle>
-    <text x="610.00" y="260.88" text-anchor="middle" font-size="10" fill="#374151">69.4s</text>
-    <circle cx="870.00" cy="291.33" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="1"><title>Merge DSLLexer into DynoLexer
+    <text x="480.00" y="260.88" text-anchor="middle" font-size="10" fill="#374151">69.4s</text>
+    <circle cx="675.00" cy="291.33" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="1"><title>Merge DSLLexer into DynoLexer
 commit 3a00fdb7de3363aaaaa652a0967bd51475e73731
 2026-12-18T05:39:09Z
 Dyno Compile Time: 69.0 s (1.2 min)</title></circle>
-    <text x="864.00" y="283.33" text-anchor="end" font-size="10" fill="#374151">69.0s</text>
+    <text x="675.00" y="283.33" text-anchor="middle" font-size="10" fill="#374151">69.0s</text>
+    <circle cx="870.00" cy="191.49" r="3.2" fill="#2563eb" stroke="#ffffff" stroke-width="1"><title>[DSL] IR pattern parsing
+commit 3893e4db52b5fe0aff23a0406e18b4c5bdd12856
+2026-12-18T06:16:55Z
+Dyno Compile Time: 70.6 s (1.2 min)</title></circle>
+    <text x="864.00" y="183.49" text-anchor="end" font-size="10" fill="#374151">70.6s</text>
   </g>
 </svg>
