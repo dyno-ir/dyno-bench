@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `16c9d4c` — fix at `2026-12-18T08:49:45Z`.
+Latest run: `818b51d` — Fix HW_POINTER naming inconsistency at `2026-12-18T09:28:19Z`.
 
 ## Cell Count
 
