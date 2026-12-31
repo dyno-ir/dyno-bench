@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `8d8ac06` — Bump dyno-sv-test at `2026-12-31T16:09:11Z`.
+Latest run: `218f78a` — SAT-based exact AIG synthesis; Timer/Profiler infra at `2026-12-31T17:36:59Z`.
 
 ## Cell Count
 
