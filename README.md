@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `4e85930` — NPN canonicalization at `2026-12-31T11:49:45Z`.
+Latest run: `d592435` — Fix build at `2026-12-31T12:27:25Z`.
 
 ## Cell Count
 
