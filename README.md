@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `0132a0f` — ExactSynthesis: different gate types, depth minimization at `2026-12-31T19:04:20Z`.
+Latest run: `ce30df6` — Get abc path from env at `2026-12-31T19:52:13Z`.
 
 ## Cell Count
 

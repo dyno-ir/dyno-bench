@@ -1,0 +1,4363 @@
+{
+  "targets": {
+    "picorv32": {
+      "name": "picorv32",
+      "synth": {
+        "xilinx": {
+          "status": "failed",
+          "tech": "xilinx",
+          "netlist": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/xilinx.v",
+          "cells": {
+            "LUT2": 192,
+            "LUT4": 215,
+            "LUT5": 459,
+            "FDCE": 538,
+            "LUT6": 351,
+            "LUT3": 199,
+            "FDRE": 34,
+            "FDSE": 1,
+            "RAM64X1D_2x": 32,
+            "LUT1": 1
+          },
+          "cell_count": 2022,
+          "elapsed_s": 0.16396616806741804,
+          "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+          "error": "error: DYNO_ABC_PATH is not set"
+        }
+      },
+      "sim": {
+        "status": "passed",
+        "programs": [
+          {
+            "summary": "PICORV32 cycles=2875 fetches=475 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-add",
+            "index": 1,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-add.log",
+            "elapsed_s": 0.4640851489966735
+          },
+          {
+            "summary": "PICORV32 cycles=1539 fetches=248 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-addi",
+            "index": 2,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-addi.log",
+            "elapsed_s": 0.26409060799051076
+          },
+          {
+            "summary": "PICORV32 cycles=2995 fetches=495 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-and",
+            "index": 3,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-and.log",
+            "elapsed_s": 0.46437097899615765
+          },
+          {
+            "summary": "PICORV32 cycles=1275 fetches=204 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-andi",
+            "index": 4,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-andi.log",
+            "elapsed_s": 0.21367851295508444
+          },
+          {
+            "summary": "PICORV32 cycles=449 fetches=63 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-auipc",
+            "index": 5,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-auipc.log",
+            "elapsed_s": 0.11392060294747353
+          },
+          {
+            "summary": "PICORV32 cycles=1875 fetches=312 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-beq",
+            "index": 6,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-beq.log",
+            "elapsed_s": 0.3138676380040124
+          },
+          {
+            "summary": "PICORV32 cycles=2019 fetches=339 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bge",
+            "index": 7,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-bge.log",
+            "elapsed_s": 0.31376140692736953
+          },
+          {
+            "summary": "PICORV32 cycles=2207 fetches=369 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bgeu",
+            "index": 8,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-bgeu.log",
+            "elapsed_s": 0.3641358599998057
+          },
+          {
+            "summary": "PICORV32 cycles=1875 fetches=312 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-blt",
+            "index": 9,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-blt.log",
+            "elapsed_s": 0.31416917697060853
+          },
+          {
+            "summary": "PICORV32 cycles=2063 fetches=342 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bltu",
+            "index": 10,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-bltu.log",
+            "elapsed_s": 0.3137598439352587
+          },
+          {
+            "summary": "PICORV32 cycles=1883 fetches=314 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bne",
+            "index": 11,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-bne.log",
+            "elapsed_s": 0.3139228819636628
+          },
+          {
+            "summary": "PICORV32 cycles=355 fetches=50 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-jal",
+            "index": 12,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-jal.log",
+            "elapsed_s": 0.06349288194905967
+          },
+          {
+            "summary": "PICORV32 cycles=819 fetches=118 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-jalr",
+            "index": 13,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-jalr.log",
+            "elapsed_s": 0.16394716105423868
+          },
+          {
+            "summary": "PICORV32 cycles=1625 fetches=249 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lb",
+            "index": 14,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-lb.log",
+            "elapsed_s": 0.26411096495576203
+          },
+          {
+            "summary": "PICORV32 cycles=1663 fetches=254 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lbu",
+            "index": 15,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-lbu.log",
+            "elapsed_s": 0.2640768080018461
+          },
+          {
+            "summary": "PICORV32 cycles=7423 fetches=968 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-ld_st",
+            "index": 16,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-ld_st.log",
+            "elapsed_s": 1.1150982310064137
+          },
+          {
+            "summary": "PICORV32 cycles=1721 fetches=265 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lh",
+            "index": 17,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-lh.log",
+            "elapsed_s": 0.2637295030290261
+          },
+          {
+            "summary": "PICORV32 cycles=1813 fetches=279 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lhu",
+            "index": 18,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-lhu.log",
+            "elapsed_s": 0.3141198040684685
+          },
+          {
+            "summary": "PICORV32 cycles=443 fetches=60 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lui",
+            "index": 19,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-lui.log",
+            "elapsed_s": 0.11389909300487489
+          },
+          {
+            "summary": "PICORV32 cycles=1805 fetches=279 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lw",
+            "index": 20,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-lw.log",
+            "elapsed_s": 0.3139224329497665
+          },
+          {
+            "summary": "PICORV32 cycles=2975 fetches=493 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-or",
+            "index": 21,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-or.log",
+            "elapsed_s": 0.4645081270718947
+          },
+          {
+            "summary": "PICORV32 cycles=1279 fetches=206 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-ori",
+            "index": 22,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-ori.log",
+            "elapsed_s": 0.21402458800002933
+          },
+          {
+            "summary": "PICORV32 cycles=3035 fetches=456 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sb",
+            "index": 23,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sb.log",
+            "elapsed_s": 0.463884360040538
+          },
+          {
+            "summary": "PICORV32 cycles=3353 fetches=509 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sh",
+            "index": 24,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sh.log",
+            "elapsed_s": 0.5139961449895054
+          },
+          {
+            "summary": "PICORV32 cycles=381 fetches=50 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-simple",
+            "index": 25,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-simple.log",
+            "elapsed_s": 0.0634924810146913
+          },
+          {
+            "summary": "PICORV32 cycles=3711 fetches=503 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sll",
+            "index": 26,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sll.log",
+            "elapsed_s": 0.5140491250203922
+          },
+          {
+            "summary": "PICORV32 cycles=1903 fetches=247 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slli",
+            "index": 27,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-slli.log",
+            "elapsed_s": 0.2637425969587639
+          },
+          {
+            "summary": "PICORV32 cycles=2839 fetches=469 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slt",
+            "index": 28,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-slt.log",
+            "elapsed_s": 0.46431631792802364
+          },
+          {
+            "summary": "PICORV32 cycles=1509 fetches=243 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slti",
+            "index": 29,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-slti.log",
+            "elapsed_s": 0.2640483360737562
+          },
+          {
+            "summary": "PICORV32 cycles=1547 fetches=248 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sltiu",
+            "index": 30,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sltiu.log",
+            "elapsed_s": 0.26413556397892535
+          },
+          {
+            "summary": "PICORV32 cycles=2877 fetches=474 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sltu",
+            "index": 31,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sltu.log",
+            "elapsed_s": 0.4643691109959036
+          },
+          {
+            "summary": "PICORV32 cycles=3849 fetches=522 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sra",
+            "index": 32,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sra.log",
+            "elapsed_s": 0.5140538619598374
+          },
+          {
+            "summary": "PICORV32 cycles=1973 fetches=262 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srai",
+            "index": 33,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-srai.log",
+            "elapsed_s": 0.26369062904268503
+          },
+          {
+            "summary": "PICORV32 cycles=3813 fetches=516 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srl",
+            "index": 34,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-srl.log",
+            "elapsed_s": 0.5143674550345168
+          },
+          {
+            "summary": "PICORV32 cycles=1937 fetches=256 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srli",
+            "index": 35,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-srli.log",
+            "elapsed_s": 0.26369750197045505
+          },
+          {
+            "summary": "PICORV32 cycles=3391 fetches=488 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-st_ld",
+            "index": 36,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-st_ld.log",
+            "elapsed_s": 0.5139976569917053
+          },
+          {
+            "summary": "PICORV32 cycles=2827 fetches=467 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sub",
+            "index": 37,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sub.log",
+            "elapsed_s": 0.4640442520612851
+          },
+          {
+            "summary": "PICORV32 cycles=3391 fetches=516 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sw",
+            "index": 38,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sw.log",
+            "elapsed_s": 0.5138708259910345
+          },
+          {
+            "summary": "PICORV32 cycles=3007 fetches=497 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-xor",
+            "index": 39,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-xor.log",
+            "elapsed_s": 0.4637675180565566
+          },
+          {
+            "summary": "PICORV32 cycles=1329 fetches=213 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-xori",
+            "index": 40,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-xori.log",
+            "elapsed_s": 0.21358963393140584
+          },
+          {
+            "summary": "PICORV32 cycles=6558295 fetches=915370 failed=false partial=false",
+            "cycles": 10000000,
+            "benchmark": true,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "coremark",
+            "index": 41,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_coremark.log",
+            "elapsed_s": 860.445592883043
+          }
+        ],
+        "summary": "PICORV32 cycles=6558295 fetches=915370 failed=false partial=false",
+        "mismatch_lines": 0,
+        "phase": "sim_run"
+      },
+      "gl_sim": {
+        "status": "failed",
+        "programs": [
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-add",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-addi",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-and",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-andi",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-auipc",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-beq",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-bge",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-bgeu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-blt",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-bltu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-bne",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-jal",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-jalr",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lb",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lbu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-ld_st",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lh",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lhu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lui",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lw",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-or",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-ori",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sb",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sh",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-simple",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sll",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-slli",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-slt",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-slti",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sltiu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sltu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sra",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-srai",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-srl",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-srli",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-st_ld",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sub",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sw",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-xor",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-xori",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "coremark",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.16396616806741804
+          }
+        ],
+        "summary": "0/41 programs passed",
+        "mismatch_lines": 0,
+        "phase": "gl_sim"
+      },
+      "comparison": {
+        "status": "failed",
+        "mismatches": [
+          {
+            "name": "rv32ui-add",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-addi",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-and",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-andi",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-auipc",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-beq",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bge",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bgeu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-blt",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bltu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bne",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-jal",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-jalr",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lb",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lbu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-ld_st",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lh",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lhu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lui",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lw",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-or",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-ori",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sb",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sh",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-simple",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sll",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slli",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slt",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slti",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sltiu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sltu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sra",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srai",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srl",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srli",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-st_ld",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sub",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sw",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-xor",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-xori",
+            "reason": "status"
+          },
+          {
+            "name": "coremark",
+            "reason": "status"
+          }
+        ]
+      },
+      "status": "failed"
+    },
+    "cv32e40p": {
+      "name": "cv32e40p",
+      "synth": {
+        "xilinx": {
+          "status": "failed",
+          "tech": "xilinx",
+          "netlist": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/xilinx.v",
+          "cells": {
+            "LUT1": 2,
+            "FDCE": 1992,
+            "LUT3": 1533,
+            "LUT2": 1077,
+            "LUT6": 2769,
+            "LUT5": 1733,
+            "LUT4": 2454,
+            "FDPE": 7
+          },
+          "cell_count": 11567,
+          "elapsed_s": 1.3660630099475384,
+          "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+          "error": "error: DYNO_ABC_PATH is not set"
+        }
+      },
+      "sim": {
+        "status": "passed",
+        "programs": [
+          {
+            "summary": "CV32E40P cycles=1402 fetches=348 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-add",
+            "index": 1,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-add.log",
+            "elapsed_s": 1.0147067290963605
+          },
+          {
+            "summary": "CV32E40P cycles=794 fetches=196 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-addi",
+            "index": 2,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-addi.log",
+            "elapsed_s": 0.5641543859383091
+          },
+          {
+            "summary": "CV32E40P cycles=1690 fetches=420 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-and",
+            "index": 3,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-and.log",
+            "elapsed_s": 1.1652521629584953
+          },
+          {
+            "summary": "CV32E40P cycles=690 fetches=170 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-andi",
+            "index": 4,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-andi.log",
+            "elapsed_s": 0.5144819120177999
+          },
+          {
+            "summary": "CV32E40P cycles=266 fetches=64 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-auipc",
+            "index": 5,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-auipc.log",
+            "elapsed_s": 0.2140562409767881
+          },
+          {
+            "summary": "CV32E40P cycles=986 fetches=244 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-beq",
+            "index": 6,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-beq.log",
+            "elapsed_s": 0.6141776030417532
+          },
+          {
+            "summary": "CV32E40P cycles=1094 fetches=271 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bge",
+            "index": 7,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-bge.log",
+            "elapsed_s": 0.7145933500723913
+          },
+          {
+            "summary": "CV32E40P cycles=1294 fetches=321 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bgeu",
+            "index": 8,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-bgeu.log",
+            "elapsed_s": 0.8147037359885871
+          },
+          {
+            "summary": "CV32E40P cycles=986 fetches=244 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-blt",
+            "index": 9,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-blt.log",
+            "elapsed_s": 0.664273007074371
+          },
+          {
+            "summary": "CV32E40P cycles=1146 fetches=284 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bltu",
+            "index": 10,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-bltu.log",
+            "elapsed_s": 0.7646454200148582
+          },
+          {
+            "summary": "CV32E40P cycles=998 fetches=247 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bne",
+            "index": 11,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-bne.log",
+            "elapsed_s": 0.6142022089334205
+          },
+          {
+            "summary": "CV32E40P cycles=1642 fetches=408 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-fence_i",
+            "index": 12,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-fence_i.log",
+            "elapsed_s": 0.9145128329982981
+          },
+          {
+            "summary": "CV32E40P cycles=206 fetches=49 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-jal",
+            "index": 13,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-jal.log",
+            "elapsed_s": 0.16356583905871958
+          },
+          {
+            "summary": "CV32E40P cycles=490 fetches=120 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-jalr",
+            "index": 14,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-jalr.log",
+            "elapsed_s": 0.31374986900482327
+          },
+          {
+            "summary": "CV32E40P cycles=830 fetches=205 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lb",
+            "index": 15,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-lb.log",
+            "elapsed_s": 0.6140666430583224
+          },
+          {
+            "summary": "CV32E40P cycles=866 fetches=214 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lbu",
+            "index": 16,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-lbu.log",
+            "elapsed_s": 0.6645524259656668
+          },
+          {
+            "summary": "CV32E40P cycles=3440 fetches=854 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-ld_st",
+            "index": 17,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-ld_st.log",
+            "elapsed_s": 2.6165520360227674
+          },
+          {
+            "summary": "CV32E40P cycles=878 fetches=217 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lh",
+            "index": 18,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-lh.log",
+            "elapsed_s": 0.6645264859544113
+          },
+          {
+            "summary": "CV32E40P cycles=918 fetches=227 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lhu",
+            "index": 19,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-lhu.log",
+            "elapsed_s": 0.7146651119692251
+          },
+          {
+            "summary": "CV32E40P cycles=230 fetches=55 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lui",
+            "index": 20,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-lui.log",
+            "elapsed_s": 0.21379030705429614
+          },
+          {
+            "summary": "CV32E40P cycles=934 fetches=231 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lw",
+            "index": 21,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-lw.log",
+            "elapsed_s": 0.7147100259317085
+          },
+          {
+            "summary": "CV32E40P cycles=1666 fetches=414 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-or",
+            "index": 22,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-or.log",
+            "elapsed_s": 1.1649457489838824
+          },
+          {
+            "summary": "CV32E40P cycles=698 fetches=172 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-ori",
+            "index": 23,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-ori.log",
+            "elapsed_s": 0.5141284420387819
+          },
+          {
+            "summary": "CV32E40P cycles=1662 fetches=413 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sb",
+            "index": 24,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sb.log",
+            "elapsed_s": 1.1651313879992813
+          },
+          {
+            "summary": "CV32E40P cycles=1778 fetches=442 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sh",
+            "index": 25,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sh.log",
+            "elapsed_s": 1.2650010980432853
+          },
+          {
+            "summary": "CV32E40P cycles=202 fetches=48 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-simple",
+            "index": 26,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-simple.log",
+            "elapsed_s": 0.16362284601200372
+          },
+          {
+            "summary": "CV32E40P cycles=1578 fetches=392 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sll",
+            "index": 27,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sll.log",
+            "elapsed_s": 1.1150832819985226
+          },
+          {
+            "summary": "CV32E40P cycles=826 fetches=204 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slli",
+            "index": 28,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-slli.log",
+            "elapsed_s": 0.6145023839781061
+          },
+          {
+            "summary": "CV32E40P cycles=1386 fetches=344 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slt",
+            "index": 29,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-slt.log",
+            "elapsed_s": 0.9646630850620568
+          },
+          {
+            "summary": "CV32E40P cycles=762 fetches=188 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slti",
+            "index": 30,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-slti.log",
+            "elapsed_s": 0.564657534006983
+          },
+          {
+            "summary": "CV32E40P cycles=782 fetches=193 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sltiu",
+            "index": 31,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sltiu.log",
+            "elapsed_s": 0.5643975109560415
+          },
+          {
+            "summary": "CV32E40P cycles=1406 fetches=349 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sltu",
+            "index": 32,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sltu.log",
+            "elapsed_s": 1.0152304719667882
+          },
+          {
+            "summary": "CV32E40P cycles=1710 fetches=425 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sra",
+            "index": 33,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sra.log",
+            "elapsed_s": 1.1651682630181313
+          },
+          {
+            "summary": "CV32E40P cycles=878 fetches=217 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srai",
+            "index": 34,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-srai.log",
+            "elapsed_s": 0.6143205590778962
+          },
+          {
+            "summary": "CV32E40P cycles=1686 fetches=419 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srl",
+            "index": 35,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-srl.log",
+            "elapsed_s": 1.1650879820808768
+          },
+          {
+            "summary": "CV32E40P cycles=878 fetches=217 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srli",
+            "index": 36,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-srli.log",
+            "elapsed_s": 0.6144955690251663
+          },
+          {
+            "summary": "CV32E40P cycles=1746 fetches=434 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-st_ld",
+            "index": 37,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-st_ld.log",
+            "elapsed_s": 1.3654617629945278
+          },
+          {
+            "summary": "CV32E40P cycles=1386 fetches=344 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sub",
+            "index": 38,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sub.log",
+            "elapsed_s": 0.9646129270549864
+          },
+          {
+            "summary": "CV32E40P cycles=1802 fetches=448 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sw",
+            "index": 39,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sw.log",
+            "elapsed_s": 1.265146658057347
+          },
+          {
+            "summary": "CV32E40P cycles=1674 fetches=416 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-xor",
+            "index": 40,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-xor.log",
+            "elapsed_s": 1.164882751996629
+          },
+          {
+            "summary": "CV32E40P cycles=726 fetches=179 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-xori",
+            "index": 41,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-xori.log",
+            "elapsed_s": 0.5140361930243671
+          },
+          {
+            "summary": "CV32E40P cycles=868 fetches=79 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32um-div",
+            "index": 42,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-div.log",
+            "elapsed_s": 0.31375139905139804
+          },
+          {
+            "summary": "CV32E40P cycles=714 fetches=84 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32um-divu",
+            "index": 43,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-divu.log",
+            "elapsed_s": 0.3137675290927291
+          },
+          {
+            "summary": "CV32E40P cycles=1450 fetches=360 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32um-mul",
+            "index": 44,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-mul.log",
+            "elapsed_s": 0.9144925139844418
+          },
+          {
+            "summary": "CV32E40P cycles=1844 fetches=398 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32um-mulh",
+            "index": 45,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-mulh.log",
+            "elapsed_s": 1.01499525597319
+          },
+          {
+            "summary": "CV32E40P cycles=1900 fetches=412 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32um-mulhsu",
+            "index": 46,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-mulhsu.log",
+            "elapsed_s": 1.0146101110149175
+          },
+          {
+            "summary": "CV32E40P cycles=1878 fetches=407 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32um-mulhu",
+            "index": 47,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-mulhu.log",
+            "elapsed_s": 1.0147184069501236
+          },
+          {
+            "summary": "CV32E40P cycles=862 fetches=78 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32um-rem",
+            "index": 48,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-rem.log",
+            "elapsed_s": 0.26372429297771305
+          },
+          {
+            "summary": "CV32E40P cycles=714 fetches=83 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32um-remu",
+            "index": 49,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-remu.log",
+            "elapsed_s": 0.3141370000084862
+          },
+          {
+            "summary": "CV32E40P cycles=830 fetches=205 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32uc-rvc",
+            "index": 50,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32uc-rvc.log",
+            "elapsed_s": 0.564044518978335
+          },
+          {
+            "summary": "CV32E40P cycles=1323256 fetches=329564 failed=false partial=false",
+            "cycles": 1500000,
+            "benchmark": true,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "coremark",
+            "index": 51,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_coremark.log",
+            "elapsed_s": 922.4968583410373
+          }
+        ],
+        "summary": "CV32E40P cycles=1323256 fetches=329564 failed=false partial=false",
+        "mismatch_lines": 0,
+        "phase": "sim_run"
+      },
+      "gl_sim": {
+        "status": "failed",
+        "programs": [
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-add",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-addi",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-and",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-andi",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-auipc",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-beq",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-bge",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-bgeu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-blt",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-bltu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-bne",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-fence_i",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-jal",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-jalr",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lb",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lbu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-ld_st",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lh",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lhu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lui",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lw",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-or",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-ori",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sb",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sh",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-simple",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sll",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-slli",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-slt",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-slti",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sltiu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sltu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sra",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-srai",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-srl",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-srli",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-st_ld",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sub",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sw",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-xor",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-xori",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32um-div",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32um-divu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32um-mul",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32um-rem",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32um-remu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32uc-rvc",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "coremark",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 1.3660630099475384
+          }
+        ],
+        "summary": "0/48 programs passed",
+        "mismatch_lines": 0,
+        "phase": "gl_sim"
+      },
+      "comparison": {
+        "status": "failed",
+        "mismatches": [
+          {
+            "name": "rv32ui-add",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-addi",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-and",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-andi",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-auipc",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-beq",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bge",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bgeu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-blt",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bltu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bne",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-fence_i",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-jal",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-jalr",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lb",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lbu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-ld_st",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lh",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lhu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lui",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lw",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-or",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-ori",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sb",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sh",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-simple",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sll",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slli",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slt",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slti",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sltiu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sltu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sra",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srai",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srl",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srli",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-st_ld",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sub",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sw",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-xor",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-xori",
+            "reason": "status"
+          },
+          {
+            "name": "rv32um-div",
+            "reason": "status"
+          },
+          {
+            "name": "rv32um-divu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32um-mul",
+            "reason": "status"
+          },
+          {
+            "name": "rv32um-rem",
+            "reason": "status"
+          },
+          {
+            "name": "rv32um-remu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32uc-rvc",
+            "reason": "status"
+          },
+          {
+            "name": "coremark",
+            "reason": "status"
+          }
+        ]
+      },
+      "status": "failed"
+    },
+    "serv": {
+      "name": "serv",
+      "synth": {
+        "xilinx": {
+          "status": "failed",
+          "tech": "xilinx",
+          "netlist": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/xilinx.v",
+          "cells": {
+            "FDCE": 171,
+            "LUT4": 53,
+            "LUT6": 57,
+            "LUT3": 81,
+            "LUT2": 76,
+            "LUT5": 55,
+            "FDRE": 14,
+            "RAM64X1D": 18
+          },
+          "cell_count": 525,
+          "elapsed_s": 0.21377574698999524,
+          "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+          "error": "error: DYNO_ABC_PATH is not set"
+        }
+      },
+      "sim": {
+        "status": "passed",
+        "programs": [
+          {
+            "summary": "SERV cycles=37657 fetches=914 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-add",
+            "index": 1,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-add.log",
+            "elapsed_s": 2.666622312972322
+          },
+          {
+            "summary": "SERV cycles=20673 fetches=478 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-addi",
+            "index": 2,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-addi.log",
+            "elapsed_s": 1.4649565709987655
+          },
+          {
+            "summary": "SERV cycles=38353 fetches=954 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-and",
+            "index": 3,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-and.log",
+            "elapsed_s": 3.1669848789460957
+          },
+          {
+            "summary": "SERV cycles=16889 fetches=390 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-andi",
+            "index": 4,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-andi.log",
+            "elapsed_s": 1.3654405779670924
+          },
+          {
+            "summary": "SERV cycles=6355 fetches=120 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-auipc",
+            "index": 5,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-auipc.log",
+            "elapsed_s": 0.5144667329732329
+          },
+          {
+            "summary": "SERV cycles=25733 fetches=566 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-beq",
+            "index": 6,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-beq.log",
+            "elapsed_s": 1.8157901060767472
+          },
+          {
+            "summary": "SERV cycles=27569 fetches=602 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bge",
+            "index": 7,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-bge.log",
+            "elapsed_s": 1.9658957349602133
+          },
+          {
+            "summary": "SERV cycles=29929 fetches=662 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bgeu",
+            "index": 8,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-bgeu.log",
+            "elapsed_s": 2.215164085966535
+          },
+          {
+            "summary": "SERV cycles=25733 fetches=566 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-blt",
+            "index": 9,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-blt.log",
+            "elapsed_s": 1.8154020590009168
+          },
+          {
+            "summary": "SERV cycles=28093 fetches=626 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bltu",
+            "index": 10,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-bltu.log",
+            "elapsed_s": 2.0655893180519342
+          },
+          {
+            "summary": "SERV cycles=25733 fetches=566 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bne",
+            "index": 11,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-bne.log",
+            "elapsed_s": 1.8154169960180297
+          },
+          {
+            "summary": "SERV cycles=4925 fetches=94 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-jal",
+            "index": 12,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-jal.log",
+            "elapsed_s": 0.3638160399859771
+          },
+          {
+            "summary": "SERV cycles=10631 fetches=224 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-jalr",
+            "index": 13,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-jalr.log",
+            "elapsed_s": 0.7642664560116827
+          },
+          {
+            "summary": "SERV cycles=21807 fetches=480 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lb",
+            "index": 14,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-lb.log",
+            "elapsed_s": 1.6651744870468974
+          },
+          {
+            "summary": "SERV cycles=22417 fetches=490 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lbu",
+            "index": 15,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-lbu.log",
+            "elapsed_s": 1.7149027660489082
+          },
+          {
+            "summary": "SERV cycles=104141 fetches=1930 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-ld_st",
+            "index": 16,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-ld_st.log",
+            "elapsed_s": 8.572733965003863
+          },
+          {
+            "summary": "SERV cycles=22927 fetches=512 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lh",
+            "index": 17,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-lh.log",
+            "elapsed_s": 1.765284983906895
+          },
+          {
+            "summary": "SERV cycles=24167 fetches=540 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lhu",
+            "index": 18,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-lhu.log",
+            "elapsed_s": 1.9155595320044085
+          },
+          {
+            "summary": "SERV cycles=5963 fetches=114 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lui",
+            "index": 19,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-lui.log",
+            "elapsed_s": 0.4643536499934271
+          },
+          {
+            "summary": "SERV cycles=23907 fetches=540 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lw",
+            "index": 20,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-lw.log",
+            "elapsed_s": 1.965253343922086
+          },
+          {
+            "summary": "SERV cycles=37953 fetches=950 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-or",
+            "index": 21,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-or.log",
+            "elapsed_s": 3.116167654050514
+          },
+          {
+            "summary": "SERV cycles=16769 fetches=394 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-ori",
+            "index": 22,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-ori.log",
+            "elapsed_s": 1.3648490849882364
+          },
+          {
+            "summary": "SERV cycles=40767 fetches=882 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sb",
+            "index": 23,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sb.log",
+            "elapsed_s": 3.117182991001755
+          },
+          {
+            "summary": "SERV cycles=44477 fetches=988 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sh",
+            "index": 24,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sh.log",
+            "elapsed_s": 3.567717607016675
+          },
+          {
+            "summary": "SERV cycles=5455 fetches=96 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-simple",
+            "index": 25,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-simple.log",
+            "elapsed_s": 0.41399681102484465
+          },
+          {
+            "summary": "SERV cycles=43457 fetches=970 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sll",
+            "index": 26,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sll.log",
+            "elapsed_s": 3.317423166008666
+          },
+          {
+            "summary": "SERV cycles=22523 fetches=476 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slli",
+            "index": 27,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-slli.log",
+            "elapsed_s": 1.7152843000367284
+          },
+          {
+            "summary": "SERV cycles=40565 fetches=902 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slt",
+            "index": 28,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-slt.log",
+            "elapsed_s": 2.866911942954175
+          },
+          {
+            "summary": "SERV cycles=22243 fetches=468 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slti",
+            "index": 29,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-slti.log",
+            "elapsed_s": 1.6655524520901963
+          },
+          {
+            "summary": "SERV cycles=22853 fetches=478 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sltiu",
+            "index": 30,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sltiu.log",
+            "elapsed_s": 1.6653028189903125
+          },
+          {
+            "summary": "SERV cycles=41175 fetches=912 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sltu",
+            "index": 31,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sltu.log",
+            "elapsed_s": 2.8665304660098627
+          },
+          {
+            "summary": "SERV cycles=46465 fetches=1008 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sra",
+            "index": 32,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sra.log",
+            "elapsed_s": 3.517150816973299
+          },
+          {
+            "summary": "SERV cycles=24349 fetches=506 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srai",
+            "index": 33,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-srai.log",
+            "elapsed_s": 1.9159624840831384
+          },
+          {
+            "summary": "SERV cycles=46045 fetches=996 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srl",
+            "index": 34,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-srl.log",
+            "elapsed_s": 3.4171961919637397
+          },
+          {
+            "summary": "SERV cycles=23929 fetches=494 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srli",
+            "index": 35,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-srli.log",
+            "elapsed_s": 1.8153737731045112
+          },
+          {
+            "summary": "SERV cycles=45389 fetches=970 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-st_ld",
+            "index": 36,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-st_ld.log",
+            "elapsed_s": 3.8665874359430745
+          },
+          {
+            "summary": "SERV cycles=37033 fetches=898 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sub",
+            "index": 37,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sub.log",
+            "elapsed_s": 2.616630409960635
+          },
+          {
+            "summary": "SERV cycles=44901 fetches=1002 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sw",
+            "index": 38,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sw.log",
+            "elapsed_s": 3.8179794680327177
+          },
+          {
+            "summary": "SERV cycles=38493 fetches=958 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-xor",
+            "index": 39,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-xor.log",
+            "elapsed_s": 3.066859957994893
+          },
+          {
+            "summary": "SERV cycles=17519 fetches=408 failed=false partial=false",
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-xori",
+            "index": 40,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-xori.log",
+            "elapsed_s": 1.4151830580085516
+          },
+          {
+            "summary": "SERV cycles=10000000 fetches=173516 failed=false partial=true",
+            "cycles": 10000000,
+            "benchmark": true,
+            "allow_partial": true,
+            "mismatch_lines": 0,
+            "name": "coremark",
+            "index": 41,
+            "status": "partial",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_coremark.log",
+            "elapsed_s": 766.8571547360625
+          }
+        ],
+        "summary": "SERV cycles=10000000 fetches=173516 failed=false partial=true",
+        "mismatch_lines": 0,
+        "phase": "sim_run"
+      },
+      "gl_sim": {
+        "status": "failed",
+        "programs": [
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-add",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-addi",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-and",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-andi",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-auipc",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-beq",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-bge",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-bgeu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-blt",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-bltu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-bne",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-jal",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-jalr",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lb",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lbu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lh",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lhu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lui",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-lw",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-or",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-ori",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sb",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sh",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-simple",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sll",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-slli",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-slt",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-slti",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sltiu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sltu",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sra",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-srai",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-srl",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-srli",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-st_ld",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sub",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-sw",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-xor",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ui-xori",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "coremark",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 0.21377574698999524
+          }
+        ],
+        "summary": "0/40 programs passed",
+        "mismatch_lines": 0,
+        "phase": "gl_sim"
+      },
+      "comparison": {
+        "status": "failed",
+        "mismatches": [
+          {
+            "name": "rv32ui-add",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-addi",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-and",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-andi",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-auipc",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-beq",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bge",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bgeu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-blt",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bltu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bne",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-jal",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-jalr",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lb",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lbu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lh",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lhu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lui",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lw",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-or",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-ori",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sb",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sh",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-simple",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sll",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slli",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slt",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slti",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sltiu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sltu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sra",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srai",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srl",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srli",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-st_ld",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sub",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sw",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-xor",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-xori",
+            "reason": "status"
+          },
+          {
+            "name": "coremark",
+            "reason": "status"
+          }
+        ]
+      },
+      "status": "failed"
+    },
+    "soomrv": {
+      "name": "soomrv",
+      "synth": {
+        "xilinx": {
+          "status": "failed",
+          "tech": "xilinx",
+          "netlist": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/xilinx.v",
+          "cells": {
+            "LUT2": 13085,
+            "LUT4": 24834,
+            "LUT5": 23940,
+            "LUT6": 41616,
+            "LUT3": 15849,
+            "FDCE": 28864,
+            "FDRE": 3883,
+            "FDSE": 540,
+            "RAM32X4D_C": 197,
+            "LUT1": 22,
+            "RAMB18_TDP": 128,
+            "RAM64X4D_C": 110,
+            "RAM64X1S_C": 6,
+            "RAM64X1D_4x": 35,
+            "RAMB18_SDP": 30,
+            "RAM64X1D_C": 265,
+            "RAM64X1D_2x": 84
+          },
+          "cell_count": 153488,
+          "elapsed_s": 45.85665147192776,
+          "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+          "error": "error: DYNO_ABC_PATH is not set"
+        }
+      },
+      "sim": {
+        "status": "failed",
+        "programs": [
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-breakpoint",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-csr",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-illegal",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-lh-misaligned",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-lw-misaligned",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-ma_addr",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-ma_fetch",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-mcsr",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-sbreak",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-scall",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-sh-misaligned",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-shamt",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-sw-misaligned",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32mi-p-zicntr",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32si-p-csr",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32si-p-dirty",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32si-p-ma_fetch",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32si-p-sbreak",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32si-p-scall",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32si-p-wfi",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ua-p-amoadd_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ua-p-amoand_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ua-p-amomax_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ua-p-amomaxu_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ua-p-amomin_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ua-p-amominu_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ua-p-amoor_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ua-p-amoswap_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ua-p-amoxor_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32ua-p-lrsc",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "rv32uc-p-rvc",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "error: DYNO_ABC_PATH is not set",
+            "name": "virtual_mem",
+            "index": 0,
+            "status": "failed",
+            "returncode": 1,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log",
+            "elapsed_s": 45.85665147192776
+          }
+        ],
+        "summary": "0/32 programs passed",
+        "mismatch_lines": 0,
+        "phase": "sim_run"
+      },
+      "status": "failed"
+    }
+  }
+}
