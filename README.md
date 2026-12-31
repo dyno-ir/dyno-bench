@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `ad9dbb4` — abc pass fix at `2026-12-31T11:42:19Z`.
+Latest run: `4e85930` — NPN canonicalization at `2026-12-31T11:49:45Z`.
 
 ## Cell Count
 
