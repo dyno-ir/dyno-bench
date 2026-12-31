@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `c7530a8` — Fix unqualified IR type and opcode handling at `2026-12-31T14:42:01Z`.
+Latest run: `8d8ac06` — Bump dyno-sv-test at `2026-12-31T16:09:11Z`.
 
 ## Cell Count
 

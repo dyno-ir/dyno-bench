@@ -1,3 +1,6 @@
+using core
+using op
+using hw
 MODULE_DEF %SoC:module("SoC"), %b15:block {
   INPUT_REGISTER_DEF %r7:register(1, "clk", "mmio.clk", "mmio.sysCon.clk", "mmio.aclint.clk", "icache.clk", "genblk3_2_.dctableCnt.clk", "genblk3_1_.dctableCnt.clk", "genblk3_0_.dctableCnt.clk", "ictable.clk", "genblk3_2_.dctable.clk", "genblk3_1_.dctable.clk", "genblk3_0_.dctable.clk", "genblk1_3_.dcache.clk", "genblk1_2_.dcache.clk", "genblk1_1_.dcache.clk", "genblk1_0_.dcache.clk", "dcacheArb.clk", "core.clk", "core.trapHandler.clk", "core.rob.clk", "core.dataPrefetch.clk", "core.dataPrefetch.issuer.clk", "core.dataPrefetch.patternDetector.clk", "core.dataPrefetch.patternDetector.fifo.clk", "core.cacheLineManager.clk", "core.cacheLineManager.prefetchExec.clk", "core.lsu.clk", "core.lsu.loadResBuf_1_.clk", "core.lsu.loadResBuf_0_.clk", "core.lsu.bypassLSU.clk", "core.sqb.clk", "core.sq.clk", "core.lb.clk", "core.aguPortsGen_1_.agu.clk", "core.aguPortsGen_1_.agu.tmq.clk", "core.aguPortsGen_0_.agu.clk", "core.aguPortsGen_0_.agu.tmq.clk", "core.dtlb.clk", "core.pageWalker.clk", "core.tvalSelect.clk", "core.intPortsGen_2_.genblk4.mul.clk", "core.intPortsGen_2_.genblk1.ialu.clk", "core.intPortsGen_1_.genblk4.mul.clk", "core.intPortsGen_1_.genblk1.ialu.clk", "core.intPortsGen_0_.genblk7.csr.clk", "core.intPortsGen_0_.genblk2.div.clk", "core.intPortsGen_0_.genblk1.ialu.clk", "core.stDataLd.clk", "core.ld.clk", "core.rf.clk", "core.rfMux.clk", "core.genblk2_1_.iqStD.clk", "core.genblk2_0_.iqStD.clk", "core.genblk1_4_.iq.clk", "core.genblk1_3_.iq.clk", "core.genblk1_2_.iq.clk", "core.genblk1_1_.iq.clk", "core.genblk1_0_.iq.clk", "core.rn.clk", "core.rn.scheduler.clk", "core.rn.tb.clk", "core.rn.rt.clk", "core.idec.clk", "core.ifetch.clk", "core.ifetch.pcFile.clk", "core.ifetch.ifp.clk", "core.ifetch.ifp.outFIFO.clk", "core.ifetch.ifp.itlb.clk", "core.ifetch.ifp.instrAligner.clk", "core.ifetch.ifp.branchHandler.clk", "core.ifetch.bp.clk", "core.ifetch.bp.updFIFO.clk", "core.ifetch.bp.retStack.clk", "core.ifetch.bp.tagePredictor.clk", "core.ifetch.bp.tagePredictor.genblk1_5_.tage.clk", "core.ifetch.bp.tagePredictor.genblk1_5_.tage.counters.clk", "core.ifetch.bp.tagePredictor.genblk1_4_.tage.clk", "core.ifetch.bp.tagePredictor.genblk1_4_.tage.counters.clk", "core.ifetch.bp.tagePredictor.genblk1_3_.tage.clk", "core.ifetch.bp.tagePredictor.genblk1_3_.tage.counters.clk", "core.ifetch.bp.tagePredictor.genblk1_2_.tage.clk", "core.ifetch.bp.tagePredictor.genblk1_2_.tage.counters.clk", "core.ifetch.bp.tagePredictor.genblk1_1_.tage.clk", "core.ifetch.bp.tagePredictor.genblk1_1_.tage.counters.clk", "core.ifetch.bp.tagePredictor.basePredictor.clk", "core.ifetch.bp.btb.clk", "core.ifetch.bp.bpFile.clk", "core.bsel.clk", "memc.clk", "memc.awFIFO.clk", "memc.dcacheReadIF.clk", "memc.dcacheReadIF.fifo.clk", "memc.rFIFO.clk", "memc.dcacheWriteIF.clk", "memc.icacheWriteIF.clk", "memc.arFIFO.clk", type.base(logic))
   INPUT_REGISTER_DEF %r8:register(1, "rst", "mmio.rst", "mmio.sysCon.rst", "mmio.aclint.rst", "core.rst", "core.trapHandler.rst", "core.rob.rst", "core.dataPrefetch.rst", "core.dataPrefetch.issuer.rst", "core.dataPrefetch.patternDetector.rst", "core.dataPrefetch.patternDetector.fifo.rst", "core.cacheLineManager.rst", "core.cacheLineManager.prefetchExec.rst", "core.lsu.rst", "core.lsu.loadResBuf_1_.rst", "core.lsu.loadResBuf_0_.rst", "core.lsu.bypassLSU.rst", "core.sqb.rst", "core.sq.rst", "core.lb.rst", "core.aguPortsGen_1_.agu.rst", "core.aguPortsGen_1_.agu.tmq.rst", "core.aguPortsGen_0_.agu.rst", "core.aguPortsGen_0_.agu.tmq.rst", "core.dtlb.rst", "core.pageWalker.rst", "core.tvalSelect.rst", "core.intPortsGen_2_.genblk4.mul.rst", "core.intPortsGen_2_.genblk1.ialu.rst", "core.intPortsGen_1_.genblk4.mul.rst", "core.intPortsGen_1_.genblk1.ialu.rst", "core.intPortsGen_0_.genblk7.csr.rst", "core.intPortsGen_0_.genblk2.div.rst", "core.intPortsGen_0_.genblk1.ialu.rst", "core.stDataLd.rst", "core.ld.rst", "core.genblk2_1_.iqStD.rst", "core.genblk2_0_.iqStD.rst", "core.genblk1_4_.iq.rst", "core.genblk1_3_.iq.rst", "core.genblk1_2_.iq.rst", "core.genblk1_1_.iq.rst", "core.genblk1_0_.iq.rst", "core.rn.rst", "core.rn.scheduler.rst", "core.rn.tb.rst", "core.rn.rt.rst", "core.idec.rst", "core.ifetch.rst", "core.ifetch.ifp.rst", "core.ifetch.ifp.itlb.rst", "core.ifetch.ifp.instrAligner.rst", "core.ifetch.ifp.branchHandler.rst", "core.ifetch.bp.rst", "core.ifetch.bp.updFIFO.rst", "core.ifetch.bp.retStack.rst", "core.ifetch.bp.tagePredictor.rst", "core.ifetch.bp.tagePredictor.genblk1_5_.tage.rst", "core.ifetch.bp.tagePredictor.genblk1_5_.tage.counters.rst", "core.ifetch.bp.tagePredictor.genblk1_4_.tage.rst", "core.ifetch.bp.tagePredictor.genblk1_4_.tage.counters.rst", "core.ifetch.bp.tagePredictor.genblk1_3_.tage.rst", "core.ifetch.bp.tagePredictor.genblk1_3_.tage.counters.rst", "core.ifetch.bp.tagePredictor.genblk1_2_.tage.rst", "core.ifetch.bp.tagePredictor.genblk1_2_.tage.counters.rst", "core.ifetch.bp.tagePredictor.genblk1_1_.tage.rst", "core.ifetch.bp.tagePredictor.genblk1_1_.tage.counters.rst", "core.ifetch.bp.tagePredictor.basePredictor.rst", "core.ifetch.bp.btb.rst", "core.bsel.rst", "memc.rst", "memc.awFIFO.rst", "memc.dcacheReadIF.rst", "memc.dcacheReadIF.fifo.rst", "memc.rFIFO.rst", "memc.dcacheWriteIF.rst", "memc.icacheWriteIF.rst", "memc.arFIFO.rst", type.base(logic))
@@ -5,39 +8,39 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
   INPUT_REGISTER_DEF %r10:register(1, "IN_irq", "core.IN_irq", "core.intPortsGen_0_.genblk7.csr.IN_irq", type.base(logic))
   OUTPUT_REGISTER_DEF %r11:register(1, "OUT_powerOff", "mmio.OUT_powerOff", "mmio.sysCon.OUT_powerOff", type.base(reg))
   OUTPUT_REGISTER_DEF %r12:register(1, "OUT_reboot", "mmio.OUT_reboot", "mmio.sysCon.OUT_reboot", type.base(reg))
-  OUTPUT_REGISTER_DEF %r13:register(2, "s_axi_awid", "memc.s_axi_awid", array(logic[#32'd2]))
-  OUTPUT_REGISTER_DEF %r14:register(32, "s_axi_awaddr", "memc.s_axi_awaddr", array(logic[#32'd32]))
-  OUTPUT_REGISTER_DEF %r15:register(8, "s_axi_awlen", "memc.s_axi_awlen", array(logic[#32'd8]))
-  OUTPUT_REGISTER_DEF %r16:register(3, "s_axi_awsize", "memc.s_axi_awsize", array(logic[#32'd3]))
-  OUTPUT_REGISTER_DEF %r17:register(2, "s_axi_awburst", "memc.s_axi_awburst", array(logic[#32'd2]))
-  OUTPUT_REGISTER_DEF %r18:register(1, "s_axi_awlock", "memc.s_axi_awlock", array(logic[#32'd1]))
-  OUTPUT_REGISTER_DEF %r19:register(4, "s_axi_awcache", "memc.s_axi_awcache", array(logic[#32'd4]))
+  OUTPUT_REGISTER_DEF %r13:register(2, "s_axi_awid", "memc.s_axi_awid", type.array(logic[#32'd2]))
+  OUTPUT_REGISTER_DEF %r14:register(32, "s_axi_awaddr", "memc.s_axi_awaddr", type.array(logic[#32'd32]))
+  OUTPUT_REGISTER_DEF %r15:register(8, "s_axi_awlen", "memc.s_axi_awlen", type.array(logic[#32'd8]))
+  OUTPUT_REGISTER_DEF %r16:register(3, "s_axi_awsize", "memc.s_axi_awsize", type.array(logic[#32'd3]))
+  OUTPUT_REGISTER_DEF %r17:register(2, "s_axi_awburst", "memc.s_axi_awburst", type.array(logic[#32'd2]))
+  OUTPUT_REGISTER_DEF %r18:register(1, "s_axi_awlock", "memc.s_axi_awlock", type.array(logic[#32'd1]))
+  OUTPUT_REGISTER_DEF %r19:register(4, "s_axi_awcache", "memc.s_axi_awcache", type.array(logic[#32'd4]))
   OUTPUT_REGISTER_DEF %r20:register(1, "s_axi_awvalid", "memc.s_axi_awvalid", "memc.awFIFO_outValid", "memc.awFIFO.OUT_valid", type.base(logic))
   INPUT_REGISTER_DEF %r21:register(1, "s_axi_awready", "memc.s_axi_awready", "memc.awFIFO.IN_ready", type.base(logic))
-  OUTPUT_REGISTER_DEF %r22:register(128, "s_axi_wdata", "memc.s_axi_wdata", array(logic[#32'd128]))
-  OUTPUT_REGISTER_DEF %r23:register(16, "s_axi_wstrb", "memc.s_axi_wstrb", array(logic[#32'd16]))
+  OUTPUT_REGISTER_DEF %r22:register(128, "s_axi_wdata", "memc.s_axi_wdata", type.array(logic[#32'd128]))
+  OUTPUT_REGISTER_DEF %r23:register(16, "s_axi_wstrb", "memc.s_axi_wstrb", type.array(logic[#32'd16]))
   OUTPUT_REGISTER_DEF %r24:register(1, "s_axi_wlast", "memc.s_axi_wlast", type.base(logic))
   OUTPUT_REGISTER_DEF %r25:register(1, "s_axi_wvalid", "memc.s_axi_wvalid", type.base(logic))
   INPUT_REGISTER_DEF %r26:register(1, "s_axi_wready", "memc.s_axi_wready", "memc.DCR_dataReady", "memc.dcacheReadIF.IN_ready", "memc.dcacheReadIF.fifo.IN_ready", type.base(logic))
   OUTPUT_REGISTER_DEF %r27:register(1, "s_axi_bready", "memc.s_axi_bready", type.base(logic))
-  INPUT_REGISTER_DEF %r28:register(2, "s_axi_bid", "memc.s_axi_bid", array(logic[#32'd2]))
+  INPUT_REGISTER_DEF %r28:register(2, "s_axi_bid", "memc.s_axi_bid", type.array(logic[#32'd2]))
   INPUT_REGISTER_DEF %r29:register(1, "s_axi_bvalid", "memc.s_axi_bvalid", type.base(logic))
-  OUTPUT_REGISTER_DEF %r30:register(2, "s_axi_arid", "memc.s_axi_arid", array(logic[#32'd2]))
-  OUTPUT_REGISTER_DEF %r31:register(32, "s_axi_araddr", "memc.s_axi_araddr", array(logic[#32'd32]))
-  OUTPUT_REGISTER_DEF %r32:register(8, "s_axi_arlen", "memc.s_axi_arlen", array(logic[#32'd8]))
-  OUTPUT_REGISTER_DEF %r33:register(3, "s_axi_arsize", "memc.s_axi_arsize", array(logic[#32'd3]))
-  OUTPUT_REGISTER_DEF %r34:register(2, "s_axi_arburst", "memc.s_axi_arburst", array(logic[#32'd2]))
-  OUTPUT_REGISTER_DEF %r35:register(1, "s_axi_arlock", "memc.s_axi_arlock", array(logic[#32'd1]))
-  OUTPUT_REGISTER_DEF %r36:register(4, "s_axi_arcache", "memc.s_axi_arcache", array(logic[#32'd4]))
+  OUTPUT_REGISTER_DEF %r30:register(2, "s_axi_arid", "memc.s_axi_arid", type.array(logic[#32'd2]))
+  OUTPUT_REGISTER_DEF %r31:register(32, "s_axi_araddr", "memc.s_axi_araddr", type.array(logic[#32'd32]))
+  OUTPUT_REGISTER_DEF %r32:register(8, "s_axi_arlen", "memc.s_axi_arlen", type.array(logic[#32'd8]))
+  OUTPUT_REGISTER_DEF %r33:register(3, "s_axi_arsize", "memc.s_axi_arsize", type.array(logic[#32'd3]))
+  OUTPUT_REGISTER_DEF %r34:register(2, "s_axi_arburst", "memc.s_axi_arburst", type.array(logic[#32'd2]))
+  OUTPUT_REGISTER_DEF %r35:register(1, "s_axi_arlock", "memc.s_axi_arlock", type.array(logic[#32'd1]))
+  OUTPUT_REGISTER_DEF %r36:register(4, "s_axi_arcache", "memc.s_axi_arcache", type.array(logic[#32'd4]))
   OUTPUT_REGISTER_DEF %r37:register(1, "s_axi_arvalid", "memc.s_axi_arvalid", "memc.arFIFO_outValid", "memc.arFIFO.OUT_valid", "memc.arFIFO.outValidReg", type.base(logic))
   INPUT_REGISTER_DEF %r38:register(1, "s_axi_arready", "memc.s_axi_arready", "memc.arFIFO.IN_ready", type.base(logic))
   OUTPUT_REGISTER_DEF %r39:register(1, "s_axi_rready", "memc.s_axi_rready", "memc.rFIFO.OUT_ready", type.base(logic))
-  INPUT_REGISTER_DEF %r40:register(2, "s_axi_rid", "memc.s_axi_rid", array(logic[#32'd2]))
-  INPUT_REGISTER_DEF %r41:register(128, "s_axi_rdata", "memc.s_axi_rdata", array(logic[#32'd128]))
+  INPUT_REGISTER_DEF %r40:register(2, "s_axi_rid", "memc.s_axi_rid", type.array(logic[#32'd2]))
+  INPUT_REGISTER_DEF %r41:register(128, "s_axi_rdata", "memc.s_axi_rdata", type.array(logic[#32'd128]))
   INPUT_REGISTER_DEF %r42:register(1, "s_axi_rlast", "memc.s_axi_rlast", type.base(logic))
   INPUT_REGISTER_DEF %r43:register(1, "s_axi_rvalid", "memc.s_axi_rvalid", "memc.rFIFO.IN_valid", type.base(logic))
   OUTPUT_REGISTER_DEF %r44:register(40, "OUT_dbg", "core.OUT_dbg",
-    struct(
+    type.struct(
       "stallPC": logic[#32'd32],
       "sqNStall": logic,
       "stSqNStall": logic,
@@ -49,135 +52,135 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "stNack": logic
     ))
   OUTPUT_REGISTER_DEF %r45:register(16, "OUT_dbgMemC", "memc.OUT_dbg",
-    struct(
+    type.struct(
       "transfValid": logic[#32'd4],
       "transfReadDone": logic[#32'd4],
       "transfWriteDone": logic[#32'd4],
       "transfIsMMIO": logic[#32'd4]
     ))
-  REGISTER_DEF %r1196:register(64, "mmio.OUT_csrIf.mtime", "mmio.aclint.OUT_mtime", "mmio.aclint.mtime", "core.IF_csr_mmio.mtime", "core.intPortsGen_0_.genblk7.csr.IF_mmio.mtime", "IF_csr_mmio.IF_csr_mmio.mtime", array(logic[#32'd64]))
-  REGISTER_DEF %r1197:register(64, "mmio.OUT_csrIf.mtimecmp", "mmio.aclint.OUT_mtimecmp", "mmio.aclint.mtimecmp", "core.IF_csr_mmio.mtimecmp", "core.intPortsGen_0_.genblk7.csr.IF_mmio.mtimecmp", "IF_csr_mmio.IF_csr_mmio.mtimecmp", array(logic[#32'd64]))
-  REGISTER_DEF %r1208:register(84, "ictable.OUT_data", "core.IF_ict.rdata", "core.ifetch.IF_ict.rdata", "core.ifetch.ifp.IF_ict.rdata", "IF_ict.IF_ict.rdata", array(logic[#32'd84]))
-  REGISTER_DEF %r1223:register(512, "genblk1_0_.dcache.OUT_data", array(reg[#32'h00000200]))
-  REGISTER_DEF %r1232:register(512, "genblk1_1_.dcache.OUT_data", array(reg[#32'h00000200]))
-  REGISTER_DEF %r1241:register(512, "genblk1_2_.dcache.OUT_data", array(reg[#32'h00000200]))
-  REGISTER_DEF %r1250:register(512, "genblk1_3_.dcache.OUT_data", array(reg[#32'h00000200]))
-  REGISTER_DEF %r1254:register(40, "CORE_raddr", array(logic[#32'd10][#32'd2][#32'd2]))
-  REGISTER_DEF %r1255:register(24, "MEMC_raddr", array(logic[#32'd12][#32'd2]))
-  REGISTER_DEF %r1267:register(84, "genblk3_0_.dctable.OUT_data", array(logic[#32'd84]))
-  REGISTER_DEF %r1272:register(2, "genblk3_0_.dctableCnt.OUT_data", array(logic[#32'd2]))
-  REGISTER_DEF %r1279:register(84, "genblk3_1_.dctable.OUT_data", array(logic[#32'd84]))
-  REGISTER_DEF %r1284:register(2, "genblk3_1_.dctableCnt.OUT_data", array(logic[#32'd2]))
-  REGISTER_DEF %r1291:register(84, "genblk3_2_.dctable.OUT_data", array(logic[#32'd84]))
-  REGISTER_DEF %r1296:register(2, "genblk3_2_.dctableCnt.OUT_data", array(logic[#32'd2]))
-  REGISTER_DEF %r4773:register(32, "mmio.aclintData", "mmio.aclint.OUT_rdata", array(reg[#32'd32]))
+  REGISTER_DEF %r1196:register(64, "mmio.OUT_csrIf.mtime", "mmio.aclint.OUT_mtime", "mmio.aclint.mtime", "core.IF_csr_mmio.mtime", "core.intPortsGen_0_.genblk7.csr.IF_mmio.mtime", "IF_csr_mmio.IF_csr_mmio.mtime", type.array(logic[#32'd64]))
+  REGISTER_DEF %r1197:register(64, "mmio.OUT_csrIf.mtimecmp", "mmio.aclint.OUT_mtimecmp", "mmio.aclint.mtimecmp", "core.IF_csr_mmio.mtimecmp", "core.intPortsGen_0_.genblk7.csr.IF_mmio.mtimecmp", "IF_csr_mmio.IF_csr_mmio.mtimecmp", type.array(logic[#32'd64]))
+  REGISTER_DEF %r1208:register(84, "ictable.OUT_data", "core.IF_ict.rdata", "core.ifetch.IF_ict.rdata", "core.ifetch.ifp.IF_ict.rdata", "IF_ict.IF_ict.rdata", type.array(logic[#32'd84]))
+  REGISTER_DEF %r1223:register(512, "genblk1_0_.dcache.OUT_data", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r1232:register(512, "genblk1_1_.dcache.OUT_data", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r1241:register(512, "genblk1_2_.dcache.OUT_data", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r1250:register(512, "genblk1_3_.dcache.OUT_data", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r1254:register(40, "CORE_raddr", type.array(logic[#32'd10][#32'd2][#32'd2]))
+  REGISTER_DEF %r1255:register(24, "MEMC_raddr", type.array(logic[#32'd12][#32'd2]))
+  REGISTER_DEF %r1267:register(84, "genblk3_0_.dctable.OUT_data", type.array(logic[#32'd84]))
+  REGISTER_DEF %r1272:register(2, "genblk3_0_.dctableCnt.OUT_data", type.array(logic[#32'd2]))
+  REGISTER_DEF %r1279:register(84, "genblk3_1_.dctable.OUT_data", type.array(logic[#32'd84]))
+  REGISTER_DEF %r1284:register(2, "genblk3_1_.dctableCnt.OUT_data", type.array(logic[#32'd2]))
+  REGISTER_DEF %r1291:register(84, "genblk3_2_.dctable.OUT_data", type.array(logic[#32'd84]))
+  REGISTER_DEF %r1296:register(2, "genblk3_2_.dctableCnt.OUT_data", type.array(logic[#32'd2]))
+  REGISTER_DEF %r4773:register(32, "mmio.aclintData", "mmio.aclint.OUT_rdata", type.array(reg[#32'd32]))
   REGISTER_DEF %r4764:register(1, "mmio.aclintRValid", "mmio.aclint.OUT_rvalid", type.base(reg))
-  REGISTER_DEF %r4501:register(131072, "icache.mem", array(reg[#32'h00000200][#32'h00000100]))
+  REGISTER_DEF %r4501:register(131072, "icache.mem", type.array(reg[#32'h00000200][#32'h00000100]))
   REGISTER_DEF %r4489:register(1, #1'd1, "icache.ce_reg", type.base(reg))
   REGISTER_DEF %r4488:register(1, #1'd1, "icache.ce1_reg", type.base(reg))
-  REGISTER_DEF %r4461:register(8, "icache.addr_reg", array(reg[#32'd8]))
-  REGISTER_DEF %r4432:register(8, "icache.addr1_reg", array(reg[#32'd8]))
-  REGISTER_DEF %r5051:register(512, "icache.data_reg", array(reg[#32'h00000200]))
-  REGISTER_DEF %r5053:register(512, "icache.data_reg_p1", array(reg[#32'h00000200]))
-  REGISTER_DEF %r5054:register(4, "icache.wm_reg", array(reg[#32'd4]))
-  REGISTER_DEF %r4098:register(512, "icache.odata1_reg", array(reg[#32'h00000200]))
-  REGISTER_DEF %r4101:register(4, "icache.wfwd_reg", array(reg[#32'd4]))
-  REGISTER_DEF %r4291:register(128, "genblk3_2_.dctableCnt.mem", array(reg[#32'd2][#32'd64]))
+  REGISTER_DEF %r4461:register(8, "icache.addr_reg", type.array(reg[#32'd8]))
+  REGISTER_DEF %r4432:register(8, "icache.addr1_reg", type.array(reg[#32'd8]))
+  REGISTER_DEF %r5051:register(512, "icache.data_reg", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r5053:register(512, "icache.data_reg_p1", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r5054:register(4, "icache.wm_reg", type.array(reg[#32'd4]))
+  REGISTER_DEF %r4098:register(512, "icache.odata1_reg", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r4101:register(4, "icache.wfwd_reg", type.array(reg[#32'd4]))
+  REGISTER_DEF %r4291:register(128, "genblk3_2_.dctableCnt.mem", type.array(reg[#32'd2][#32'd64]))
   REGISTER_DEF %r4290:register(1, #1'd1, "genblk3_2_.dctableCnt.ce_reg", type.base(reg))
   REGISTER_DEF %r4289:register(1, "genblk3_2_.dctableCnt.we_reg", type.base(reg))
-  REGISTER_DEF %r4284:register(6, "genblk3_2_.dctableCnt.addr_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r4265:register(2, "genblk3_2_.dctableCnt.data_reg", array(reg[#32'd2]))
-  REGISTER_DEF %r4218:register(128, "genblk3_1_.dctableCnt.mem", array(reg[#32'd2][#32'd64]))
+  REGISTER_DEF %r4284:register(6, "genblk3_2_.dctableCnt.addr_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r4265:register(2, "genblk3_2_.dctableCnt.data_reg", type.array(reg[#32'd2]))
+  REGISTER_DEF %r4218:register(128, "genblk3_1_.dctableCnt.mem", type.array(reg[#32'd2][#32'd64]))
   REGISTER_DEF %r4219:register(1, #1'd1, "genblk3_1_.dctableCnt.ce_reg", type.base(reg))
   REGISTER_DEF %r4186:register(1, "genblk3_1_.dctableCnt.we_reg", type.base(reg))
-  REGISTER_DEF %r4185:register(6, "genblk3_1_.dctableCnt.addr_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r4178:register(2, "genblk3_1_.dctableCnt.data_reg", array(reg[#32'd2]))
-  REGISTER_DEF %r5042:register(128, "genblk3_0_.dctableCnt.mem", array(reg[#32'd2][#32'd64]))
+  REGISTER_DEF %r4185:register(6, "genblk3_1_.dctableCnt.addr_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r4178:register(2, "genblk3_1_.dctableCnt.data_reg", type.array(reg[#32'd2]))
+  REGISTER_DEF %r5042:register(128, "genblk3_0_.dctableCnt.mem", type.array(reg[#32'd2][#32'd64]))
   REGISTER_DEF %r4145:register(1, #1'd1, "genblk3_0_.dctableCnt.ce_reg", type.base(reg))
   REGISTER_DEF %r4144:register(1, "genblk3_0_.dctableCnt.we_reg", type.base(reg))
-  REGISTER_DEF %r5045:register(6, "genblk3_0_.dctableCnt.addr_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r4100:register(2, "genblk3_0_.dctableCnt.data_reg", array(reg[#32'd2]))
-  REGISTER_DEF %r5039:register(5376, "ictable.mem", array(reg[#32'd84][#32'd64]))
+  REGISTER_DEF %r5045:register(6, "genblk3_0_.dctableCnt.addr_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r4100:register(2, "genblk3_0_.dctableCnt.data_reg", type.array(reg[#32'd2]))
+  REGISTER_DEF %r5039:register(5376, "ictable.mem", type.array(reg[#32'd84][#32'd64]))
   REGISTER_DEF %r4009:register(1, #1'd1, "ictable.ce_reg", type.base(reg))
   REGISTER_DEF %r5020:register(1, "ictable.we_reg", type.base(reg))
-  REGISTER_DEF %r5018:register(6, "ictable.addr_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r5016:register(84, "ictable.data_reg", array(reg[#32'd84]))
-  REGISTER_DEF %r5017:register(4, "ictable.wm_reg", array(reg[#32'd4]))
-  REGISTER_DEF %r3732:register(5376, "genblk3_2_.dctable.mem", array(reg[#32'd84][#32'd64]))
+  REGISTER_DEF %r5018:register(6, "ictable.addr_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r5016:register(84, "ictable.data_reg", type.array(reg[#32'd84]))
+  REGISTER_DEF %r5017:register(4, "ictable.wm_reg", type.array(reg[#32'd4]))
+  REGISTER_DEF %r3732:register(5376, "genblk3_2_.dctable.mem", type.array(reg[#32'd84][#32'd64]))
   REGISTER_DEF %r3733:register(1, #1'd1, "genblk3_2_.dctable.ce_reg", type.base(reg))
   REGISTER_DEF %r5033:register(1, "genblk3_2_.dctable.we_reg", type.base(reg))
-  REGISTER_DEF %r5031:register(6, "genblk3_2_.dctable.addr_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r5032:register(84, "genblk3_2_.dctable.data_reg", array(reg[#32'd84]))
-  REGISTER_DEF %r5030:register(4, "genblk3_2_.dctable.wm_reg", array(reg[#32'd4]))
-  REGISTER_DEF %r5029:register(5376, "genblk3_1_.dctable.mem", array(reg[#32'd84][#32'd64]))
+  REGISTER_DEF %r5031:register(6, "genblk3_2_.dctable.addr_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r5032:register(84, "genblk3_2_.dctable.data_reg", type.array(reg[#32'd84]))
+  REGISTER_DEF %r5030:register(4, "genblk3_2_.dctable.wm_reg", type.array(reg[#32'd4]))
+  REGISTER_DEF %r5029:register(5376, "genblk3_1_.dctable.mem", type.array(reg[#32'd84][#32'd64]))
   REGISTER_DEF %r5027:register(1, #1'd1, "genblk3_1_.dctable.ce_reg", type.base(reg))
   REGISTER_DEF %r5025:register(1, "genblk3_1_.dctable.we_reg", type.base(reg))
-  REGISTER_DEF %r5026:register(6, "genblk3_1_.dctable.addr_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r5024:register(84, "genblk3_1_.dctable.data_reg", array(reg[#32'd84]))
-  REGISTER_DEF %r5022:register(4, "genblk3_1_.dctable.wm_reg", array(reg[#32'd4]))
-  REGISTER_DEF %r3980:register(5376, "genblk3_0_.dctable.mem", array(reg[#32'd84][#32'd64]))
+  REGISTER_DEF %r5026:register(6, "genblk3_1_.dctable.addr_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r5024:register(84, "genblk3_1_.dctable.data_reg", type.array(reg[#32'd84]))
+  REGISTER_DEF %r5022:register(4, "genblk3_1_.dctable.wm_reg", type.array(reg[#32'd4]))
+  REGISTER_DEF %r3980:register(5376, "genblk3_0_.dctable.mem", type.array(reg[#32'd84][#32'd64]))
   REGISTER_DEF %r3979:register(1, #1'd1, "genblk3_0_.dctable.ce_reg", type.base(reg))
   REGISTER_DEF %r5035:register(1, "genblk3_0_.dctable.we_reg", type.base(reg))
-  REGISTER_DEF %r3965:register(6, "genblk3_0_.dctable.addr_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r3966:register(84, "genblk3_0_.dctable.data_reg", array(reg[#32'd84]))
-  REGISTER_DEF %r3967:register(4, "genblk3_0_.dctable.wm_reg", array(reg[#32'd4]))
-  REGISTER_DEF %r3913:register(32768, "genblk1_3_.dcache.mem", array(reg[#32'h00000200][#32'd64]))
+  REGISTER_DEF %r3965:register(6, "genblk3_0_.dctable.addr_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r3966:register(84, "genblk3_0_.dctable.data_reg", type.array(reg[#32'd84]))
+  REGISTER_DEF %r3967:register(4, "genblk3_0_.dctable.wm_reg", type.array(reg[#32'd4]))
+  REGISTER_DEF %r3913:register(32768, "genblk1_3_.dcache.mem", type.array(reg[#32'h00000200][#32'd64]))
   REGISTER_DEF %r3943:register(1, #1'd1, "genblk1_3_.dcache.ce_reg", type.base(reg))
   REGISTER_DEF %r3944:register(1, #1'd1, "genblk1_3_.dcache.ce1_reg", type.base(reg))
   REGISTER_DEF %r3900:register(1, "genblk1_3_.dcache.we_reg", type.base(reg))
-  REGISTER_DEF %r3895:register(6, "genblk1_3_.dcache.addr_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r3894:register(6, "genblk1_3_.dcache.addr1_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r3892:register(512, "genblk1_3_.dcache.data_reg", array(reg[#32'h00000200]))
-  REGISTER_DEF %r3759:register(512, "genblk1_3_.dcache.data_reg_p1", array(reg[#32'h00000200]))
-  REGISTER_DEF %r4998:register(64, "genblk1_3_.dcache.wm_reg", array(reg[#32'd64]))
-  REGISTER_DEF %r4996:register(512, "genblk1_3_.dcache.odata1_reg", array(reg[#32'h00000200]))
-  REGISTER_DEF %r4994:register(64, "genblk1_3_.dcache.wfwd_reg", array(reg[#32'd64]))
-  REGISTER_DEF %r3717:register(32768, "genblk1_2_.dcache.mem", array(reg[#32'h00000200][#32'd64]))
+  REGISTER_DEF %r3895:register(6, "genblk1_3_.dcache.addr_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r3894:register(6, "genblk1_3_.dcache.addr1_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r3892:register(512, "genblk1_3_.dcache.data_reg", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r3759:register(512, "genblk1_3_.dcache.data_reg_p1", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r4998:register(64, "genblk1_3_.dcache.wm_reg", type.array(reg[#32'd64]))
+  REGISTER_DEF %r4996:register(512, "genblk1_3_.dcache.odata1_reg", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r4994:register(64, "genblk1_3_.dcache.wfwd_reg", type.array(reg[#32'd64]))
+  REGISTER_DEF %r3717:register(32768, "genblk1_2_.dcache.mem", type.array(reg[#32'h00000200][#32'd64]))
   REGISTER_DEF %r3755:register(1, #1'd1, "genblk1_2_.dcache.ce_reg", type.base(reg))
   REGISTER_DEF %r5011:register(1, #1'd1, "genblk1_2_.dcache.ce1_reg", type.base(reg))
   REGISTER_DEF %r5009:register(1, "genblk1_2_.dcache.we_reg", type.base(reg))
-  REGISTER_DEF %r5010:register(6, "genblk1_2_.dcache.addr_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r5008:register(6, "genblk1_2_.dcache.addr1_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r5006:register(512, "genblk1_2_.dcache.data_reg", array(reg[#32'h00000200]))
-  REGISTER_DEF %r5007:register(512, "genblk1_2_.dcache.data_reg_p1", array(reg[#32'h00000200]))
-  REGISTER_DEF %r5005:register(64, "genblk1_2_.dcache.wm_reg", array(reg[#32'd64]))
-  REGISTER_DEF %r5003:register(512, "genblk1_2_.dcache.odata1_reg", array(reg[#32'h00000200]))
-  REGISTER_DEF %r5004:register(64, "genblk1_2_.dcache.wfwd_reg", array(reg[#32'd64]))
-  REGISTER_DEF %r3739:register(32768, "genblk1_1_.dcache.mem", array(reg[#32'h00000200][#32'd64]))
+  REGISTER_DEF %r5010:register(6, "genblk1_2_.dcache.addr_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r5008:register(6, "genblk1_2_.dcache.addr1_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r5006:register(512, "genblk1_2_.dcache.data_reg", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r5007:register(512, "genblk1_2_.dcache.data_reg_p1", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r5005:register(64, "genblk1_2_.dcache.wm_reg", type.array(reg[#32'd64]))
+  REGISTER_DEF %r5003:register(512, "genblk1_2_.dcache.odata1_reg", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r5004:register(64, "genblk1_2_.dcache.wfwd_reg", type.array(reg[#32'd64]))
+  REGISTER_DEF %r3739:register(32768, "genblk1_1_.dcache.mem", type.array(reg[#32'h00000200][#32'd64]))
   REGISTER_DEF %r3738:register(1, #1'd1, "genblk1_1_.dcache.ce_reg", type.base(reg))
   REGISTER_DEF %r5013:register(1, #1'd1, "genblk1_1_.dcache.ce1_reg", type.base(reg))
   REGISTER_DEF %r4982:register(1, "genblk1_1_.dcache.we_reg", type.base(reg))
-  REGISTER_DEF %r4985:register(6, "genblk1_1_.dcache.addr_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r3729:register(6, "genblk1_1_.dcache.addr1_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r4989:register(512, "genblk1_1_.dcache.data_reg", array(reg[#32'h00000200]))
-  REGISTER_DEF %r4992:register(512, "genblk1_1_.dcache.data_reg_p1", array(reg[#32'h00000200]))
-  REGISTER_DEF %r3723:register(64, "genblk1_1_.dcache.wm_reg", array(reg[#32'd64]))
-  REGISTER_DEF %r3667:register(512, "genblk1_1_.dcache.odata1_reg", array(reg[#32'h00000200]))
-  REGISTER_DEF %r3618:register(64, "genblk1_1_.dcache.wfwd_reg", array(reg[#32'd64]))
-  REGISTER_DEF %r4957:register(32768, "genblk1_0_.dcache.mem", array(reg[#32'h00000200][#32'd64]))
+  REGISTER_DEF %r4985:register(6, "genblk1_1_.dcache.addr_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r3729:register(6, "genblk1_1_.dcache.addr1_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r4989:register(512, "genblk1_1_.dcache.data_reg", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r4992:register(512, "genblk1_1_.dcache.data_reg_p1", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r3723:register(64, "genblk1_1_.dcache.wm_reg", type.array(reg[#32'd64]))
+  REGISTER_DEF %r3667:register(512, "genblk1_1_.dcache.odata1_reg", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r3618:register(64, "genblk1_1_.dcache.wfwd_reg", type.array(reg[#32'd64]))
+  REGISTER_DEF %r4957:register(32768, "genblk1_0_.dcache.mem", type.array(reg[#32'h00000200][#32'd64]))
   REGISTER_DEF %r4955:register(1, #1'd1, "genblk1_0_.dcache.ce_reg", type.base(reg))
   REGISTER_DEF %r4956:register(1, #1'd1, "genblk1_0_.dcache.ce1_reg", type.base(reg))
   REGISTER_DEF %r4954:register(1, "genblk1_0_.dcache.we_reg", type.base(reg))
-  REGISTER_DEF %r3462:register(6, "genblk1_0_.dcache.addr_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r3463:register(6, "genblk1_0_.dcache.addr1_reg", array(reg[#32'd6]))
-  REGISTER_DEF %r4978:register(512, "genblk1_0_.dcache.data_reg", array(reg[#32'h00000200]))
-  REGISTER_DEF %r4976:register(512, "genblk1_0_.dcache.data_reg_p1", array(reg[#32'h00000200]))
-  REGISTER_DEF %r4977:register(64, "genblk1_0_.dcache.wm_reg", array(reg[#32'd64]))
-  REGISTER_DEF %r4975:register(512, "genblk1_0_.dcache.odata1_reg", array(reg[#32'h00000200]))
-  REGISTER_DEF %r4973:register(64, "genblk1_0_.dcache.wfwd_reg", array(reg[#32'd64]))
-  REGISTER_DEF %r4899:register(18, "dcacheArb.readIdxs", array(%0:struct(
+  REGISTER_DEF %r3462:register(6, "genblk1_0_.dcache.addr_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r3463:register(6, "genblk1_0_.dcache.addr1_reg", type.array(reg[#32'd6]))
+  REGISTER_DEF %r4978:register(512, "genblk1_0_.dcache.data_reg", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r4976:register(512, "genblk1_0_.dcache.data_reg_p1", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r4977:register(64, "genblk1_0_.dcache.wm_reg", type.array(reg[#32'd64]))
+  REGISTER_DEF %r4975:register(512, "genblk1_0_.dcache.odata1_reg", type.array(reg[#32'h00000200]))
+  REGISTER_DEF %r4973:register(64, "genblk1_0_.dcache.wfwd_reg", type.array(reg[#32'd64]))
+  REGISTER_DEF %r4899:register(18, "dcacheArb.readIdxs", type.array(%0:type.struct(
     "bank": logic[#32'd2],
     "port": logic[#32'd1]
   )[#32'd3][#32'd2]))
   REGISTER_DEF %r5057:register(225, "core.PC_MC_if", "core.ifetch.OUT_memc", "core.ifetch.ifp.OUT_memc",
-    struct(
+    type.struct(
       "mask": logic[#32'd16],
       "data": logic[#32'd128],
       "cacheAddr": logic[#32'd12],
       "readAddr": logic[#32'd32],
       "writeAddr": logic[#32'd32],
       "cacheID": logic[#32'd1],
-      "cmd": %1:enum(logic[#32'd4],
+      "cmd": %1:type.enum(logic[#32'd4],
         "MEMC_NONE": #4'd0,
         "MEMC_REPLACE": #4'd1,
         "MEMC_CP_CACHE_TO_EXT": #4'd2,
@@ -191,7 +194,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       )
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:23:22-30"]
   REGISTER_DEF %r5058:register(225, "core.LSU_MC_if", "core.cacheLineManager.OUT_memc", "core.lsu.LSU_memc", "core.lb.IN_LSU_memc",
-    struct(
+    type.struct(
       "mask": logic[#32'd16],
       "data": logic[#32'd128],
       "cacheAddr": logic[#32'd12],
@@ -201,7 +204,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "cmd": %1
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:24:22-31"]
   REGISTER_DEF %r5059:register(225, "core.BLSU_MC_if", "core.lsu.OUT_BLSU_memc", "core.lsu.BLSU_memc", "core.lsu.bypassLSU.OUT_memc",
-    struct(
+    type.struct(
       "mask": logic[#32'd16],
       "data": logic[#32'd128],
       "cacheAddr": logic[#32'd12],
@@ -210,10 +213,10 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "cacheID": logic[#32'd1],
       "cmd": %1
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:25:22-32"]
-  REGISTER_DEF %r5060:register(32, "core.TH_stallPC", "core.trapHandler.OUT_dbgStallPC", array(reg[#32'd32]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:27:26-36"]
+  REGISTER_DEF %r5060:register(32, "core.TH_stallPC", "core.trapHandler.OUT_dbgStallPC", type.array(reg[#32'd32]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:27:26-36"]
   REGISTER_DEF %r5064:register(1, "core.SQ_empty", "core.sq.OUT_empty", type.base(reg))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:32:26-34"]
   REGISTER_DEF %r5065:register(184, "core.SQB_uop", "core.lsu.IN_uopSt", "core.lsu.uopSt", "core.lsu.bypassLSU.IN_uopSt", "core.sqb.OUT_uopSt",
-    struct(
+    type.struct(
       "addr": logic[#32'd32],
       "data": logic[#32'd128],
       "wmask": logic[#32'd16],
@@ -223,7 +226,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "id": logic[#32'd2],
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:32:38-45"]
-  REGISTER_DEF %r5066:register(92, "core.comUOps", "core.rob.OUT_comUOp", "core.rn.IN_comUOp", array(%2:struct(
+  REGISTER_DEF %r5066:register(92, "core.comUOps", "core.rob.OUT_comUOp", "core.rn.IN_comUOp", type.array(%2:type.struct(
     "rd": logic[#32'd5],
     "tagDst": logic[#32'd7],
     "sqN": logic[#32'd7],
@@ -234,8 +237,8 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
   )[#32'd4]))
   REGISTER_DEF %r5068:register(1, "core.TH_disableIFetch", "core.trapHandler.OUT_disableIFetch", "core.trapHandler.memoryWait", type.base(logic))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:39:24-40"]
   REGISTER_DEF %r5070:register(74, "core.branch", "core.rob.IN_branch", "core.lsu.IN_branch", "core.lsu.loadResBuf_1_.IN_branch", "core.lsu.loadResBuf_0_.IN_branch", "core.lsu.bypassLSU.IN_branch", "core.sq.IN_branch", "core.lb.IN_branch", "core.aguPortsGen_1_.agu.IN_branch", "core.aguPortsGen_1_.agu.tmq.IN_branch", "core.aguPortsGen_0_.agu.IN_branch", "core.aguPortsGen_0_.agu.tmq.IN_branch", "core.tvalSelect.IN_branch", "core.intPortsGen_2_.genblk4.mul.IN_branch", "core.intPortsGen_2_.genblk1.ialu.IN_branch", "core.intPortsGen_1_.genblk4.mul.IN_branch", "core.intPortsGen_1_.genblk1.ialu.IN_branch", "core.intPortsGen_0_.genblk7.csr.IN_branch", "core.intPortsGen_0_.genblk2.div.IN_branch", "core.intPortsGen_0_.genblk1.ialu.IN_branch", "core.stDataLd.IN_branch", "core.ld.IN_branch", "core.genblk2_1_.iqStD.IN_branch", "core.genblk2_0_.iqStD.IN_branch", "core.genblk1_4_.iq.IN_branch", "core.genblk1_3_.iq.IN_branch", "core.genblk1_2_.iq.IN_branch", "core.genblk1_1_.iq.IN_branch", "core.genblk1_0_.iq.IN_branch", "core.rn.IN_branch", "core.idec.IN_branch", "core.ifetch.IN_branch", "core.bsel.OUT_branch",
-    struct(
-      "cause": %3:enum(logic[#32'd3],
+    type.struct(
+      "cause": %3:type.enum(logic[#32'd3],
         "FLUSH_ORDERING": #3'd0,
         "FLUSH_BRANCH_TK": #3'd1,
         "FLUSH_BRANCH_NT": #3'd2,
@@ -243,7 +246,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
         "FLUSH_IBRANCH": #3'd4,
         "FLUSH_MEM_ORDER": #3'd5
       ),
-      "tgtSpec": %4:enum(logic[#32'd2],
+      "tgtSpec": %4:type.enum(logic[#32'd2],
         "BR_TGT_MANUAL": #2'd0,
         "BR_TGT_NEXT": #2'd1,
         "BR_TGT_CUR16": #2'd2,
@@ -251,12 +254,12 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       ),
       "isSCFail": logic,
       "fetchOffs": logic[#32'd3],
-      "retAct": %5:enum(logic[#32'd2],
+      "retAct": %5:type.enum(logic[#32'd2],
         "RET_NONE": #2'd0,
         "RET_PUSH": #2'd1,
         "RET_POP": #2'd2
       ),
-      "histAct": %6:enum(logic[#32'd3],
+      "histAct": %6:type.enum(logic[#32'd3],
         "HIST_NONE": #3'd0,
         "HIST_APPEND_0": #3'd1,
         "HIST_APPEND_1": #3'd2,
@@ -273,11 +276,11 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     ))
   REGISTER_DEF %r5071:register(1, "core.mispredFlush", "core.rob.OUT_mispredFlush", "core.rn.IN_mispredFlush", "core.rn.tb.IN_mispredFlush", "core.rn.rt.IN_mispredFlush", "core.bsel.IN_mispredFlush", type.base(logic))
   REGISTER_DEF %r5072:register(1, "core.BS_PERFC_branchMispr", "core.intPortsGen_0_.genblk7.csr.IN_branchMispr", "core.bsel.OUT_PERFC_branchMispr", type.base(reg))
-  REGISTER_DEF %r5075:register(7, "core.ROB_curSqN", "core.rob.OUT_curSqN", "core.rob.baseIndex", "core.sq.IN_curSqN", "core.lb.IN_comSqN", "core.tvalSelect.IN_commitSqN", "core.genblk1_4_.iq.IN_commitSqN", "core.genblk1_3_.iq.IN_commitSqN", "core.genblk1_2_.iq.IN_commitSqN", "core.genblk1_1_.iq.IN_commitSqN", "core.genblk1_0_.iq.IN_commitSqN", "core.bsel.IN_ROB_curSqN", array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:63:20-30"]
-  REGISTER_DEF %r5076:register(7, "core.RN_nextSqN", "core.rn.OUT_nextSqN", "core.rn.counterSqN", "core.bsel.IN_RN_nextSqN", array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:64:20-30"]
-  REGISTER_DEF %r5085:register(5, "core.ROB_curFetchID", "core.rob.OUT_curFetchID", "core.ifetch.IN_ROB_curFetchID", "core.ifetch.ifp.IN_ROB_curFetchID", "core.ifetch.bp.IN_comFetchID", "core.ifetch.bp.retStack.IN_comFetchID", array(logic[#32'd5]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:91:24-38"]
+  REGISTER_DEF %r5075:register(7, "core.ROB_curSqN", "core.rob.OUT_curSqN", "core.rob.baseIndex", "core.sq.IN_curSqN", "core.lb.IN_comSqN", "core.tvalSelect.IN_commitSqN", "core.genblk1_4_.iq.IN_commitSqN", "core.genblk1_3_.iq.IN_commitSqN", "core.genblk1_2_.iq.IN_commitSqN", "core.genblk1_1_.iq.IN_commitSqN", "core.genblk1_0_.iq.IN_commitSqN", "core.bsel.IN_ROB_curSqN", type.array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:63:20-30"]
+  REGISTER_DEF %r5076:register(7, "core.RN_nextSqN", "core.rn.OUT_nextSqN", "core.rn.counterSqN", "core.bsel.IN_RN_nextSqN", type.array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:64:20-30"]
+  REGISTER_DEF %r5085:register(5, "core.ROB_curFetchID", "core.rob.OUT_curFetchID", "core.ifetch.IN_ROB_curFetchID", "core.ifetch.ifp.IN_ROB_curFetchID", "core.ifetch.bp.IN_comFetchID", "core.ifetch.bp.retStack.IN_comFetchID", type.array(logic[#32'd5]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:91:24-38"]
   REGISTER_DEF %r5086:register(10, "core.decBranch", "core.idec.OUT_decBranch", "core.ifetch.IN_decBranch",
-    struct(
+    type.struct(
       "fetchID": logic[#32'd5],
       "fetchOffs": logic[#32'd3],
       "wfi": logic,
@@ -286,13 +289,13 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
   REGISTER_DEF %r5087:register(1, "core.TH_clearICache", "core.trapHandler.OUT_clearICache", "core.ifetch.IN_clearICache", "core.ifetch.ifp.IN_clearICache", type.base(logic))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:95:21-35"]
   REGISTER_DEF %r5088:register(1, "core.TH_flushTLB", "core.trapHandler.OUT_flushTLB", "core.dtlb.clear", "core.ifetch.IN_flushTLB", "core.ifetch.ifp.IN_flushTLB", type.base(logic))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:96:18-29"]
   REGISTER_DEF %r5090:register(10, "core.ROB_bpUpdate", "core.rob.OUT_bpUpdate", "core.ifetch.IN_bpUpdate", "core.ifetch.bp.IN_bpUpdate",
-    struct(
+    type.struct(
       "fetchOffs": logic[#32'd3],
       "fetchID": logic[#32'd5],
       "branchTaken": logic,
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:98:18-30"]
-  REGISTER_DEF %r5093:register(440, "core.PD_instrs", "core.idec.IN_instrs", "core.ifetch.OUT_instrs", "core.ifetch.ifp.OUT_instrs", "core.ifetch.ifp.instrAligner.OUT_instr", array(%7:struct(
+  REGISTER_DEF %r5093:register(440, "core.PD_instrs", "core.idec.IN_instrs", "core.ifetch.OUT_instrs", "core.ifetch.ifp.OUT_instrs", "core.ifetch.ifp.instrAligner.OUT_instr", type.array(%7:type.struct(
     "instr": logic[#32'd32],
     "pc": logic[#32'd31],
     "fetchStartOffs": logic[#32'd3],
@@ -300,7 +303,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "predTarget": logic[#32'd31],
     "predTaken": logic,
     "fetchID": logic[#32'd5],
-    "fetchFault": %8:enum(logic[#32'd2],
+    "fetchFault": %8:type.enum(logic[#32'd2],
       "IF_FAULT_NONE": #2'd0,
       "IF_INTERRUPT": #2'd1,
       "IF_ACCESS_FAULT": #2'd2,
@@ -310,7 +313,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "valid": logic
   )[#32'd4]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:106:17-26"]
   REGISTER_DEF %r5094:register(31, "core.CSR_vmem", "core.aguPortsGen_1_.agu.IN_vmem", "core.aguPortsGen_1_.agu.tmq.IN_vmem", "core.aguPortsGen_0_.agu.IN_vmem", "core.aguPortsGen_0_.agu.tmq.IN_vmem", "core.intPortsGen_0_.genblk7.csr.OUT_vmem", "core.ifetch.IN_vmem", "core.ifetch.ifp.IN_vmem",
-    struct(
+    type.struct(
       "sv32en": logic,
       "sv32en_ifetch": logic,
       "rootPPN": logic[#32'd22],
@@ -318,20 +321,20 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "supervUserMemory": logic,
       "cbie": logic[#32'd2],
       "cbcfe": logic,
-      "priv": %9:enum(logic[#32'd2],
+      "priv": %9:type.enum(logic[#32'd2],
         "PRIV_USER": #2'd0,
         "PRIV_SUPERVISOR": #2'd1,
         "PRIV_MACHINE": #2'd3
       )
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:108:14-22"]
   REGISTER_DEF %r5096:register(55, "core.ifetch.OUT_pw", "core.ifetch.ifp.OUT_pw",
-    struct(
+    type.struct(
       "addr": logic[#32'd32],
       "rootPPN": logic[#32'd22],
       "valid": logic
     ))
   REGISTER_DEF %r5097:register(53, "core.PW_res", "core.aguPortsGen_1_.agu.IN_pw", "core.aguPortsGen_1_.agu.tmq.IN_pw", "core.aguPortsGen_0_.agu.IN_pw", "core.aguPortsGen_0_.agu.tmq.IN_pw", "core.dtlb.IN_pw", "core.pageWalker.OUT_res", "core.ifetch.IN_pw", "core.ifetch.ifp.IN_pw", "core.ifetch.ifp.itlb.IN_pw",
-    struct(
+    type.struct(
       "vpn": logic[#32'd20],
       "ppn": logic[#32'd22],
       "pageFault": logic,
@@ -343,7 +346,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "busy": logic,
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:110:12-18"]
-  REGISTER_DEF %r5098:register(320, "core.DE_uop", "core.rn.IN_uop", "core.rn.scheduler.IN_uop", "core.idec.OUT_uop", array(%10:struct(
+  REGISTER_DEF %r5098:register(320, "core.DE_uop", "core.rn.IN_uop", "core.rn.scheduler.IN_uop", "core.idec.OUT_uop", type.array(%10:type.struct(
     "imm": logic[#32'd32],
     "imm12": logic[#32'd12],
     "rs1": logic[#32'd5],
@@ -351,7 +354,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "immB": logic,
     "rd": logic[#32'd5],
     "opcode": logic[#32'd6],
-    "fu": %11:enum(logic[#32'd4],
+    "fu": %11:type.enum(logic[#32'd4],
       "FU_INT": #4'd0,
       "FU_BRANCH": #4'd1,
       "FU_BITMANIP": #4'd2,
@@ -372,7 +375,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "valid": logic
   )[#32'd4]))
   REGISTER_DEF %r5103:register(1, "core.SQ_flush", "core.sq.OUT_flush", "core.sq.flushing", type.base(logic))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:143:6-14"]
-  REGISTER_DEF %r5104:register(516, "core.RN_uop", "core.rob.IN_uop", "core.sq.IN_rnUOp", "core.genblk2_1_.iqStD.IN_uop", "core.genblk2_0_.iqStD.IN_uop", "core.genblk1_4_.iq.IN_uop", "core.genblk1_4_.iq.enqDS.IN_ops", "core.genblk1_3_.iq.IN_uop", "core.genblk1_3_.iq.enqDS.IN_ops", "core.genblk1_2_.iq.IN_uop", "core.genblk1_2_.iq.enqDS.IN_ops", "core.genblk1_1_.iq.IN_uop", "core.genblk1_1_.iq.enqDS.IN_ops", "core.genblk1_0_.iq.IN_uop", "core.genblk1_0_.iq.enqDS.IN_ops", "core.rn.OUT_uop", array(%12:struct(
+  REGISTER_DEF %r5104:register(516, "core.RN_uop", "core.rob.IN_uop", "core.sq.IN_rnUOp", "core.genblk2_1_.iqStD.IN_uop", "core.genblk2_0_.iqStD.IN_uop", "core.genblk1_4_.iq.IN_uop", "core.genblk1_4_.iq.enqDS.IN_ops", "core.genblk1_3_.iq.IN_uop", "core.genblk1_3_.iq.enqDS.IN_ops", "core.genblk1_2_.iq.IN_uop", "core.genblk1_2_.iq.enqDS.IN_ops", "core.genblk1_1_.iq.IN_uop", "core.genblk1_1_.iq.enqDS.IN_ops", "core.genblk1_0_.iq.IN_uop", "core.genblk1_0_.iq.enqDS.IN_ops", "core.rn.OUT_uop", type.array(%12:type.struct(
     "imm": logic[#32'd32],
     "imm12": logic[#32'd12],
     "availA": logic,
@@ -395,11 +398,11 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "validIQ": logic[#32'd7],
     "valid": logic
   )[#32'd4]))
-  REGISTER_DEF %r5105:register(8, "core.RN_uopOrdering", "core.genblk1_4_.iq.IN_uopOrdering", "core.genblk1_3_.iq.IN_uopOrdering", "core.genblk1_2_.iq.IN_uopOrdering", "core.genblk1_1_.iq.IN_uopOrdering", "core.genblk1_0_.iq.IN_uopOrdering", "core.rn.OUT_uopOrdering", array(logic[#32'd2][#32'd4]))
-  REGISTER_DEF %r5120:register(7, "core.SQ_maxStoreSqN", "core.sq.OUT_maxStoreSqN", "core.genblk2_1_.iqStD.IN_maxStoreSqN", "core.genblk2_0_.iqStD.IN_maxStoreSqN", "core.genblk1_4_.iq.IN_maxStoreSqN", "core.genblk1_3_.iq.IN_maxStoreSqN", "core.genblk1_2_.iq.IN_maxStoreSqN", "core.genblk1_1_.iq.IN_maxStoreSqN", "core.genblk1_0_.iq.IN_maxStoreSqN", array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:211:25-39"]
-  REGISTER_DEF %r5121:register(7, "core.LB_maxLoadSqN", "core.lb.OUT_maxLoadSqN", "core.genblk1_4_.iq.IN_maxLoadSqN", "core.genblk1_3_.iq.IN_maxLoadSqN", "core.genblk1_2_.iq.IN_maxLoadSqN", "core.genblk1_1_.iq.IN_maxLoadSqN", "core.genblk1_0_.iq.IN_maxLoadSqN", array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:212:24-37"]
+  REGISTER_DEF %r5105:register(8, "core.RN_uopOrdering", "core.genblk1_4_.iq.IN_uopOrdering", "core.genblk1_3_.iq.IN_uopOrdering", "core.genblk1_2_.iq.IN_uopOrdering", "core.genblk1_1_.iq.IN_uopOrdering", "core.genblk1_0_.iq.IN_uopOrdering", "core.rn.OUT_uopOrdering", type.array(logic[#32'd2][#32'd4]))
+  REGISTER_DEF %r5120:register(7, "core.SQ_maxStoreSqN", "core.sq.OUT_maxStoreSqN", "core.genblk2_1_.iqStD.IN_maxStoreSqN", "core.genblk2_0_.iqStD.IN_maxStoreSqN", "core.genblk1_4_.iq.IN_maxStoreSqN", "core.genblk1_3_.iq.IN_maxStoreSqN", "core.genblk1_2_.iq.IN_maxStoreSqN", "core.genblk1_1_.iq.IN_maxStoreSqN", "core.genblk1_0_.iq.IN_maxStoreSqN", type.array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:211:25-39"]
+  REGISTER_DEF %r5121:register(7, "core.LB_maxLoadSqN", "core.lb.OUT_maxLoadSqN", "core.genblk1_4_.iq.IN_maxLoadSqN", "core.genblk1_3_.iq.IN_maxLoadSqN", "core.genblk1_2_.iq.IN_maxLoadSqN", "core.genblk1_1_.iq.IN_maxLoadSqN", "core.genblk1_0_.iq.IN_maxLoadSqN", type.array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:212:24-37"]
   REGISTER_DEF %r5122:register(109, "core.genblk1_0_.iq.OUT_uop",
-    struct(
+    type.struct(
       "imm": logic[#32'd32],
       "imm12": logic[#32'd12],
       "availA": logic,
@@ -419,7 +422,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5129:register(109, "core.genblk1_1_.iq.OUT_uop",
-    struct(
+    type.struct(
       "imm": logic[#32'd32],
       "imm12": logic[#32'd12],
       "availA": logic,
@@ -439,7 +442,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5136:register(109, "core.genblk1_2_.iq.OUT_uop",
-    struct(
+    type.struct(
       "imm": logic[#32'd32],
       "imm12": logic[#32'd12],
       "availA": logic,
@@ -459,7 +462,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5143:register(109, "core.genblk1_3_.iq.OUT_uop",
-    struct(
+    type.struct(
       "imm": logic[#32'd32],
       "imm12": logic[#32'd12],
       "availA": logic,
@@ -479,7 +482,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5150:register(109, "core.genblk1_4_.iq.OUT_uop",
-    struct(
+    type.struct(
       "imm": logic[#32'd32],
       "imm12": logic[#32'd12],
       "availA": logic,
@@ -499,36 +502,36 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5158:register(8, "core.genblk2_0_.iqStD.OUT_comLimit",
-    struct(
+    type.struct(
       "sqN": logic[#32'd7],
       "valid": logic
     ))
   REGISTER_DEF %r5160:register(17, "core.genblk2_0_.iqStD.OUT_uop",
-    struct(
+    type.struct(
       "offs": logic[#32'd2],
       "tag": logic[#32'd7],
       "storeSqN": logic[#32'd7],
       "valid": logic
     ))
   REGISTER_DEF %r5164:register(8, "core.genblk2_1_.iqStD.OUT_comLimit",
-    struct(
+    type.struct(
       "sqN": logic[#32'd7],
       "valid": logic
     ))
   REGISTER_DEF %r5166:register(17, "core.genblk2_1_.iqStD.OUT_uop",
-    struct(
+    type.struct(
       "offs": logic[#32'd2],
       "tag": logic[#32'd7],
       "storeSqN": logic[#32'd7],
       "valid": logic
     ))
-  REGISTER_DEF %r5177:register(256, "core.RF_readDataRaw", "core.rf.OUT_rdata", "core.rfMux.IN_readData", "core.ld.IN_rfReadData", array(logic[#32'd32][#32'd8]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:273:18-32"]
+  REGISTER_DEF %r5177:register(256, "core.RF_readDataRaw", "core.rf.OUT_rdata", "core.rfMux.IN_readData", "core.ld.IN_rfReadData", type.array(logic[#32'd32][#32'd8]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:273:18-32"]
   REGISTER_DEF %r5191:register(76, "core.intPortsGen_0_.genblk1.ialu.OUT_btUpdate",
-    struct(
+    type.struct(
       "src": logic[#32'd32],
       "dst": logic[#32'd32],
       "fetchStartOffs": logic[#32'd3],
-      "btype": %13:enum(logic[#32'd2],
+      "btype": %13:type.enum(logic[#32'd2],
         "BT_JUMP": #2'd0,
         "BT_CALL": #2'd1,
         "BT_BRANCH": #2'd2,
@@ -541,18 +544,18 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5193:register(47, "core.intPortsGen_0_.genblk1.ialu.OUT_amoData",
-    struct(
+    type.struct(
       "result": logic[#32'd32],
       "storeSqN": logic[#32'd7],
       "sqN": logic[#32'd7],
       "valid": logic
     ))
   REGISTER_DEF %r5194:register(52, "core.intPortsGen_0_.genblk1.ialu.OUT_uop",
-    struct(
+    type.struct(
       "result": logic[#32'd32],
       "tagDst": logic[#32'd7],
       "sqN": logic[#32'd7],
-      "flags": %14:enum(logic[#32'd4],
+      "flags": %14:type.enum(logic[#32'd4],
         "FLAGS_NONE": #4'd0,
         "FLAGS_BRANCH": #4'd1,
         "FLAGS_PRED_TAKEN": #4'd2,
@@ -574,7 +577,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5198:register(52, "core.intPortsGen_0_.genblk2.div.OUT_uop",
-    struct(
+    type.struct(
       "result": logic[#32'd32],
       "tagDst": logic[#32'd7],
       "sqN": logic[#32'd7],
@@ -583,9 +586,9 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5202:register(13, "core.ROB_perfcInfo", "core.rob.OUT_perfcInfo", "core.intPortsGen_0_.genblk7.csr.IN_perfcInfo",
-    struct(
+    type.struct(
       "stallWeigth": logic[#32'd2],
-      "stallCause": %15:enum(logic[#32'd3],
+      "stallCause": %15:type.enum(logic[#32'd3],
         "STALL_NONE": #3'd0,
         "STALL_FRONTEND": #3'd1,
         "STALL_BACKEND": #3'd2,
@@ -597,7 +600,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "validRetire": logic[#32'd4]
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:482:27-40"]
   REGISTER_DEF %r5205:register(52, "core.intPortsGen_0_.genblk7.csr.OUT_uop",
-    struct(
+    type.struct(
       "result": logic[#32'd32],
       "tagDst": logic[#32'd7],
       "sqN": logic[#32'd7],
@@ -606,7 +609,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5213:register(76, "core.intPortsGen_1_.genblk1.ialu.OUT_btUpdate",
-    struct(
+    type.struct(
       "src": logic[#32'd32],
       "dst": logic[#32'd32],
       "fetchStartOffs": logic[#32'd3],
@@ -618,14 +621,14 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5215:register(47, "core.intPortsGen_1_.genblk1.ialu.OUT_amoData",
-    struct(
+    type.struct(
       "result": logic[#32'd32],
       "storeSqN": logic[#32'd7],
       "sqN": logic[#32'd7],
       "valid": logic
     ))
   REGISTER_DEF %r5216:register(52, "core.intPortsGen_1_.genblk1.ialu.OUT_uop",
-    struct(
+    type.struct(
       "result": logic[#32'd32],
       "tagDst": logic[#32'd7],
       "sqN": logic[#32'd7],
@@ -634,7 +637,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5220:register(52, "core.intPortsGen_1_.genblk4.mul.OUT_uop",
-    struct(
+    type.struct(
       "result": logic[#32'd32],
       "tagDst": logic[#32'd7],
       "sqN": logic[#32'd7],
@@ -643,7 +646,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5231:register(52, "core.intPortsGen_2_.genblk1.ialu.OUT_uop",
-    struct(
+    type.struct(
       "result": logic[#32'd32],
       "tagDst": logic[#32'd7],
       "sqN": logic[#32'd7],
@@ -652,7 +655,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5235:register(52, "core.intPortsGen_2_.genblk4.mul.OUT_uop",
-    struct(
+    type.struct(
       "result": logic[#32'd32],
       "tagDst": logic[#32'd7],
       "sqN": logic[#32'd7],
@@ -661,24 +664,24 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5244:register(33, "core.pageWalker.OUT_ldUOp",
-    struct(
+    type.struct(
       "addr": logic[#32'd32],
       "valid": logic
     ))
   REGISTER_DEF %r5259:register(55, "core.aguPortsGen_0_.agu.OUT_pw",
-    struct(
+    type.struct(
       "addr": logic[#32'd32],
       "rootPPN": logic[#32'd22],
       "valid": logic
     ))
   REGISTER_DEF %r5262:register(40, "core.aguPortsGen_0_.agu.OUT_tvalProv",
-    struct(
+    type.struct(
       "tval": logic[#32'd32],
       "sqN": logic[#32'd7],
       "valid": logic
     ))
   REGISTER_DEF %r5264:register(82, "core.aguPortsGen_0_.agu.OUT_aguOp",
-    struct(
+    type.struct(
       "addr": logic[#32'd32],
       "wmask": logic[#32'd4],
       "signExtend": logic,
@@ -698,7 +701,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5266:register(20, "core.aguPortsGen_0_.agu.OUT_uop",
-    struct(
+    type.struct(
       "tagDst": logic[#32'd7],
       "sqN": logic[#32'd7],
       "flags": %14,
@@ -706,19 +709,19 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5270:register(55, "core.aguPortsGen_1_.agu.OUT_pw",
-    struct(
+    type.struct(
       "addr": logic[#32'd32],
       "rootPPN": logic[#32'd22],
       "valid": logic
     ))
   REGISTER_DEF %r5273:register(40, "core.aguPortsGen_1_.agu.OUT_tvalProv",
-    struct(
+    type.struct(
       "tval": logic[#32'd32],
       "sqN": logic[#32'd7],
       "valid": logic
     ))
   REGISTER_DEF %r5275:register(82, "core.aguPortsGen_1_.agu.OUT_aguOp",
-    struct(
+    type.struct(
       "addr": logic[#32'd32],
       "wmask": logic[#32'd4],
       "signExtend": logic,
@@ -738,7 +741,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5277:register(20, "core.aguPortsGen_1_.agu.OUT_uop",
-    struct(
+    type.struct(
       "tagDst": logic[#32'd7],
       "sqN": logic[#32'd7],
       "flags": %14,
@@ -746,34 +749,34 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r5279:register(8, "core.LB_ldComLimit", "core.rob.IN_ldComLimit", "core.lb.OUT_comLimit",
-    struct(
+    type.struct(
       "sqN": logic[#32'd7],
       "valid": logic
     ))
-  REGISTER_DEF %r5280:register(7, "core.ROB_comLoadSqN", "core.rob.OUT_lastLoadSqN", "core.lb.IN_comLoadSqN", "core.lb.baseIndex", array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:612:20-34"]
-  REGISTER_DEF %r5283:register(76, "core.SQ_fwd", "core.lsu.IN_sqStFwd", "core.sq.OUT_fwd", array(%16:struct(
+  REGISTER_DEF %r5280:register(7, "core.ROB_comLoadSqN", "core.rob.OUT_lastLoadSqN", "core.lb.IN_comLoadSqN", "core.lb.baseIndex", type.array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:612:20-34"]
+  REGISTER_DEF %r5283:register(76, "core.SQ_fwd", "core.lsu.IN_sqStFwd", "core.sq.OUT_fwd", type.array(%16:type.struct(
     "data": logic[#32'd32],
     "mask": logic[#32'd4],
     "conflict": logic,
     "valid": logic
   )[#32'd2]))
-  REGISTER_DEF %r5284:register(76, "core.SQB_fwd", "core.lsu.IN_sqbStFwd", "core.sqb.OUT_fwd", array(%16[#32'd2]))
-  REGISTER_DEF %r5285:register(140, "core.SQ_uops", "core.sqb.IN_uop", "core.sq.OUT_uop", array(%17:struct(
+  REGISTER_DEF %r5284:register(76, "core.SQB_fwd", "core.lsu.IN_sqbStFwd", "core.sqb.OUT_fwd", type.array(%16[#32'd2]))
+  REGISTER_DEF %r5285:register(140, "core.SQ_uops", "core.sqb.IN_uop", "core.sq.OUT_uop", type.array(%17:type.struct(
     "data": logic[#32'd32],
     "addr": logic[#32'd32],
     "wmask": logic[#32'd4],
     "isMgmt": logic,
     "valid": logic
   )[#32'd2]))
-  REGISTER_DEF %r5288:register(7, "core.ROB_comStoreSqN", "core.rob.OUT_lastStoreSqN", "core.sq.IN_comStSqN", array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:658:18-33"]
+  REGISTER_DEF %r5288:register(7, "core.ROB_comStoreSqN", "core.rob.OUT_lastStoreSqN", "core.sq.IN_comStSqN", type.array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:658:18-33"]
   REGISTER_DEF %r5303:register(1, "core.TH_startFence", "core.trapHandler.OUT_fence", "core.cacheLineManager.IN_flush", type.base(logic))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:759:15-28"]
   REGISTER_DEF %r5305:register(33, "core.prefetch", "core.dataPrefetch.OUT_prefetch", "core.dataPrefetch.issuer.OUT_prefetch", "core.cacheLineManager.IN_prefetch", "core.cacheLineManager.prefetchExec.IN_prefetch",
-    struct(
+    type.struct(
       "addr": logic[#32'd32],
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Core.sv:772:18-26"]
   REGISTER_DEF %r5308:register(48, "core.ROB_trapUOp", "core.trapHandler.IN_trapInstr", "core.rob.OUT_trapUOp",
-    struct(
+    type.struct(
       "timeout": logic,
       "flags": %14,
       "tag": logic[#32'd7],
@@ -786,9 +789,9 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "compressed": logic,
       "valid": logic
     ))
-  REGISTER_DEF %r5311:register(3, "core.trapHandler.fetchOffs", array(logic[#32'd3]))
+  REGISTER_DEF %r5311:register(3, "core.trapHandler.fetchOffs", type.array(logic[#32'd3]))
   REGISTER_DEF %r5313:register(72, "core.trapHandler.trapInfo_r",
-    struct(
+    type.struct(
       "trapPC": logic[#32'd32],
       "finalHalfwPC": logic[#32'd32],
       "isInterrupt": logic,
@@ -797,7 +800,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/TrapHandler.sv:40:20-30"]
   REGISTER_DEF %r5314:register(2, "core.trapHandler.trapPCSpec_r", %4)  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/TrapHandler.sv:42:11-23"]
-  REGISTER_DEF %r5328:register(384, "core.rob.gen_0_.entries", array(%18:struct(
+  REGISTER_DEF %r5328:register(384, "core.rob.gen_0_.entries", type.array(%18:type.struct(
     "tag": logic[#32'd7],
     "rd": logic[#32'd5],
     "fetchOffs": logic[#32'd3],
@@ -807,15 +810,15 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "isLd": logic,
     "isSt": logic
   )[#32'd16]))
-  REGISTER_DEF %r5329:register(384, "core.rob.gen_1_.entries", array(%18[#32'd16]))
-  REGISTER_DEF %r5330:register(384, "core.rob.gen_2_.entries", array(%18[#32'd16]))
-  REGISTER_DEF %r5331:register(384, "core.rob.gen_3_.entries", array(%18[#32'd16]))
-  REGISTER_DEF %r5332:register(256, "core.rob.flags", array(%14[#32'd64]))
-  REGISTER_DEF %r5333:register(7, "core.rob.lastIndex", array(logic[#32'd7]))
-  REGISTER_DEF %r5347:register(7, "core.rob.storeSqN_r", array(logic[#32'd7]))
-  REGISTER_DEF %r5348:register(7, "core.rob.loadSqN_r", array(logic[#32'd7]))
+  REGISTER_DEF %r5329:register(384, "core.rob.gen_1_.entries", type.array(%18[#32'd16]))
+  REGISTER_DEF %r5330:register(384, "core.rob.gen_2_.entries", type.array(%18[#32'd16]))
+  REGISTER_DEF %r5331:register(384, "core.rob.gen_3_.entries", type.array(%18[#32'd16]))
+  REGISTER_DEF %r5332:register(256, "core.rob.flags", type.array(%14[#32'd64]))
+  REGISTER_DEF %r5333:register(7, "core.rob.lastIndex", type.array(logic[#32'd7]))
+  REGISTER_DEF %r5347:register(7, "core.rob.storeSqN_r", type.array(logic[#32'd7]))
+  REGISTER_DEF %r5348:register(7, "core.rob.loadSqN_r", type.array(logic[#32'd7]))
   REGISTER_DEF %r5352:register(15, "core.rob.misprReplay_r",
-    struct(
+    type.struct(
       "endSqN": logic[#32'd7],
       "iterSqN": logic[#32'd7],
       "valid": logic
@@ -823,10 +826,10 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
   REGISTER_DEF %r5357:register(1, "core.rob.stop", type.base(reg))
   REGISTER_DEF %r5358:register(1, "core.rob.didCommit", type.base(reg))
   REGISTER_DEF %r5370:register(1, "core.rob.hangDetected", type.base(logic))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/ROB.sv:280:49-61"]
-  REGISTER_DEF %r5389:register(16, "core.rob.hangCounter", array(logic[#32'd16]))
+  REGISTER_DEF %r5389:register(16, "core.rob.hangCounter", type.array(logic[#32'd16]))
   REGISTER_DEF %r5395:register(29, "core.dataPrefetch.pattern", "core.dataPrefetch.issuer.IN_pattern", "core.dataPrefetch.patternDetector.OUT_pattern",
-    struct(
-      "stride": %19:enum(logic[#32'd2],
+    type.struct(
+      "stride": %19:type.enum(logic[#32'd2],
         "STRIDE_M_TWO": #2'd0,
         "STRIDE_M_ONE": #2'd1,
         "STRIDE_ONE": #2'd2,
@@ -835,7 +838,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "addr": logic[#32'd26],
       "valid": logic
     ))
-  REGISTER_DEF %r5396:register(132, "core.dataPrefetch.issuer.streams", array(%20:struct(
+  REGISTER_DEF %r5396:register(132, "core.dataPrefetch.issuer.streams", type.array(%20:type.struct(
     "depth": logic[#32'd2],
     "stride": %19,
     "addr": logic[#32'd26],
@@ -843,40 +846,40 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "valid": logic
   )[#32'd4]))
   REGISTER_DEF %r5420:register(12, "core.dataPrefetch.issuer.usefulDec",
-    struct(
+    type.struct(
       "cnt": logic[#32'd10],
       "activeBit": logic,
       "overflow": logic
     ))
   REGISTER_DEF %r5462:register(3, "core.dataPrefetch.patternDetector.iter",
-    struct(
+    type.struct(
       "idx": logic[#32'd2],
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/PrefetchPatternDetector.sv:20:17-21"]
   REGISTER_DEF %r5467:register(1, "core.dataPrefetch.patternDetector.fifo.OUT_valid", "core.dataPrefetch.patternDetector.fifo.outValidReg", type.base(logic))
-  REGISTER_DEF %r5468:register(28, "core.dataPrefetch.patternDetector.fifo.OUT_data", "core.dataPrefetch.patternDetector.fifo.outDataReg", array(logic[#32'd28]))
-  REGISTER_DEF %r5469:register(116, "core.dataPrefetch.patternDetector.missSR", array(%21:struct(
+  REGISTER_DEF %r5468:register(28, "core.dataPrefetch.patternDetector.fifo.OUT_data", "core.dataPrefetch.patternDetector.fifo.outDataReg", type.array(logic[#32'd28]))
+  REGISTER_DEF %r5469:register(116, "core.dataPrefetch.patternDetector.missSR", type.array(%21:type.struct(
     "addr": logic[#32'd26],
     "read": logic,
     "write": logic,
     "valid": logic
   )[#32'd4]))
   REGISTER_DEF %r5470:register(29, "core.dataPrefetch.patternDetector.baseMiss", %21)
-  REGISTER_DEF %r5478:register(26, "core.dataPrefetch.patternDetector.predAddr", array(logic[#32'd26]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/PrefetchPatternDetector.sv:77:41-49"]
-  REGISTER_DEF %r5502:register(112, "core.dataPrefetch.patternDetector.fifo.mem", array(logic[#32'd28][#32'd4]))
-  REGISTER_DEF %r5503:register(2, "core.dataPrefetch.patternDetector.fifo.indexIn", array(logic[#32'd2]))
-  REGISTER_DEF %r5504:register(2, "core.dataPrefetch.patternDetector.fifo.indexOut", array(logic[#32'd2]))
+  REGISTER_DEF %r5478:register(26, "core.dataPrefetch.patternDetector.predAddr", type.array(logic[#32'd26]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/PrefetchPatternDetector.sv:77:41-49"]
+  REGISTER_DEF %r5502:register(112, "core.dataPrefetch.patternDetector.fifo.mem", type.array(logic[#32'd28][#32'd4]))
+  REGISTER_DEF %r5503:register(2, "core.dataPrefetch.patternDetector.fifo.indexIn", type.array(logic[#32'd2]))
+  REGISTER_DEF %r5504:register(2, "core.dataPrefetch.patternDetector.fifo.indexOut", type.array(logic[#32'd2]))
   REGISTER_DEF %r5505:register(1, "core.dataPrefetch.patternDetector.fifo.fullCond", type.base(logic))
-  REGISTER_DEF %r5517:register(39, "core.cacheLineManager.ctRead_r", array(%22:struct(
+  REGISTER_DEF %r5517:register(39, "core.cacheLineManager.ctRead_r", type.array(%22:type.struct(
     "addr": logic[#32'd12],
     "valid": logic
   )[#32'd3]))
-  REGISTER_DEF %r5521:register(4, "core.cacheLineManager.readIdx_r", array(logic[#32'd2][#32'd2]))
-  REGISTER_DEF %r5527:register(256, "core.cacheLineManager.dirty", array(reg[#32'h00000100]))
+  REGISTER_DEF %r5521:register(4, "core.cacheLineManager.readIdx_r", type.array(logic[#32'd2][#32'd2]))
+  REGISTER_DEF %r5527:register(256, "core.cacheLineManager.dirty", type.array(reg[#32'h00000100]))
   REGISTER_DEF %r5528:register(1, "core.cacheLineManager.initialFlush", type.base(reg))
   REGISTER_DEF %r5529:register(1, "core.cacheLineManager.flushQueued", type.base(reg))
   REGISTER_DEF %r5531:register(4, "core.cacheLineManager.state",
-    enum(logic[#32'd4],
+    type.enum(logic[#32'd4],
       "IDLE": #4'd0,
       "FLUSH": #4'd1,
       "FLUSH_READ0": #4'd2,
@@ -885,28 +888,28 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "FLUSH_FINALIZE": #4'd5
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/CacheLineManager.sv:88:5-10"]
   REGISTER_DEF %r5532:register(1, "core.cacheLineManager.flushDone", type.base(reg))
-  REGISTER_DEF %r5533:register(6, "core.cacheLineManager.flushIdx", array(reg[#32'd6]))
-  REGISTER_DEF %r5534:register(2, "core.cacheLineManager.flushAssocIdx", array(reg[#32'd2]))
-  REGISTER_DEF %r5541:register(78, "core.cacheLineManager.readFwds", array(%23:struct(
-    "data": %24:struct(
+  REGISTER_DEF %r5533:register(6, "core.cacheLineManager.flushIdx", type.array(reg[#32'd6]))
+  REGISTER_DEF %r5534:register(2, "core.cacheLineManager.flushAssocIdx", type.array(reg[#32'd2]))
+  REGISTER_DEF %r5541:register(78, "core.cacheLineManager.readFwds", type.array(%23:type.struct(
+    "data": %24:type.struct(
       "addr": logic[#32'd20],
       "valid": logic
     ),
     "mask": logic[#32'd4],
     "valid": logic
   )[#32'd3]))
-  REGISTER_DEF %r5557:register(66, "core.cacheLineManager.prefetchExec.pfOp", array(%25:struct(
+  REGISTER_DEF %r5557:register(66, "core.cacheLineManager.prefetchExec.pfOp", type.array(%25:type.struct(
     "addr": logic[#32'd32],
     "valid": logic
   )[#32'd2]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/PrefetchExecutor.sv:38:87-91"]
-  REGISTER_DEF %r5595:register(32, "core.lsu.BLSU_ldResult", "core.lsu.bypassLSU.OUT_ldData", array(reg[#32'd32]))
-  REGISTER_DEF %r5607:register(2, "core.lsu.idxs_r", array(logic[#32'd1][#32'd2]))
-  REGISTER_DEF %r5608:register(1, "core.lsu.genblk1.startIdx", "core.lsu.idx", array(logic[#32'd1]))
-  REGISTER_DEF %r5611:register(2, "core.lsu.selLdSrc_r", array(%26:enum(logic[#32'd1],
+  REGISTER_DEF %r5595:register(32, "core.lsu.BLSU_ldResult", "core.lsu.bypassLSU.OUT_ldData", type.array(reg[#32'd32]))
+  REGISTER_DEF %r5607:register(2, "core.lsu.idxs_r", type.array(logic[#32'd1][#32'd2]))
+  REGISTER_DEF %r5608:register(1, "core.lsu.genblk1.startIdx", "core.lsu.idx", type.array(logic[#32'd1]))
+  REGISTER_DEF %r5611:register(2, "core.lsu.selLdSrc_r", type.array(%26:type.enum(logic[#32'd1],
     "SRC_AGU": #1'd0,
     "SRC_LB": #1'd1
   )[#32'd2]))
-  REGISTER_DEF %r5619:register(404, "core.lsu.ldOps", array(%27:struct(
+  REGISTER_DEF %r5619:register(404, "core.lsu.ldOps", type.array(%27:type.struct(
     "data": logic[#32'd32],
     "dataValid": logic,
     "addr": logic[#32'd32],
@@ -922,7 +925,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "isMMIO": logic,
     "valid": logic
   )[#32'd2][#32'd2]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/LoadStoreUnit.sv:261:22-27"]
-  REGISTER_DEF %r5621:register(368, "core.lsu.stOps", array(%28:struct(
+  REGISTER_DEF %r5621:register(368, "core.lsu.stOps", type.array(%28:type.struct(
     "addr": logic[#32'd32],
     "data": logic[#32'd128],
     "wmask": logic[#32'd16],
@@ -932,23 +935,23 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "id": logic[#32'd2],
     "valid": logic
   )[#32'd2]))
-  REGISTER_DEF %r5622:register(2, "core.lsu.loadWasExtIOBusy", array(reg[#32'd2]))
-  REGISTER_DEF %r5623:register(4, "core.lsu.loadCacheAccessFailed", array(reg[#32'd2][#32'd2]))
+  REGISTER_DEF %r5622:register(2, "core.lsu.loadWasExtIOBusy", type.array(reg[#32'd2]))
+  REGISTER_DEF %r5623:register(4, "core.lsu.loadCacheAccessFailed", type.array(reg[#32'd2][#32'd2]))
   REGISTER_DEF %r5675:register(41, "core.lsu.loadResBuf_0_.OUT_resultUOp",
-    struct(
+    type.struct(
       "result": logic[#32'd32],
       "tagDst": logic[#32'd7],
       "doNotCommit": logic,
       "valid": logic
     ))
   REGISTER_DEF %r5680:register(41, "core.lsu.loadResBuf_1_.OUT_resultUOp",
-    struct(
+    type.struct(
       "result": logic[#32'd32],
       "tagDst": logic[#32'd7],
       "doNotCommit": logic,
       "valid": logic
     ))
-  REGISTER_DEF %r5692:register(356, "core.lsu.loadResBuf_1_.entries", array(%29:struct(
+  REGISTER_DEF %r5692:register(356, "core.lsu.loadResBuf_1_.entries", type.array(%29:type.struct(
     "data": logic[#32'd32],
     "fwdMask": logic[#32'd4],
     "addr": logic[#32'd32],
@@ -961,10 +964,10 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "doNotCommit": logic,
     "valid": logic
   )[#32'd4]))
-  REGISTER_DEF %r5746:register(356, "core.lsu.loadResBuf_0_.entries", array(%29[#32'd4]))
+  REGISTER_DEF %r5746:register(356, "core.lsu.loadResBuf_0_.entries", type.array(%29[#32'd4]))
   REGISTER_DEF %r5810:register(101, "core.lsu.bypassLSU.activeLd", %27)
   REGISTER_DEF %r5812:register(3, "core.lsu.bypassLSU.state",
-    enum(logic[#32'd3],
+    type.enum(logic[#32'd3],
       "IDLE": #3'd0,
       "RQ_LD": #3'd1,
       "RQ_ST": #3'd2,
@@ -972,8 +975,8 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "WAIT_ST": #3'd4,
       "DONE_LD": #3'd5
     ))
-  REGISTER_DEF %r5813:register(2, "core.lsu.bypassLSU.addrLow", array(reg[#32'd2]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/BypassLSU.sv:69:30-37"]
-  REGISTER_DEF %r5818:register(720, "core.sqb.evicted", array(%30:struct(
+  REGISTER_DEF %r5813:register(2, "core.lsu.bypassLSU.addrLow", type.array(reg[#32'd2]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/BypassLSU.sv:69:30-37"]
+  REGISTER_DEF %r5818:register(720, "core.sqb.evicted", type.array(%30:type.struct(
     "data": logic[#32'd128],
     "addr": logic[#32'd30],
     "wmask": logic[#32'd16],
@@ -984,7 +987,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
   )[#32'd4]))
   REGISTER_DEF %r5820:register(180, "core.sqb.fusedUOp_r", %30)  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/StoreQueueBackend.sv:48:9-19"]
   REGISTER_DEF %r5848:register(183, "core.sqb.stAck_r",
-    struct(
+    type.struct(
       "addr": logic[#32'd32],
       "data": logic[#32'd128],
       "wmask": logic[#32'd16],
@@ -993,16 +996,16 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "fail": logic,
       "valid": logic
     ))
-  REGISTER_DEF %r5856:register(16, "core.sq.entryReady_r", array(reg[#32'd16]))
-  REGISTER_DEF %r5858:register(7, "core.sq.baseIndex", array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/StoreQueue.sv:56:22-31"]
-  REGISTER_DEF %r5873:register(1088, "core.sq.entries", array(%31:struct(
+  REGISTER_DEF %r5856:register(16, "core.sq.entryReady_r", type.array(reg[#32'd16]))
+  REGISTER_DEF %r5858:register(7, "core.sq.baseIndex", type.array(logic[#32'd7]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/StoreQueue.sv:56:22-31"]
+  REGISTER_DEF %r5873:register(1088, "core.sq.entries", type.array(%31:type.struct(
     "data": logic[#32'd32],
     "addr": logic[#32'd30],
     "wmask": logic[#32'd4],
     "loaded": logic,
     "addrAvail": logic
   )[#32'd16]))
-  REGISTER_DEF %r5978:register(992, "core.lb.entries", array(%32:struct(
+  REGISTER_DEF %r5978:register(992, "core.lb.entries", type.array(%32:type.struct(
     "storeSqN": logic[#32'd7],
     "sqN": logic[#32'd7],
     "tagDst": logic[#32'd7],
@@ -1016,16 +1019,16 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "hasRsv": logic,
     "valid": logic
   )[#32'd16]))
-  REGISTER_DEF %r5979:register(7, "core.lb.lastBaseIndex", array(logic[#32'd7]))
-  REGISTER_DEF %r5980:register(202, "core.lb.lateLoadUOp", "core.LB_uopLd", "core.lb.OUT_uopLd", "core.loadSelector.IN_aguLd", array(%27[#32'd2]))
+  REGISTER_DEF %r5979:register(7, "core.lb.lastBaseIndex", type.array(logic[#32'd7]))
+  REGISTER_DEF %r5980:register(202, "core.lb.lateLoadUOp", "core.LB_uopLd", "core.lb.OUT_uopLd", "core.loadSelector.IN_aguLd", type.array(%27[#32'd2]))
   REGISTER_DEF %r6007:register(38, "core.lb.comRsv",
-    struct(
+    type.struct(
       "sqN": logic[#32'd7],
       "addr": logic[#32'd30],
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/LoadBuffer.sv:197:13-19"]
   REGISTER_DEF %r6035:register(38, "core.lb.specRsv",
-    struct(
+    type.struct(
       "sqN": logic[#32'd7],
       "addr": logic[#32'd30],
       "valid": logic
@@ -1033,7 +1036,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
   REGISTER_DEF %r6214:register(1, "core.aguPortsGen_1_.agu.pageWalkActive", "core.aguPortsGen_1_.agu.tmq.IN_pwActive", type.base(logic))
   REGISTER_DEF %r6215:register(1, "core.aguPortsGen_1_.agu.pageWalkAccepted", type.base(reg))
   REGISTER_DEF %r6224:register(82, "core.aguPortsGen_1_.agu.TMQ_uop", "core.aguPortsGen_1_.agu.tmq.OUT_uop",
-    struct(
+    type.struct(
       "addr": logic[#32'd32],
       "wmask": logic[#32'd4],
       "signExtend": logic,
@@ -1052,8 +1055,8 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "compressed": logic,
       "valid": logic
     ))
-  REGISTER_DEF %r6231:register(32, "core.aguPortsGen_1_.agu.pageWalkAddr", array(reg[#32'd32]))
-  REGISTER_DEF %r6241:register(328, "core.aguPortsGen_1_.agu.tmq.queue", array(%33:struct(
+  REGISTER_DEF %r6231:register(32, "core.aguPortsGen_1_.agu.pageWalkAddr", type.array(reg[#32'd32]))
+  REGISTER_DEF %r6241:register(328, "core.aguPortsGen_1_.agu.tmq.queue", type.array(%33:type.struct(
     "addr": logic[#32'd32],
     "wmask": logic[#32'd4],
     "signExtend": logic,
@@ -1072,14 +1075,14 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "compressed": logic,
     "valid": logic
   )[#32'd4]))
-  REGISTER_DEF %r6242:register(4, "core.aguPortsGen_1_.agu.tmq.ready", array(reg[#32'd4]))
+  REGISTER_DEF %r6242:register(4, "core.aguPortsGen_1_.agu.tmq.ready", type.array(reg[#32'd4]))
   REGISTER_DEF %r6252:register(1, "core.aguPortsGen_0_.agu.pageWalkActive", "core.aguPortsGen_0_.agu.tmq.IN_pwActive", type.base(logic))
   REGISTER_DEF %r6253:register(1, "core.aguPortsGen_0_.agu.pageWalkAccepted", type.base(reg))
   REGISTER_DEF %r6262:register(82, "core.aguPortsGen_0_.agu.TMQ_uop", "core.aguPortsGen_0_.agu.tmq.OUT_uop", %33)
-  REGISTER_DEF %r6269:register(32, "core.aguPortsGen_0_.agu.pageWalkAddr", array(reg[#32'd32]))
-  REGISTER_DEF %r6279:register(328, "core.aguPortsGen_0_.agu.tmq.queue", array(%33[#32'd4]))
-  REGISTER_DEF %r6280:register(4, "core.aguPortsGen_0_.agu.tmq.ready", array(reg[#32'd4]))
-  REGISTER_DEF %r6290:register(384, "core.dtlb.tlb", array(%34:struct(
+  REGISTER_DEF %r6269:register(32, "core.aguPortsGen_0_.agu.pageWalkAddr", type.array(reg[#32'd32]))
+  REGISTER_DEF %r6279:register(328, "core.aguPortsGen_0_.agu.tmq.queue", type.array(%33[#32'd4]))
+  REGISTER_DEF %r6280:register(4, "core.aguPortsGen_0_.agu.tmq.ready", type.array(reg[#32'd4]))
+  REGISTER_DEF %r6290:register(384, "core.dtlb.tlb", type.array(%34:type.struct(
     "vpn": logic[#32'd19],
     "ppn": logic[#32'd20],
     "isSuper": logic,
@@ -1090,23 +1093,23 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "pageFault": logic,
     "valid": logic
   )[#32'd4][#32'd2]))
-  REGISTER_DEF %r6291:register(4, "core.dtlb.counters", array(reg[#32'd2][#32'd2]))
+  REGISTER_DEF %r6291:register(4, "core.dtlb.counters", type.array(reg[#32'd2][#32'd2]))
   REGISTER_DEF %r6296:register(1, "core.dtlb.ignoreCur", type.base(reg))
-  REGISTER_DEF %r6306:register(1, "core.pageWalker.pageWalkIter", "core.pageWalker.isSuperPage_c", array(reg[#32'd1]))
-  REGISTER_DEF %r6307:register(32, "core.pageWalker.pageWalkAddr", array(reg[#32'd32]))
+  REGISTER_DEF %r6306:register(1, "core.pageWalker.pageWalkIter", "core.pageWalker.isSuperPage_c", type.array(reg[#32'd1]))
+  REGISTER_DEF %r6307:register(32, "core.pageWalker.pageWalkAddr", type.array(reg[#32'd32]))
   REGISTER_DEF %r6309:register(2, "core.pageWalker.state",
-    enum(logic[#32'd2],
+    type.enum(logic[#32'd2],
       "IDLE": #2'd0,
       "WAIT_FOR_LOAD": #2'd1
     ))
   REGISTER_DEF %r6321:register(40, "core.tvalSelect.curTVal",
-    struct(
+    type.struct(
       "tval": logic[#32'd32],
       "sqN": logic[#32'd7],
       "live": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/TValSelect.sv:12:28-35"]
   REGISTER_DEF %r6322:register(1, "core.tvalSelect.invalidateCurTVal", type.base(reg))
-  REGISTER_DEF %r6326:register(450, "core.intPortsGen_2_.genblk4.mul.pl", array(%35:struct(
+  REGISTER_DEF %r6326:register(450, "core.intPortsGen_2_.genblk4.mul.pl", type.array(%35:type.struct(
     "srcA": logic[#32'd32],
     "srcB": logic[#32'd32],
     "res": logic[#32'd64],
@@ -1117,13 +1120,13 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "sqN": logic[#32'd7],
     "valid": logic
   )[#32'd3]))
-  REGISTER_DEF %r6490:register(450, "core.intPortsGen_1_.genblk4.mul.pl", array(%35[#32'd3]))
+  REGISTER_DEF %r6490:register(450, "core.intPortsGen_1_.genblk4.mul.pl", type.array(%35[#32'd3]))
   REGISTER_DEF %r6657:register(2, "core.intPortsGen_0_.genblk7.csr.priv", %9)
-  REGISTER_DEF %r6659:register(64, "core.intPortsGen_0_.genblk7.csr.mcycle", array(reg[#32'd64]))
-  REGISTER_DEF %r6660:register(64, "core.intPortsGen_0_.genblk7.csr.minstret", array(reg[#32'd64]))
-  REGISTER_DEF %r6661:register(1088, "core.intPortsGen_0_.genblk7.csr.mhpmcounter", array(reg[#32'd64][#32'd17]))
+  REGISTER_DEF %r6659:register(64, "core.intPortsGen_0_.genblk7.csr.mcycle", type.array(reg[#32'd64]))
+  REGISTER_DEF %r6660:register(64, "core.intPortsGen_0_.genblk7.csr.minstret", type.array(reg[#32'd64]))
+  REGISTER_DEF %r6661:register(1088, "core.intPortsGen_0_.genblk7.csr.mhpmcounter", type.array(reg[#32'd64][#32'd17]))
   REGISTER_DEF %r6662:register(32, "core.intPortsGen_0_.genblk7.csr.mstatus",
-    struct(
+    type.struct(
       "sd": logic,
       "wpri23": logic[#32'd8],
       "tsr": logic,
@@ -1147,27 +1150,27 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "wpri0": logic
     ))
   REGISTER_DEF %r6663:register(32, "core.intPortsGen_0_.genblk7.csr.mtvec",
-    struct(
+    type.struct(
       "base": logic[#32'd30],
       "mode": logic[#32'd2]
     ))
   REGISTER_DEF %r6664:register(32, "core.intPortsGen_0_.genblk7.csr.stvec",
-    struct(
+    type.struct(
       "base": logic[#32'd30],
       "mode": logic[#32'd2]
     ))
-  REGISTER_DEF %r6665:register(32, "core.intPortsGen_0_.genblk7.csr.mscratch", array(reg[#32'd32]))
-  REGISTER_DEF %r6666:register(32, "core.intPortsGen_0_.genblk7.csr.mepc", array(reg[#32'd32]))
-  REGISTER_DEF %r6667:register(32, "core.intPortsGen_0_.genblk7.csr.mcause", array(reg[#32'd32]))
-  REGISTER_DEF %r6668:register(32, "core.intPortsGen_0_.genblk7.csr.mtval", array(reg[#32'd32]))
-  REGISTER_DEF %r6669:register(16, "core.intPortsGen_0_.genblk7.csr.medeleg", array(reg[#32'd16]))
-  REGISTER_DEF %r6670:register(16, "core.intPortsGen_0_.genblk7.csr.mideleg", array(reg[#32'd16]))
-  REGISTER_DEF %r6671:register(16, "core.intPortsGen_0_.genblk7.csr.mip", array(reg[#32'd16]))
-  REGISTER_DEF %r6672:register(16, "core.intPortsGen_0_.genblk7.csr.mie", array(reg[#32'd16]))
-  REGISTER_DEF %r6673:register(32, "core.intPortsGen_0_.genblk7.csr.mcounteren", array(reg[#32'd32]))
-  REGISTER_DEF %r6674:register(32, "core.intPortsGen_0_.genblk7.csr.mcountinhibit", array(reg[#32'd32]))
+  REGISTER_DEF %r6665:register(32, "core.intPortsGen_0_.genblk7.csr.mscratch", type.array(reg[#32'd32]))
+  REGISTER_DEF %r6666:register(32, "core.intPortsGen_0_.genblk7.csr.mepc", type.array(reg[#32'd32]))
+  REGISTER_DEF %r6667:register(32, "core.intPortsGen_0_.genblk7.csr.mcause", type.array(reg[#32'd32]))
+  REGISTER_DEF %r6668:register(32, "core.intPortsGen_0_.genblk7.csr.mtval", type.array(reg[#32'd32]))
+  REGISTER_DEF %r6669:register(16, "core.intPortsGen_0_.genblk7.csr.medeleg", type.array(reg[#32'd16]))
+  REGISTER_DEF %r6670:register(16, "core.intPortsGen_0_.genblk7.csr.mideleg", type.array(reg[#32'd16]))
+  REGISTER_DEF %r6671:register(16, "core.intPortsGen_0_.genblk7.csr.mip", type.array(reg[#32'd16]))
+  REGISTER_DEF %r6672:register(16, "core.intPortsGen_0_.genblk7.csr.mie", type.array(reg[#32'd16]))
+  REGISTER_DEF %r6673:register(32, "core.intPortsGen_0_.genblk7.csr.mcounteren", type.array(reg[#32'd32]))
+  REGISTER_DEF %r6674:register(32, "core.intPortsGen_0_.genblk7.csr.mcountinhibit", type.array(reg[#32'd32]))
   REGISTER_DEF %r6675:register(32, "core.intPortsGen_0_.genblk7.csr.menvcfg",
-    struct(
+    type.struct(
       "wpri1": logic[#32'd24],
       "cbze": logic,
       "cbcfe": logic,
@@ -1176,7 +1179,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "fiom": logic
     ))
   REGISTER_DEF %r6676:register(32, "core.intPortsGen_0_.genblk7.csr.senvcfg",
-    struct(
+    type.struct(
       "wpri1": logic[#32'd24],
       "cbze": logic,
       "cbcfe": logic,
@@ -1184,22 +1187,22 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "wpri0": logic[#32'd3],
       "fiom": logic
     ))
-  REGISTER_DEF %r6677:register(32, "core.intPortsGen_0_.genblk7.csr.scounteren", array(reg[#32'd32]))
-  REGISTER_DEF %r6678:register(32, "core.intPortsGen_0_.genblk7.csr.sepc", array(reg[#32'd32]))
-  REGISTER_DEF %r6679:register(32, "core.intPortsGen_0_.genblk7.csr.sscratch", array(reg[#32'd32]))
-  REGISTER_DEF %r6680:register(32, "core.intPortsGen_0_.genblk7.csr.scause", array(reg[#32'd32]))
-  REGISTER_DEF %r6681:register(32, "core.intPortsGen_0_.genblk7.csr.stval", array(reg[#32'd32]))
+  REGISTER_DEF %r6677:register(32, "core.intPortsGen_0_.genblk7.csr.scounteren", type.array(reg[#32'd32]))
+  REGISTER_DEF %r6678:register(32, "core.intPortsGen_0_.genblk7.csr.sepc", type.array(reg[#32'd32]))
+  REGISTER_DEF %r6679:register(32, "core.intPortsGen_0_.genblk7.csr.sscratch", type.array(reg[#32'd32]))
+  REGISTER_DEF %r6680:register(32, "core.intPortsGen_0_.genblk7.csr.scause", type.array(reg[#32'd32]))
+  REGISTER_DEF %r6681:register(32, "core.intPortsGen_0_.genblk7.csr.stval", type.array(reg[#32'd32]))
   REGISTER_DEF %r6682:register(1, "core.intPortsGen_0_.genblk7.csr.misa_X", type.base(reg))
   REGISTER_DEF %r6683:register(32, "core.intPortsGen_0_.genblk7.csr.satp",
-    struct(
+    type.struct(
       "mode": logic,
       "asid": logic[#32'd9],
       "ppn": logic[#32'd22]
     ))
-  REGISTER_DEF %r6684:register(31, "core.intPortsGen_0_.genblk7.csr.retvec", array(reg[#32'd31]))
-  REGISTER_DEF %r6706:register(32, "core.intPortsGen_0_.genblk7.csr.wdata", "core.intPortsGen_0_.genblk7.csr.temp", array(reg[#32'd32]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/CSR.sv:832:35-40"]
+  REGISTER_DEF %r6684:register(31, "core.intPortsGen_0_.genblk7.csr.retvec", type.array(reg[#32'd31]))
+  REGISTER_DEF %r6706:register(32, "core.intPortsGen_0_.genblk7.csr.wdata", "core.intPortsGen_0_.genblk7.csr.temp", type.array(reg[#32'd32]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/CSR.sv:832:35-40"]
   REGISTER_DEF %r6708:register(183, "core.intPortsGen_0_.genblk2.div.uop",
-    struct(
+    type.struct(
       "srcA": logic[#32'd32],
       "srcB": logic[#32'd32],
       "pc": logic[#32'd32],
@@ -1211,7 +1214,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "tagDst": logic[#32'd7],
       "sqN": logic[#32'd7],
       "fetchID": logic[#32'd5],
-      "bpi": %36:struct(
+      "bpi": %36:type.struct(
         "taken": logic
       ),
       "storeSqN": logic[#32'd7],
@@ -1220,28 +1223,28 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "compressed": logic,
       "valid": logic
     ))
-  REGISTER_DEF %r6709:register(6, "core.intPortsGen_0_.genblk2.div.cnt", array(reg[#32'd6]))
-  REGISTER_DEF %r6710:register(65, "core.intPortsGen_0_.genblk2.div.r", array(reg[#32'd65]))
-  REGISTER_DEF %r6711:register(32, "core.intPortsGen_0_.genblk2.div.d", array(reg[#32'd32]))
+  REGISTER_DEF %r6709:register(6, "core.intPortsGen_0_.genblk2.div.cnt", type.array(reg[#32'd6]))
+  REGISTER_DEF %r6710:register(65, "core.intPortsGen_0_.genblk2.div.r", type.array(reg[#32'd65]))
+  REGISTER_DEF %r6711:register(32, "core.intPortsGen_0_.genblk2.div.d", type.array(reg[#32'd32]))
   REGISTER_DEF %r6712:register(1, "core.intPortsGen_0_.genblk2.div.invert", type.base(reg))
   REGISTER_DEF %r6715:register(1, "core.intPortsGen_0_.genblk2.div.running", type.base(reg))
   REGISTER_DEF %r6883:register(40, "core.stDataLd.genblk1_0_.uopIQ",
-    struct(
+    type.struct(
       "data": logic[#32'd32],
       "storeSqN": logic[#32'd7],
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/StoreDataLoad.sv:41:45-50"]
-  REGISTER_DEF %r6884:register(2, "core.stDataLd.genblk1_0_.offs", array(logic[#32'd2]))
+  REGISTER_DEF %r6884:register(2, "core.stDataLd.genblk1_0_.offs", type.array(logic[#32'd2]))
   REGISTER_DEF %r6885:register(1, "core.stDataLd.genblk1_0_.regFileLookup", type.base(logic))
   REGISTER_DEF %r6888:register(40, "core.stDataLd.genblk1_1_.uopIQ",
-    struct(
+    type.struct(
       "data": logic[#32'd32],
       "storeSqN": logic[#32'd7],
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/StoreDataLoad.sv:41:45-50"]
-  REGISTER_DEF %r6889:register(2, "core.stDataLd.genblk1_1_.offs", array(logic[#32'd2]))
+  REGISTER_DEF %r6889:register(2, "core.stDataLd.genblk1_1_.offs", type.array(logic[#32'd2]))
   REGISTER_DEF %r6890:register(1, "core.stDataLd.genblk1_1_.regFileLookup", type.base(logic))
-  REGISTER_DEF %r6938:register(915, "core.ld.outUOpReg", array(%37:struct(
+  REGISTER_DEF %r6938:register(915, "core.ld.outUOpReg", type.array(%37:type.struct(
     "srcA": logic[#32'd32],
     "srcB": logic[#32'd32],
     "pc": logic[#32'd32],
@@ -1260,19 +1263,19 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "compressed": logic,
     "valid": logic
   )[#32'd5]))
-  REGISTER_DEF %r6939:register(10, "core.ld.operandIsReg", array(logic[#32'd2][#32'd5]))
-  REGISTER_DEF %r6967:register(2048, "core.rf.mem", array(reg[#32'd32][#32'd64]))
-  REGISTER_DEF %r6974:register(6, "core.rfMux.genblk1.compReadIdx_r", array(logic[#32'd3][#32'd2]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/RFReadMux.sv:32:53-66"]
-  REGISTER_DEF %r7029:register(144, "core.genblk2_1_.iqStD.queue", array(%38:struct(
+  REGISTER_DEF %r6939:register(10, "core.ld.operandIsReg", type.array(logic[#32'd2][#32'd5]))
+  REGISTER_DEF %r6967:register(2048, "core.rf.mem", type.array(reg[#32'd32][#32'd64]))
+  REGISTER_DEF %r6974:register(6, "core.rfMux.genblk1.compReadIdx_r", type.array(logic[#32'd3][#32'd2]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/RFReadMux.sv:32:53-66"]
+  REGISTER_DEF %r7029:register(144, "core.genblk2_1_.iqStD.queue", type.array(%38:type.struct(
     "offs": logic[#32'd2],
     "avail": logic[#32'd2],
     "tags": logic[#32'd7][#32'd1],
     "storeSqN": logic[#32'd7]
   )[#32'd8]))
-  REGISTER_DEF %r7030:register(4, "core.genblk2_1_.iqStD.insertIndex", array(reg[#32'd4]))
-  REGISTER_DEF %r7096:register(144, "core.genblk2_0_.iqStD.queue", array(%38[#32'd8]))
-  REGISTER_DEF %r7097:register(4, "core.genblk2_0_.iqStD.insertIndex", array(reg[#32'd4]))
-  REGISTER_DEF %r7163:register(544, "core.genblk1_4_.iq.queue", array(%39:struct(
+  REGISTER_DEF %r7030:register(4, "core.genblk2_1_.iqStD.insertIndex", type.array(reg[#32'd4]))
+  REGISTER_DEF %r7096:register(144, "core.genblk2_0_.iqStD.queue", type.array(%38[#32'd8]))
+  REGISTER_DEF %r7097:register(4, "core.genblk2_0_.iqStD.insertIndex", type.array(reg[#32'd4]))
+  REGISTER_DEF %r7163:register(544, "core.genblk1_4_.iq.queue", type.array(%39:type.struct(
     "imm": logic[#32'd12],
     "avail": logic[#32'd1],
     "tags": logic[#32'd7][#32'd1],
@@ -1287,14 +1290,14 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "fu": %11,
     "compressed": logic
   )[#32'd8]))
-  REGISTER_DEF %r7164:register(4, "core.genblk1_4_.iq.insertIndex", array(reg[#32'd4]))
-  REGISTER_DEF %r7165:register(33, "core.genblk1_4_.iq.reservedWBs", array(reg[#32'd33]))
-  REGISTER_DEF %r7167:register(32, "core.genblk1_4_.iq.newAvail_r", array(reg[#32'd1][#32'd8][#32'd4]))
-  REGISTER_DEF %r7273:register(544, "core.genblk1_3_.iq.queue", array(%39[#32'd8]))
-  REGISTER_DEF %r7274:register(4, "core.genblk1_3_.iq.insertIndex", array(reg[#32'd4]))
-  REGISTER_DEF %r7275:register(33, "core.genblk1_3_.iq.reservedWBs", array(reg[#32'd33]))
-  REGISTER_DEF %r7277:register(32, "core.genblk1_3_.iq.newAvail_r", array(reg[#32'd1][#32'd8][#32'd4]))
-  REGISTER_DEF %r7383:register(800, "core.genblk1_2_.iq.queue", array(%40:struct(
+  REGISTER_DEF %r7164:register(4, "core.genblk1_4_.iq.insertIndex", type.array(reg[#32'd4]))
+  REGISTER_DEF %r7165:register(33, "core.genblk1_4_.iq.reservedWBs", type.array(reg[#32'd33]))
+  REGISTER_DEF %r7167:register(32, "core.genblk1_4_.iq.newAvail_r", type.array(reg[#32'd1][#32'd8][#32'd4]))
+  REGISTER_DEF %r7273:register(544, "core.genblk1_3_.iq.queue", type.array(%39[#32'd8]))
+  REGISTER_DEF %r7274:register(4, "core.genblk1_3_.iq.insertIndex", type.array(reg[#32'd4]))
+  REGISTER_DEF %r7275:register(33, "core.genblk1_3_.iq.reservedWBs", type.array(reg[#32'd33]))
+  REGISTER_DEF %r7277:register(32, "core.genblk1_3_.iq.newAvail_r", type.array(reg[#32'd1][#32'd8][#32'd4]))
+  REGISTER_DEF %r7383:register(800, "core.genblk1_2_.iq.queue", type.array(%40:type.struct(
     "imm": logic[#32'd36],
     "avail": logic[#32'd2],
     "tags": logic[#32'd7][#32'd2],
@@ -1309,34 +1312,34 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "fu": %11,
     "compressed": logic
   )[#32'd8]))
-  REGISTER_DEF %r7384:register(4, "core.genblk1_2_.iq.insertIndex", array(reg[#32'd4]))
-  REGISTER_DEF %r7385:register(33, "core.genblk1_2_.iq.reservedWBs", array(reg[#32'd33]))
-  REGISTER_DEF %r7387:register(64, "core.genblk1_2_.iq.newAvail_r", array(reg[#32'd2][#32'd8][#32'd4]))
-  REGISTER_DEF %r7493:register(800, "core.genblk1_1_.iq.queue", array(%40[#32'd8]))
-  REGISTER_DEF %r7494:register(4, "core.genblk1_1_.iq.insertIndex", array(reg[#32'd4]))
-  REGISTER_DEF %r7495:register(33, "core.genblk1_1_.iq.reservedWBs", array(reg[#32'd33]))
-  REGISTER_DEF %r7497:register(64, "core.genblk1_1_.iq.newAvail_r", array(reg[#32'd2][#32'd8][#32'd4]))
-  REGISTER_DEF %r7603:register(800, "core.genblk1_0_.iq.queue", array(%40[#32'd8]))
-  REGISTER_DEF %r7604:register(4, "core.genblk1_0_.iq.insertIndex", array(reg[#32'd4]))
-  REGISTER_DEF %r7605:register(33, "core.genblk1_0_.iq.reservedWBs", array(reg[#32'd33]))
-  REGISTER_DEF %r7607:register(64, "core.genblk1_0_.iq.newAvail_r", array(reg[#32'd2][#32'd8][#32'd4]))
+  REGISTER_DEF %r7384:register(4, "core.genblk1_2_.iq.insertIndex", type.array(reg[#32'd4]))
+  REGISTER_DEF %r7385:register(33, "core.genblk1_2_.iq.reservedWBs", type.array(reg[#32'd33]))
+  REGISTER_DEF %r7387:register(64, "core.genblk1_2_.iq.newAvail_r", type.array(reg[#32'd2][#32'd8][#32'd4]))
+  REGISTER_DEF %r7493:register(800, "core.genblk1_1_.iq.queue", type.array(%40[#32'd8]))
+  REGISTER_DEF %r7494:register(4, "core.genblk1_1_.iq.insertIndex", type.array(reg[#32'd4]))
+  REGISTER_DEF %r7495:register(33, "core.genblk1_1_.iq.reservedWBs", type.array(reg[#32'd33]))
+  REGISTER_DEF %r7497:register(64, "core.genblk1_1_.iq.newAvail_r", type.array(reg[#32'd2][#32'd8][#32'd4]))
+  REGISTER_DEF %r7603:register(800, "core.genblk1_0_.iq.queue", type.array(%40[#32'd8]))
+  REGISTER_DEF %r7604:register(4, "core.genblk1_0_.iq.insertIndex", type.array(reg[#32'd4]))
+  REGISTER_DEF %r7605:register(33, "core.genblk1_0_.iq.reservedWBs", type.array(reg[#32'd33]))
+  REGISTER_DEF %r7607:register(64, "core.genblk1_0_.iq.newAvail_r", type.array(reg[#32'd2][#32'd8][#32'd4]))
   REGISTER_DEF %r7736:register(1, "core.rn.failSc", type.base(reg))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Rename.sv:90:39-45"]
-  REGISTER_DEF %r7737:register(4, "core.rn.TB_tagsValid", "core.rn.tb.OUT_issueTagsValid", array(reg[#32'd4]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Rename.sv:98:15-27"]
-  REGISTER_DEF %r7743:register(24, "core.rn.TB_tags", "core.rn.tb.OUT_issueTags", array(logic[#32'd6][#32'd4]))
-  REGISTER_DEF %r7750:register(7, "core.rn.counterStoreSqN", array(logic[#32'd7]))
-  REGISTER_DEF %r7751:register(7, "core.rn.counterLoadSqN", array(logic[#32'd7]))
-  REGISTER_DEF %r7769:register(2, "core.rn.scheduler.prio_r", array(logic[#32'd2]))
-  REGISTER_DEF %r7869:register(64, "core.rn.tb.free", "core.rn.tb.penc.IN_data", "core.rn.tb.penc.freePadded", array(logic[#32'd64]))
-  REGISTER_DEF %r7870:register(64, "core.rn.tb.freeCom", array(logic[#32'd64]))
+  REGISTER_DEF %r7737:register(4, "core.rn.TB_tagsValid", "core.rn.tb.OUT_issueTagsValid", type.array(reg[#32'd4]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/Rename.sv:98:15-27"]
+  REGISTER_DEF %r7743:register(24, "core.rn.TB_tags", "core.rn.tb.OUT_issueTags", type.array(logic[#32'd6][#32'd4]))
+  REGISTER_DEF %r7750:register(7, "core.rn.counterStoreSqN", type.array(logic[#32'd7]))
+  REGISTER_DEF %r7751:register(7, "core.rn.counterLoadSqN", type.array(logic[#32'd7]))
+  REGISTER_DEF %r7769:register(2, "core.rn.scheduler.prio_r", type.array(logic[#32'd2]))
+  REGISTER_DEF %r7869:register(64, "core.rn.tb.free", "core.rn.tb.penc.IN_data", "core.rn.tb.penc.freePadded", type.array(logic[#32'd64]))
+  REGISTER_DEF %r7870:register(64, "core.rn.tb.freeCom", type.array(logic[#32'd64]))
   REGISTER_DEF %r7871:register(1, "core.rn.tb.mispredWait", type.base(reg))
-  REGISTER_DEF %r8521:register(224, "core.rn.rt.comTag", array(logic[#32'd7][#32'd32]))
-  REGISTER_DEF %r8522:register(224, "core.rn.rt.specTag", array(logic[#32'd7][#32'd32]))
-  REGISTER_DEF %r8523:register(64, "core.rn.rt.tagAvail", array(reg[#32'd64]))
-  REGISTER_DEF %r8550:register(31, "core.ifetch.BP_curRetAddr", "core.ifetch.bp.OUT_curRetAddr", "core.ifetch.bp.retStack.OUT_curRetAddr", "core.ifetch.BP_lateRetAddr", "core.ifetch.ifp.IN_lateRetAddr", "core.ifetch.bp.OUT_lateRetAddr", "core.ifetch.bp.retStack.OUT_lateRetAddr", array(reg[#32'd31]))
-  REGISTER_DEF %r8551:register(5, "core.ifetch.BP_rIdx", "core.ifetch.ifp.IN_rIdx", "core.ifetch.bp.OUT_rIdx", "core.ifetch.bp.RET_idx", "core.ifetch.bp.retStack.OUT_curIdx", array(logic[#32'd5]))
-  REGISTER_DEF %r8559:register(5, "core.ifetch.BPF_writeAddr", "core.ifetch.ifp.OUT_bpFileAddr", "core.ifetch.ifp.fetchID", "core.ifetch.bp.IN_fetchID", "core.ifetch.bp.retStack.IN_fetchID", "core.ifetch.bp.bpFile.IN_waddr", array(logic[#32'd5][#32'd1]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetch.sv:99:17-30"]
+  REGISTER_DEF %r8521:register(224, "core.rn.rt.comTag", type.array(logic[#32'd7][#32'd32]))
+  REGISTER_DEF %r8522:register(224, "core.rn.rt.specTag", type.array(logic[#32'd7][#32'd32]))
+  REGISTER_DEF %r8523:register(64, "core.rn.rt.tagAvail", type.array(reg[#32'd64]))
+  REGISTER_DEF %r8550:register(31, "core.ifetch.BP_curRetAddr", "core.ifetch.bp.OUT_curRetAddr", "core.ifetch.bp.retStack.OUT_curRetAddr", "core.ifetch.BP_lateRetAddr", "core.ifetch.ifp.IN_lateRetAddr", "core.ifetch.bp.OUT_lateRetAddr", "core.ifetch.bp.retStack.OUT_lateRetAddr", type.array(reg[#32'd31]))
+  REGISTER_DEF %r8551:register(5, "core.ifetch.BP_rIdx", "core.ifetch.ifp.IN_rIdx", "core.ifetch.bp.OUT_rIdx", "core.ifetch.bp.RET_idx", "core.ifetch.bp.retStack.OUT_curIdx", type.array(logic[#32'd5]))
+  REGISTER_DEF %r8559:register(5, "core.ifetch.BPF_writeAddr", "core.ifetch.ifp.OUT_bpFileAddr", "core.ifetch.ifp.fetchID", "core.ifetch.bp.IN_fetchID", "core.ifetch.bp.retStack.IN_fetchID", "core.ifetch.bp.bpFile.IN_waddr", type.array(logic[#32'd5][#32'd1]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetch.sv:99:17-30"]
   REGISTER_DEF %r8561:register(76, "core.ifetch.BH_btUpdate", "core.ifetch.ifp.OUT_btUpdate", "core.ifetch.ifp.branchHandler.OUT_btUpdate",
-    struct(
+    type.struct(
       "src": logic[#32'd32],
       "dst": logic[#32'd32],
       "fetchStartOffs": logic[#32'd3],
@@ -1350,23 +1353,23 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
   REGISTER_DEF %r8564:register(1, "core.ifetch.waitForInterrupt", type.base(reg))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetch.sv:120:25-41"]
   REGISTER_DEF %r8565:register(1, "core.ifetch.issuedInterrupt", type.base(reg))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetch.sv:120:46-61"]
   REGISTER_DEF %r8570:register(1, "core.ifetch.pcFileWriteEn", "core.ifetch.pcFile.IN_we", "core.ifetch.ifp.OUT_pcFileWE", type.base(logic))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetch.sv:155:19-32"]
-  REGISTER_DEF %r8571:register(5, "core.ifetch.PCF_writeAddr", "core.ifetch.pcFile.IN_waddr", "core.ifetch.ifp.OUT_pcFileAddr", array(logic[#32'd5]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetch.sv:156:21-34"]
+  REGISTER_DEF %r8571:register(5, "core.ifetch.PCF_writeAddr", "core.ifetch.pcFile.IN_waddr", "core.ifetch.ifp.OUT_pcFileAddr", type.array(logic[#32'd5]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetch.sv:156:21-34"]
   REGISTER_DEF %r8572:register(35, "core.ifetch.PCF_writeData", "core.ifetch.pcFile.IN_wdata", "core.ifetch.ifp.OUT_pcFileEntry",
-    struct(
+    type.struct(
       "pc": logic[#32'd31],
       "branchPos": logic[#32'd3],
       "bpi": %36
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetch.sv:157:22-35"]
-  REGISTER_DEF %r8576:register(105, "core.ifetch.pcFile.OUT_rdata", array(reg[#32'd35][#32'd3]))
-  REGISTER_DEF %r8577:register(12, "core.ifetch.wfiCount", array(reg[#32'd12]))
-  REGISTER_DEF %r8580:register(1120, "core.ifetch.pcFile.mem", array(reg[#32'd35][#32'd32]))
+  REGISTER_DEF %r8576:register(105, "core.ifetch.pcFile.OUT_rdata", type.array(reg[#32'd35][#32'd3]))
+  REGISTER_DEF %r8577:register(12, "core.ifetch.wfiCount", type.array(reg[#32'd12]))
+  REGISTER_DEF %r8580:register(1120, "core.ifetch.pcFile.mem", type.array(reg[#32'd35][#32'd32]))
   REGISTER_DEF %r8590:register(120, "core.ifetch.ifp.fetch1", "core.ifetch.ifp.branchHandler.IN_op",
-    struct(
+    type.struct(
       "pc": logic[#32'd32],
       "fetchID": logic[#32'd5],
       "fetchFault": %8,
       "lastValid": logic[#32'd3],
-      "predBr": %41:struct(
+      "predBr": %41:type.struct(
         "dst": logic[#32'd31],
         "offs": logic[#32'd3],
         "compr": logic,
@@ -1381,7 +1384,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetchPipeline.sv:98:12-18"]
   REGISTER_DEF %r8596:register(120, "core.ifetch.ifp.fetch0",
-    struct(
+    type.struct(
       "pc": logic[#32'd32],
       "fetchID": logic[#32'd5],
       "fetchFault": %8,
@@ -1392,14 +1395,14 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetchPipeline.sv:141:20-26"]
   REGISTER_DEF %r8599:register(2, "core.ifetch.ifp.flushState",
-    enum(logic[#32'd2],
+    type.enum(logic[#32'd2],
       "FLUSH_IDLE": #2'd0,
       "FLUSH_QUEUED": #2'd1,
       "FLUSH_ACTIVE": #2'd2,
       "FLUSH_FINALIZE": #2'd3
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetchPipeline.sv:157:9-19"]
   REGISTER_DEF %r8601:register(28, "core.ifetch.ifp.TLB_res",
-    struct(
+    type.struct(
       "ppn": logic[#32'd20],
       "pageFault": logic,
       "accessFault": logic,
@@ -1408,20 +1411,20 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "user": logic,
       "hit": logic
     ))
-  REGISTER_DEF %r8604:register(2, "core.ifetch.ifp.assocCnt", array(logic[#32'd2]))
-  REGISTER_DEF %r8621:register(2, "core.ifetch.ifp.flushAssocIter", array(logic[#32'd2]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetchPipeline.sv:400:25-39"]
-  REGISTER_DEF %r8622:register(6, "core.ifetch.ifp.flushAddrIter", array(logic[#32'd6]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetchPipeline.sv:401:25-38"]
+  REGISTER_DEF %r8604:register(2, "core.ifetch.ifp.assocCnt", type.array(logic[#32'd2]))
+  REGISTER_DEF %r8621:register(2, "core.ifetch.ifp.flushAssocIter", type.array(logic[#32'd2]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetchPipeline.sv:400:25-39"]
+  REGISTER_DEF %r8622:register(6, "core.ifetch.ifp.flushAddrIter", type.array(logic[#32'd6]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/IFetchPipeline.sv:401:25-38"]
   REGISTER_DEF %r8627:register(1, "core.ifetch.ifp.outFIFO.OUT_valid", "core.ifetch.ifp.outFIFO.outValidReg", type.base(logic))
-  REGISTER_DEF %r8628:register(204, "core.ifetch.ifp.outFIFO.OUT_data", "core.ifetch.ifp.outFIFO.outDataReg", array(logic[#32'd204]))
-  REGISTER_DEF %r8635:register(816, "core.ifetch.ifp.outFIFO.mem", array(logic[#32'd204][#32'd4]))
-  REGISTER_DEF %r8636:register(2, "core.ifetch.ifp.outFIFO.indexIn", array(logic[#32'd2]))
-  REGISTER_DEF %r8637:register(2, "core.ifetch.ifp.outFIFO.indexOut", array(logic[#32'd2]))
+  REGISTER_DEF %r8628:register(204, "core.ifetch.ifp.outFIFO.OUT_data", "core.ifetch.ifp.outFIFO.outDataReg", type.array(logic[#32'd204]))
+  REGISTER_DEF %r8635:register(816, "core.ifetch.ifp.outFIFO.mem", type.array(logic[#32'd204][#32'd4]))
+  REGISTER_DEF %r8636:register(2, "core.ifetch.ifp.outFIFO.indexIn", type.array(logic[#32'd2]))
+  REGISTER_DEF %r8637:register(2, "core.ifetch.ifp.outFIFO.indexOut", type.array(logic[#32'd2]))
   REGISTER_DEF %r8638:register(1, "core.ifetch.ifp.outFIFO.fullCond", type.base(logic))
-  REGISTER_DEF %r8648:register(384, "core.ifetch.ifp.itlb.tlb", array(%34[#32'd4][#32'd2]))
-  REGISTER_DEF %r8649:register(4, "core.ifetch.ifp.itlb.counters", array(reg[#32'd2][#32'd2]))
+  REGISTER_DEF %r8648:register(384, "core.ifetch.ifp.itlb.tlb", type.array(%34[#32'd4][#32'd2]))
+  REGISTER_DEF %r8649:register(4, "core.ifetch.ifp.itlb.counters", type.array(reg[#32'd2][#32'd2]))
   REGISTER_DEF %r8654:register(1, "core.ifetch.ifp.itlb.ignoreCur", type.base(reg))
-  REGISTER_DEF %r8669:register(442, "core.ifetch.ifp.instrAligner.prev_r", array(%42:struct(
-    "op": %43:struct(
+  REGISTER_DEF %r8669:register(442, "core.ifetch.ifp.instrAligner.prev_r", type.array(%42:type.struct(
+    "op": %43:type.struct(
       "pc": logic[#32'd28],
       "fetchID": logic[#32'd5],
       "fetchFault": %8,
@@ -1436,13 +1439,13 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "start": logic[#32'd8],
     "start32": logic[#32'd8]
   )[#32'd2]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/InstrAligner.sv:42:27-33"]
-  REGISTER_DEF %r9016:register(16, "core.ifetch.ifp.branchHandler.lastInstr", array(logic[#32'd16]))
-  REGISTER_DEF %r9017:register(32, "core.ifetch.ifp.branchHandler.lastInstrPC", array(logic[#32'd32]))
+  REGISTER_DEF %r9016:register(16, "core.ifetch.ifp.branchHandler.lastInstr", type.array(logic[#32'd16]))
+  REGISTER_DEF %r9017:register(32, "core.ifetch.ifp.branchHandler.lastInstrPC", type.array(logic[#32'd32]))
   REGISTER_DEF %r9018:register(1, "core.ifetch.ifp.branchHandler.lastInstrValid", type.base(logic))
-  REGISTER_DEF %r9062:register(64, "core.ifetch.bp.history", array(logic[#32'd64]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/BranchPredictor.sv:46:24-31"]
-  REGISTER_DEF %r9067:register(80, "core.ifetch.bp.bpFileRData", "core.ifetch.bp.bpFile.OUT_rdata", array(reg[#32'd80][#32'd1]))
+  REGISTER_DEF %r9062:register(64, "core.ifetch.bp.history", type.array(logic[#32'd64]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/BranchPredictor.sv:46:24-31"]
+  REGISTER_DEF %r9067:register(80, "core.ifetch.bp.bpFileRData", "core.ifetch.bp.bpFile.OUT_rdata", type.array(reg[#32'd80][#32'd1]))
   REGISTER_DEF %r9071:register(16, "core.ifetch.bp.recovery",
-    struct(
+    type.struct(
       "tgtSpec": %4,
       "fetchID": logic[#32'd5],
       "fetchOffs": logic[#32'd3],
@@ -1450,148 +1453,148 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "histAct": %6,
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/BranchPredictor.sv:86:61-69"]
-  REGISTER_DEF %r9072:register(31, "core.ifetch.bp.pcReg", array(reg[#32'd31]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/BranchPredictor.sv:102:14-19"]
+  REGISTER_DEF %r9072:register(31, "core.ifetch.bp.pcReg", type.array(reg[#32'd31]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/BranchPredictor.sv:102:14-19"]
   REGISTER_DEF %r9073:register(1, "core.ifetch.bp.ignorePred", type.base(reg))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/BranchPredictor.sv:105:9-19"]
-  REGISTER_DEF %r9076:register(31, "core.ifetch.bp.pcRegNoInc", "core.ifetch.bp.retStack.IN_lastPC", array(logic[#32'd31]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/BranchPredictor.sv:120:23-33"]
+  REGISTER_DEF %r9076:register(31, "core.ifetch.bp.pcRegNoInc", "core.ifetch.bp.retStack.IN_lastPC", type.array(logic[#32'd31]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/BranchPredictor.sv:120:23-33"]
   REGISTER_DEF %r9077:register(41, "core.ifetch.bp.RET_br", "core.ifetch.bp.retStack.OUT_predBr", %41)  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/BranchPredictor.sv:123:59-65"]
   REGISTER_DEF %r9079:register(10, "core.ifetch.bp.bpUpdateActive",
-    struct(
+    type.struct(
       "fetchOffs": logic[#32'd3],
       "fetchID": logic[#32'd5],
       "branchTaken": logic,
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/BranchPredictor.sv:167:20-34"]
   REGISTER_DEF %r9095:register(1, "core.ifetch.bp.updFIFO.OUT_valid", "core.ifetch.bp.updFIFO.outValidReg", type.base(logic))
-  REGISTER_DEF %r9096:register(9, "core.ifetch.bp.updFIFO.OUT_data", "core.ifetch.bp.updFIFO.outDataReg", array(logic[#32'd9]))
-  REGISTER_DEF %r9097:register(36, "core.ifetch.bp.updFIFO.mem", array(logic[#32'd9][#32'd4]))
-  REGISTER_DEF %r9098:register(2, "core.ifetch.bp.updFIFO.indexIn", array(logic[#32'd2]))
-  REGISTER_DEF %r9099:register(2, "core.ifetch.bp.updFIFO.indexOut", array(logic[#32'd2]))
+  REGISTER_DEF %r9096:register(9, "core.ifetch.bp.updFIFO.OUT_data", "core.ifetch.bp.updFIFO.outDataReg", type.array(logic[#32'd9]))
+  REGISTER_DEF %r9097:register(36, "core.ifetch.bp.updFIFO.mem", type.array(logic[#32'd9][#32'd4]))
+  REGISTER_DEF %r9098:register(2, "core.ifetch.bp.updFIFO.indexIn", type.array(logic[#32'd2]))
+  REGISTER_DEF %r9099:register(2, "core.ifetch.bp.updFIFO.indexOut", type.array(logic[#32'd2]))
   REGISTER_DEF %r9100:register(1, "core.ifetch.bp.updFIFO.fullCond", type.base(logic))
-  REGISTER_DEF %r9107:register(992, "core.ifetch.bp.retStack.rstack", array(reg[#32'd31][#32'd32]))
-  REGISTER_DEF %r9110:register(4, "core.ifetch.bp.retStack.qindex_r", array(reg[#32'd4]))
-  REGISTER_DEF %r9111:register(4, "core.ifetch.bp.retStack.qindexEnd_r", array(reg[#32'd4]))
-  REGISTER_DEF %r9114:register(352, "core.ifetch.bp.retStack.rrqueue", array(%44:struct(
+  REGISTER_DEF %r9107:register(992, "core.ifetch.bp.retStack.rstack", type.array(reg[#32'd31][#32'd32]))
+  REGISTER_DEF %r9110:register(4, "core.ifetch.bp.retStack.qindex_r", type.array(reg[#32'd4]))
+  REGISTER_DEF %r9111:register(4, "core.ifetch.bp.retStack.qindexEnd_r", type.array(reg[#32'd4]))
+  REGISTER_DEF %r9114:register(352, "core.ifetch.bp.retStack.rrqueue", type.array(%44:type.struct(
     "addr": logic[#32'd31],
     "idx": logic[#32'd5],
     "offs": logic[#32'd3],
     "fetchID": logic[#32'd5]
   )[#32'd8]))
   REGISTER_DEF %r9115:register(1, "core.ifetch.bp.retStack.forwardRindex", type.base(reg))
-  REGISTER_DEF %r9117:register(5, "core.ifetch.bp.retStack.rindexReg", array(logic[#32'd5]))
+  REGISTER_DEF %r9117:register(5, "core.ifetch.bp.retStack.rindexReg", type.array(logic[#32'd5]))
   REGISTER_DEF %r9119:register(1, "core.ifetch.bp.retStack.lastValid", type.base(reg))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/ReturnStack.sv:67:63-72"]
   REGISTER_DEF %r9120:register(1, "core.ifetch.bp.retStack.recoveryInProgress", type.base(reg))
   REGISTER_DEF %r9122:register(45, "core.ifetch.bp.retStack.postRecSave",
-    struct(
+    type.struct(
       "addr": reg[#32'd31],
       "rIdx": logic[#32'd5],
       "fetchID": logic[#32'd5],
       "offs": logic[#32'd3],
       "valid": logic
     ))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/ReturnStack.sv:107:65-76"]
-  REGISTER_DEF %r9123:register(5, "core.ifetch.bp.retStack.recoveryID", array(logic[#32'd5]))
-  REGISTER_DEF %r9124:register(5, "core.ifetch.bp.retStack.recoveryBase", array(logic[#32'd5]))
-  REGISTER_DEF %r9125:register(3, "core.ifetch.bp.retStack.recoveryOffs", array(logic[#32'd3]))
-  REGISTER_DEF %r9126:register(5, "core.ifetch.bp.retStack.lastInvalComFetchID", array(logic[#32'd5]))
+  REGISTER_DEF %r9123:register(5, "core.ifetch.bp.retStack.recoveryID", type.array(logic[#32'd5]))
+  REGISTER_DEF %r9124:register(5, "core.ifetch.bp.retStack.recoveryBase", type.array(logic[#32'd5]))
+  REGISTER_DEF %r9125:register(3, "core.ifetch.bp.retStack.recoveryOffs", type.array(logic[#32'd3]))
+  REGISTER_DEF %r9126:register(5, "core.ifetch.bp.retStack.lastInvalComFetchID", type.array(logic[#32'd5]))
   REGISTER_DEF %r9127:register(1, "core.ifetch.bp.retStack.recoveryOverwOwn", type.base(logic))
   REGISTER_DEF %r9138:register(1, "core.ifetch.bp.tagePredictor.basePredictor.OUT_taken", type.base(reg))
-  REGISTER_DEF %r9149:register(8, "core.ifetch.bp.tagePredictor.random", array(reg[#32'd8]))
+  REGISTER_DEF %r9149:register(8, "core.ifetch.bp.tagePredictor.random", type.array(reg[#32'd8]))
   REGISTER_DEF %r9161:register(1, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.OUT_readTaken", "core.ifetch.bp.tagePredictor.genblk1_1_.tage.counters.OUT_taken", type.base(reg))
   REGISTER_DEF %r9173:register(1, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.OUT_readTaken", "core.ifetch.bp.tagePredictor.genblk1_2_.tage.counters.OUT_taken", type.base(reg))
   REGISTER_DEF %r9185:register(1, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.OUT_readTaken", "core.ifetch.bp.tagePredictor.genblk1_3_.tage.counters.OUT_taken", type.base(reg))
   REGISTER_DEF %r9197:register(1, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.OUT_readTaken", "core.ifetch.bp.tagePredictor.genblk1_4_.tage.counters.OUT_taken", type.base(reg))
   REGISTER_DEF %r9209:register(1, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.OUT_readTaken", "core.ifetch.bp.tagePredictor.genblk1_5_.tage.counters.OUT_taken", type.base(reg))
-  REGISTER_DEF %r9219:register(512, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.useful", array(logic[#32'd2][#32'h00000100]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/TageTable.sv:42:68-74"]
-  REGISTER_DEF %r9222:register(2304, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.tag", array(logic[#32'd9][#32'h00000100]))
-  REGISTER_DEF %r9223:register(9, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.tagRegA", array(reg[#32'd9]))
-  REGISTER_DEF %r9224:register(9, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.tagRegB", array(reg[#32'd9]))
-  REGISTER_DEF %r9225:register(9, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.resetIdx", array(reg[#32'd9]))
-  REGISTER_DEF %r9226:register(256, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.counters.pred", array(reg[#32'h00000100]))
-  REGISTER_DEF %r9227:register(256, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.counters.hist", array(reg[#32'h00000100]))
-  REGISTER_DEF %r9228:register(2, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.counters.writeTempReg", array(reg[#32'd2]))
+  REGISTER_DEF %r9219:register(512, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.useful", type.array(logic[#32'd2][#32'h00000100]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/TageTable.sv:42:68-74"]
+  REGISTER_DEF %r9222:register(2304, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.tag", type.array(logic[#32'd9][#32'h00000100]))
+  REGISTER_DEF %r9223:register(9, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.tagRegA", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9224:register(9, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.tagRegB", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9225:register(9, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.resetIdx", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9226:register(256, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.counters.pred", type.array(reg[#32'h00000100]))
+  REGISTER_DEF %r9227:register(256, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.counters.hist", type.array(reg[#32'h00000100]))
+  REGISTER_DEF %r9228:register(2, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.counters.writeTempReg", type.array(reg[#32'd2]))
   REGISTER_DEF %r9230:register(11, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.counters.write_r",
-    struct(
+    type.struct(
       "addr": logic[#32'd8],
       "taken": logic,
       "init": logic,
       "valid": logic
     ))
-  REGISTER_DEF %r9231:register(9, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.counters.resetIdx", array(logic[#32'd9]))
-  REGISTER_DEF %r9232:register(512, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.useful", array(logic[#32'd2][#32'h00000100]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/TageTable.sv:42:68-74"]
-  REGISTER_DEF %r9235:register(2304, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.tag", array(logic[#32'd9][#32'h00000100]))
-  REGISTER_DEF %r9236:register(9, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.tagRegA", array(reg[#32'd9]))
-  REGISTER_DEF %r9237:register(9, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.tagRegB", array(reg[#32'd9]))
-  REGISTER_DEF %r9238:register(9, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.resetIdx", array(reg[#32'd9]))
-  REGISTER_DEF %r9239:register(256, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.counters.pred", array(reg[#32'h00000100]))
-  REGISTER_DEF %r9240:register(256, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.counters.hist", array(reg[#32'h00000100]))
-  REGISTER_DEF %r9241:register(2, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.counters.writeTempReg", array(reg[#32'd2]))
+  REGISTER_DEF %r9231:register(9, "core.ifetch.bp.tagePredictor.genblk1_5_.tage.counters.resetIdx", type.array(logic[#32'd9]))
+  REGISTER_DEF %r9232:register(512, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.useful", type.array(logic[#32'd2][#32'h00000100]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/TageTable.sv:42:68-74"]
+  REGISTER_DEF %r9235:register(2304, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.tag", type.array(logic[#32'd9][#32'h00000100]))
+  REGISTER_DEF %r9236:register(9, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.tagRegA", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9237:register(9, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.tagRegB", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9238:register(9, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.resetIdx", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9239:register(256, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.counters.pred", type.array(reg[#32'h00000100]))
+  REGISTER_DEF %r9240:register(256, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.counters.hist", type.array(reg[#32'h00000100]))
+  REGISTER_DEF %r9241:register(2, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.counters.writeTempReg", type.array(reg[#32'd2]))
   REGISTER_DEF %r9243:register(11, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.counters.write_r",
-    struct(
+    type.struct(
       "addr": logic[#32'd8],
       "taken": logic,
       "init": logic,
       "valid": logic
     ))
-  REGISTER_DEF %r9244:register(9, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.counters.resetIdx", array(logic[#32'd9]))
-  REGISTER_DEF %r9245:register(512, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.useful", array(logic[#32'd2][#32'h00000100]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/TageTable.sv:42:68-74"]
-  REGISTER_DEF %r9248:register(2304, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.tag", array(logic[#32'd9][#32'h00000100]))
-  REGISTER_DEF %r9249:register(9, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.tagRegA", array(reg[#32'd9]))
-  REGISTER_DEF %r9250:register(9, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.tagRegB", array(reg[#32'd9]))
-  REGISTER_DEF %r9251:register(9, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.resetIdx", array(reg[#32'd9]))
-  REGISTER_DEF %r9252:register(256, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.counters.pred", array(reg[#32'h00000100]))
-  REGISTER_DEF %r9253:register(256, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.counters.hist", array(reg[#32'h00000100]))
-  REGISTER_DEF %r9254:register(2, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.counters.writeTempReg", array(reg[#32'd2]))
+  REGISTER_DEF %r9244:register(9, "core.ifetch.bp.tagePredictor.genblk1_4_.tage.counters.resetIdx", type.array(logic[#32'd9]))
+  REGISTER_DEF %r9245:register(512, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.useful", type.array(logic[#32'd2][#32'h00000100]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/TageTable.sv:42:68-74"]
+  REGISTER_DEF %r9248:register(2304, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.tag", type.array(logic[#32'd9][#32'h00000100]))
+  REGISTER_DEF %r9249:register(9, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.tagRegA", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9250:register(9, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.tagRegB", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9251:register(9, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.resetIdx", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9252:register(256, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.counters.pred", type.array(reg[#32'h00000100]))
+  REGISTER_DEF %r9253:register(256, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.counters.hist", type.array(reg[#32'h00000100]))
+  REGISTER_DEF %r9254:register(2, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.counters.writeTempReg", type.array(reg[#32'd2]))
   REGISTER_DEF %r9256:register(11, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.counters.write_r",
-    struct(
+    type.struct(
       "addr": logic[#32'd8],
       "taken": logic,
       "init": logic,
       "valid": logic
     ))
-  REGISTER_DEF %r9257:register(9, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.counters.resetIdx", array(logic[#32'd9]))
-  REGISTER_DEF %r9258:register(512, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.useful", array(logic[#32'd2][#32'h00000100]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/TageTable.sv:42:68-74"]
-  REGISTER_DEF %r9261:register(2304, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.tag", array(logic[#32'd9][#32'h00000100]))
-  REGISTER_DEF %r9262:register(9, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.tagRegA", array(reg[#32'd9]))
-  REGISTER_DEF %r9263:register(9, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.tagRegB", array(reg[#32'd9]))
-  REGISTER_DEF %r9264:register(9, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.resetIdx", array(reg[#32'd9]))
-  REGISTER_DEF %r9265:register(256, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.counters.pred", array(reg[#32'h00000100]))
-  REGISTER_DEF %r9266:register(256, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.counters.hist", array(reg[#32'h00000100]))
-  REGISTER_DEF %r9267:register(2, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.counters.writeTempReg", array(reg[#32'd2]))
+  REGISTER_DEF %r9257:register(9, "core.ifetch.bp.tagePredictor.genblk1_3_.tage.counters.resetIdx", type.array(logic[#32'd9]))
+  REGISTER_DEF %r9258:register(512, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.useful", type.array(logic[#32'd2][#32'h00000100]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/TageTable.sv:42:68-74"]
+  REGISTER_DEF %r9261:register(2304, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.tag", type.array(logic[#32'd9][#32'h00000100]))
+  REGISTER_DEF %r9262:register(9, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.tagRegA", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9263:register(9, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.tagRegB", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9264:register(9, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.resetIdx", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9265:register(256, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.counters.pred", type.array(reg[#32'h00000100]))
+  REGISTER_DEF %r9266:register(256, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.counters.hist", type.array(reg[#32'h00000100]))
+  REGISTER_DEF %r9267:register(2, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.counters.writeTempReg", type.array(reg[#32'd2]))
   REGISTER_DEF %r9269:register(11, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.counters.write_r",
-    struct(
+    type.struct(
       "addr": logic[#32'd8],
       "taken": logic,
       "init": logic,
       "valid": logic
     ))
-  REGISTER_DEF %r9270:register(9, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.counters.resetIdx", array(logic[#32'd9]))
-  REGISTER_DEF %r9271:register(512, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.useful", array(logic[#32'd2][#32'h00000100]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/TageTable.sv:42:68-74"]
-  REGISTER_DEF %r9274:register(2304, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.tag", array(logic[#32'd9][#32'h00000100]))
-  REGISTER_DEF %r9275:register(9, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.tagRegA", array(reg[#32'd9]))
-  REGISTER_DEF %r9276:register(9, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.tagRegB", array(reg[#32'd9]))
-  REGISTER_DEF %r9277:register(9, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.resetIdx", array(reg[#32'd9]))
-  REGISTER_DEF %r9278:register(256, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.counters.pred", array(reg[#32'h00000100]))
-  REGISTER_DEF %r9279:register(256, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.counters.hist", array(reg[#32'h00000100]))
-  REGISTER_DEF %r9280:register(2, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.counters.writeTempReg", array(reg[#32'd2]))
+  REGISTER_DEF %r9270:register(9, "core.ifetch.bp.tagePredictor.genblk1_2_.tage.counters.resetIdx", type.array(logic[#32'd9]))
+  REGISTER_DEF %r9271:register(512, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.useful", type.array(logic[#32'd2][#32'h00000100]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/TageTable.sv:42:68-74"]
+  REGISTER_DEF %r9274:register(2304, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.tag", type.array(logic[#32'd9][#32'h00000100]))
+  REGISTER_DEF %r9275:register(9, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.tagRegA", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9276:register(9, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.tagRegB", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9277:register(9, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.resetIdx", type.array(reg[#32'd9]))
+  REGISTER_DEF %r9278:register(256, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.counters.pred", type.array(reg[#32'h00000100]))
+  REGISTER_DEF %r9279:register(256, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.counters.hist", type.array(reg[#32'h00000100]))
+  REGISTER_DEF %r9280:register(2, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.counters.writeTempReg", type.array(reg[#32'd2]))
   REGISTER_DEF %r9282:register(11, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.counters.write_r",
-    struct(
+    type.struct(
       "addr": logic[#32'd8],
       "taken": logic,
       "init": logic,
       "valid": logic
     ))
-  REGISTER_DEF %r9283:register(9, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.counters.resetIdx", array(logic[#32'd9]))
-  REGISTER_DEF %r9284:register(4096, "core.ifetch.bp.tagePredictor.basePredictor.pred", array(reg[#32'h00001000]))
-  REGISTER_DEF %r9285:register(4096, "core.ifetch.bp.tagePredictor.basePredictor.hist", array(reg[#32'h00001000]))
-  REGISTER_DEF %r9286:register(2, "core.ifetch.bp.tagePredictor.basePredictor.writeTempReg", array(reg[#32'd2]))
+  REGISTER_DEF %r9283:register(9, "core.ifetch.bp.tagePredictor.genblk1_1_.tage.counters.resetIdx", type.array(logic[#32'd9]))
+  REGISTER_DEF %r9284:register(4096, "core.ifetch.bp.tagePredictor.basePredictor.pred", type.array(reg[#32'h00001000]))
+  REGISTER_DEF %r9285:register(4096, "core.ifetch.bp.tagePredictor.basePredictor.hist", type.array(reg[#32'h00001000]))
+  REGISTER_DEF %r9286:register(2, "core.ifetch.bp.tagePredictor.basePredictor.writeTempReg", type.array(reg[#32'd2]))
   REGISTER_DEF %r9288:register(15, "core.ifetch.bp.tagePredictor.basePredictor.write_r",
-    struct(
+    type.struct(
       "addr": logic[#32'd12],
       "taken": logic,
       "init": logic,
       "valid": logic
     ))
-  REGISTER_DEF %r9289:register(13, "core.ifetch.bp.tagePredictor.basePredictor.resetIdx", array(logic[#32'd13]))
-  REGISTER_DEF %r9290:register(3456, "core.ifetch.bp.btb.entries", array(%45:struct(
+  REGISTER_DEF %r9289:register(13, "core.ifetch.bp.tagePredictor.basePredictor.resetIdx", type.array(logic[#32'd13]))
+  REGISTER_DEF %r9290:register(3456, "core.ifetch.bp.btb.entries", type.array(%45:type.struct(
     "btype": %13,
     "compr": logic,
     "valid": logic,
@@ -1599,22 +1602,22 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "src": logic[#32'd16],
     "offs": logic[#32'd3]
   )[#32'd64]))
-  REGISTER_DEF %r9291:register(64, "core.ifetch.bp.btb.multiple", array(logic[#32'd64]))
+  REGISTER_DEF %r9291:register(64, "core.ifetch.bp.btb.multiple", type.array(logic[#32'd64]))
   REGISTER_DEF %r9292:register(86, "core.ifetch.bp.btb.fetched",
-    struct(
+    type.struct(
       "entry": %45,
       "multiple": logic,
       "pc": logic[#32'd31]
     ))
   REGISTER_DEF %r9293:register(7, "core.ifetch.bp.btb.setMult",
-    struct(
+    type.struct(
       "idx": logic[#32'd6],
       "valid": logic
     ))
-  REGISTER_DEF %r9294:register(7, "core.ifetch.bp.btb.resetIdx", array(logic[#32'd7]))
-  REGISTER_DEF %r9296:register(2560, "core.ifetch.bp.bpFile.mem", array(reg[#32'd80][#32'd32]))
-  REGISTER_DEF %r9301:register(1, "core.bsel.priorityPort", array(logic[#32'd1]))
-  REGISTER_DEF %r9304:register(1004, "memc.transfers", array(%46:struct(
+  REGISTER_DEF %r9294:register(7, "core.ifetch.bp.btb.resetIdx", type.array(logic[#32'd7]))
+  REGISTER_DEF %r9296:register(2560, "core.ifetch.bp.bpFile.mem", type.array(reg[#32'd80][#32'd32]))
+  REGISTER_DEF %r9301:register(1, "core.bsel.priorityPort", type.array(logic[#32'd1]))
+  REGISTER_DEF %r9304:register(1004, "memc.transfers", type.array(%46:type.struct(
     "storeData": logic[#32'd128],
     "storeMask": logic[#32'd16],
     "evictProgress": logic[#32'd5],
@@ -1633,37 +1636,37 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
     "valid": logic
   )[#32'd4]))
   REGISTER_DEF %r9307:register(45, "memc.sglLdRes",
-    struct(
+    type.struct(
       "data": logic[#32'd32],
       "id": logic[#32'd12],
       "valid": logic
     ))
   REGISTER_DEF %r9308:register(13, "memc.sglStRes",
-    struct(
+    type.struct(
       "id": logic[#32'd12],
       "valid": logic
     ))
   REGISTER_DEF %r9309:register(161, "memc.ldDataFwd",
-    struct(
+    type.struct(
       "data": logic[#32'd128],
       "addr": logic[#32'd32],
       "valid": logic
     ))
-  REGISTER_DEF %r9322:register(52, "memc.arFIFO.OUT_data", "memc.arFIFO.outDataReg", array(logic[#32'd52]))
+  REGISTER_DEF %r9322:register(52, "memc.arFIFO.OUT_data", "memc.arFIFO.outDataReg", type.array(logic[#32'd52]))
   REGISTER_DEF %r9334:register(1, "memc.ICW_ackValid", "memc.icacheWriteIF.OUT_ackValid", type.base(reg))
-  REGISTER_DEF %r9335:register(2, "memc.ICW_ackId", "memc.icacheWriteIF.OUT_ackId", array(reg[#32'd2]))
+  REGISTER_DEF %r9335:register(2, "memc.ICW_ackId", "memc.icacheWriteIF.OUT_ackId", type.array(reg[#32'd2]))
   REGISTER_DEF %r9347:register(1, "memc.DCW_ackValid", "memc.dcacheWriteIF.OUT_ackValid", type.base(reg))
-  REGISTER_DEF %r9348:register(2, "memc.DCW_ackId", "memc.dcacheWriteIF.OUT_ackId", array(reg[#32'd2]))
+  REGISTER_DEF %r9348:register(2, "memc.DCW_ackId", "memc.dcacheWriteIF.OUT_ackId", type.array(reg[#32'd2]))
   REGISTER_DEF %r9376:register(1, "memc.DCR_dataValid", "memc.dcacheReadIF.OUT_valid", "memc.dcacheReadIF.fifo.OUT_valid", "memc.dcacheReadIF.fifo.outValidReg", type.base(logic))
-  REGISTER_DEF %r9410:register(208, "memc.awFIFO.mem", array(logic[#32'd52][#32'd4]))
-  REGISTER_DEF %r9411:register(2, "memc.awFIFO.indexIn", array(logic[#32'd2]))
-  REGISTER_DEF %r9412:register(2, "memc.awFIFO.indexOut", array(logic[#32'd2]))
+  REGISTER_DEF %r9410:register(208, "memc.awFIFO.mem", type.array(logic[#32'd52][#32'd4]))
+  REGISTER_DEF %r9411:register(2, "memc.awFIFO.indexIn", type.array(logic[#32'd2]))
+  REGISTER_DEF %r9412:register(2, "memc.awFIFO.indexOut", type.array(logic[#32'd2]))
   REGISTER_DEF %r9413:register(1, "memc.awFIFO.fullCond", type.base(logic))
   REGISTER_DEF %r9418:register(1, "memc.awFIFO.outValidReg", type.base(logic))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/lib/FIFO.sv:27:21-32"]
-  REGISTER_DEF %r9421:register(52, "memc.awFIFO.outDataReg", array(logic[#32'd52]))
-  REGISTER_DEF %r9430:register(131, "memc.dcacheReadIF.fifo.OUT_data", "memc.dcacheReadIF.fifo.outDataReg", array(logic[#32'd131]))
+  REGISTER_DEF %r9421:register(52, "memc.awFIFO.outDataReg", type.array(logic[#32'd52]))
+  REGISTER_DEF %r9430:register(131, "memc.dcacheReadIF.fifo.OUT_data", "memc.dcacheReadIF.fifo.outDataReg", type.array(logic[#32'd131]))
   REGISTER_DEF %r9431:register(64, "memc.dcacheReadIF.cur",
-    struct(
+    type.struct(
       "mmioData": logic[#32'd32],
       "mmio": logic,
       "progress": logic[#32'd8],
@@ -1673,7 +1676,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r9432:register(64, "memc.dcacheReadIF.next",
-    struct(
+    type.struct(
       "mmioData": logic[#32'd32],
       "mmio": logic,
       "progress": logic[#32'd8],
@@ -1682,26 +1685,26 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "id": logic[#32'd2],
       "valid": logic
     ))
-  REGISTER_DEF %r9434:register(1, "memc.dcacheReadIF.accIdx_r", array(logic[#32'd1]))
-  REGISTER_DEF %r9437:register(74, "memc.dcacheReadIF.readMetaSR", array(%47:struct(
+  REGISTER_DEF %r9434:register(1, "memc.dcacheReadIF.accIdx_r", type.array(logic[#32'd1]))
+  REGISTER_DEF %r9437:register(74, "memc.dcacheReadIF.readMetaSR", type.array(%47:type.struct(
     "mmioData": logic[#32'd32],
     "id": logic[#32'd2],
     "mmio": logic,
     "last": logic,
     "valid": logic
   )[#32'd2]))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/CacheReadInterface.sv:91:9-19"]
-  REGISTER_DEF %r9443:register(4192, "memc.dcacheReadIF.fifo.mem", array(logic[#32'd131][#32'd32]))
-  REGISTER_DEF %r9444:register(5, "memc.dcacheReadIF.fifo.indexIn", array(logic[#32'd5]))
-  REGISTER_DEF %r9445:register(5, "memc.dcacheReadIF.fifo.indexOut", array(logic[#32'd5]))
+  REGISTER_DEF %r9443:register(4192, "memc.dcacheReadIF.fifo.mem", type.array(logic[#32'd131][#32'd32]))
+  REGISTER_DEF %r9444:register(5, "memc.dcacheReadIF.fifo.indexIn", type.array(logic[#32'd5]))
+  REGISTER_DEF %r9445:register(5, "memc.dcacheReadIF.fifo.indexOut", type.array(logic[#32'd5]))
   REGISTER_DEF %r9446:register(1, "memc.dcacheReadIF.fifo.fullCond", type.base(logic))
-  REGISTER_DEF %r9453:register(4192, "memc.rFIFO.mem", array(logic[#32'd131][#32'd32]))
-  REGISTER_DEF %r9454:register(5, "memc.rFIFO.indexIn", array(logic[#32'd5]))
-  REGISTER_DEF %r9455:register(5, "memc.rFIFO.indexOut", array(logic[#32'd5]))
+  REGISTER_DEF %r9453:register(4192, "memc.rFIFO.mem", type.array(logic[#32'd131][#32'd32]))
+  REGISTER_DEF %r9454:register(5, "memc.rFIFO.indexIn", type.array(logic[#32'd5]))
+  REGISTER_DEF %r9455:register(5, "memc.rFIFO.indexOut", type.array(logic[#32'd5]))
   REGISTER_DEF %r9456:register(1, "memc.rFIFO.fullCond", type.base(logic))
   REGISTER_DEF %r9461:register(1, "memc.rFIFO.outValidReg", type.base(logic))  ["../../../../test/dyno-sv-test/designs/soomrv/SoomRV/src/lib/FIFO.sv:27:21-32"]
-  REGISTER_DEF %r9464:register(131, "memc.rFIFO.outDataReg", array(logic[#32'd131]))
+  REGISTER_DEF %r9464:register(131, "memc.rFIFO.outDataReg", type.array(logic[#32'd131]))
   REGISTER_DEF %r9466:register(145, "memc.dcacheWriteIF.cur_r",
-    struct(
+    type.struct(
       "data": logic[#32'd128],
       "addr": logic[#32'd12],
       "idx": logic[#32'd1],
@@ -1710,7 +1713,7 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "valid": logic
     ))
   REGISTER_DEF %r9470:register(145, "memc.icacheWriteIF.cur_r",
-    struct(
+    type.struct(
       "data": logic[#32'd128],
       "addr": logic[#32'd12],
       "idx": logic[#32'd1],
@@ -1718,9 +1721,9 @@ MODULE_DEF %SoC:module("SoC"), %b15:block {
       "wm": logic[#32'd1],
       "valid": logic
     ))
-  REGISTER_DEF %r9474:register(104, "memc.arFIFO.mem", array(logic[#32'd52][#32'd2]))
-  REGISTER_DEF %r9475:register(1, "memc.arFIFO.indexIn", array(logic[#32'd1]))
-  REGISTER_DEF %r9476:register(1, "memc.arFIFO.indexOut", array(logic[#32'd1]))
+  REGISTER_DEF %r9474:register(104, "memc.arFIFO.mem", type.array(logic[#32'd52][#32'd2]))
+  REGISTER_DEF %r9475:register(1, "memc.arFIFO.indexIn", type.array(logic[#32'd1]))
+  REGISTER_DEF %r9476:register(1, "memc.arFIFO.indexOut", type.array(logic[#32'd1]))
   REGISTER_DEF %r9477:register(1, "memc.arFIFO.fullCond", type.base(logic))
   REGISTER_DEF %r5342:register(36)
   TRIGGER_DEF %48:trigger(pos), %r7
