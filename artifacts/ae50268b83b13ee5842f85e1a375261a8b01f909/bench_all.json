@@ -1,0 +1,4475 @@
+{
+  "targets": {
+    "picorv32": {
+      "name": "picorv32",
+      "synth": {
+        "xilinx": {
+          "status": "passed",
+          "tech": "xilinx",
+          "netlist": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/xilinx.v",
+          "cells": {
+            "LUT2": 192,
+            "LUT4": 215,
+            "LUT5": 459,
+            "FDCE": 538,
+            "LUT6": 351,
+            "LUT3": 199,
+            "FDRE": 34,
+            "FDSE": 1,
+            "RAM64X1D_2x": 32,
+            "LUT1": 1
+          },
+          "cell_count": 2022,
+          "elapsed_s": 0.6142512470250949,
+          "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/synth/xilinx/gl_synth_xilinx.log"
+        }
+      },
+      "sim": {
+        "status": "failed",
+        "programs": [
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-add",
+            "index": 1,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-add.log",
+            "elapsed_s": 0.0034701910335570574
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-addi",
+            "index": 2,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-addi.log",
+            "elapsed_s": 0.007730173063464463
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-and",
+            "index": 3,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-and.log",
+            "elapsed_s": 0.0034478980815038085
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-andi",
+            "index": 4,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-andi.log",
+            "elapsed_s": 0.0036373960319906473
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-auipc",
+            "index": 5,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-auipc.log",
+            "elapsed_s": 0.00366925704292953
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-beq",
+            "index": 6,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-beq.log",
+            "elapsed_s": 0.003601629054173827
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-bge",
+            "index": 7,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-bge.log",
+            "elapsed_s": 0.0034007999347522855
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-bgeu",
+            "index": 8,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-bgeu.log",
+            "elapsed_s": 0.0036299719940871
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-blt",
+            "index": 9,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-blt.log",
+            "elapsed_s": 0.003645582008175552
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-bltu",
+            "index": 10,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-bltu.log",
+            "elapsed_s": 0.0033628380624577403
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-bne",
+            "index": 11,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-bne.log",
+            "elapsed_s": 0.007892720983363688
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-jal",
+            "index": 12,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-jal.log",
+            "elapsed_s": 0.003674146020784974
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-jalr",
+            "index": 13,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-jalr.log",
+            "elapsed_s": 0.0035777740413323045
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lb",
+            "index": 14,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-lb.log",
+            "elapsed_s": 0.003383627044968307
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lbu",
+            "index": 15,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-lbu.log",
+            "elapsed_s": 0.003774294978938997
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-ld_st",
+            "index": 16,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-ld_st.log",
+            "elapsed_s": 0.003454942023381591
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lh",
+            "index": 17,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-lh.log",
+            "elapsed_s": 0.0036905480083078146
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lhu",
+            "index": 18,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-lhu.log",
+            "elapsed_s": 0.003375652013346553
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lui",
+            "index": 19,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-lui.log",
+            "elapsed_s": 0.003382163937203586
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lw",
+            "index": 20,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-lw.log",
+            "elapsed_s": 0.003684063907712698
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-or",
+            "index": 21,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-or.log",
+            "elapsed_s": 0.0034084940562024713
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-ori",
+            "index": 22,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-ori.log",
+            "elapsed_s": 0.0036773630417883396
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sb",
+            "index": 23,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sb.log",
+            "elapsed_s": 0.003402833011932671
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sh",
+            "index": 24,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sh.log",
+            "elapsed_s": 0.0033716839971020818
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-simple",
+            "index": 25,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-simple.log",
+            "elapsed_s": 0.0034713230561465025
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sll",
+            "index": 26,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sll.log",
+            "elapsed_s": 0.003484698012471199
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-slli",
+            "index": 27,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-slli.log",
+            "elapsed_s": 0.0077496799640357494
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-slt",
+            "index": 28,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-slt.log",
+            "elapsed_s": 0.0036983820609748363
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-slti",
+            "index": 29,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-slti.log",
+            "elapsed_s": 0.0033517670817673206
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sltiu",
+            "index": 30,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sltiu.log",
+            "elapsed_s": 0.003670218982733786
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sltu",
+            "index": 31,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sltu.log",
+            "elapsed_s": 0.0034417560091242194
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sra",
+            "index": 32,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sra.log",
+            "elapsed_s": 0.0036628340603783727
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-srai",
+            "index": 33,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-srai.log",
+            "elapsed_s": 0.0033838169183582067
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-srl",
+            "index": 34,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-srl.log",
+            "elapsed_s": 0.0034212779719382524
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-srli",
+            "index": 35,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-srli.log",
+            "elapsed_s": 0.0037365539465099573
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-st_ld",
+            "index": 36,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-st_ld.log",
+            "elapsed_s": 0.0035935830092057586
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sub",
+            "index": 37,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sub.log",
+            "elapsed_s": 0.0036095939576625824
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sw",
+            "index": 38,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-sw.log",
+            "elapsed_s": 0.0076910610077902675
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-xor",
+            "index": 39,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-xor.log",
+            "elapsed_s": 0.0033971219090744853
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-xori",
+            "index": 40,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_rv32ui-xori.log",
+            "elapsed_s": 0.0034164690878242254
+          },
+          {
+            "cycles": 10000000,
+            "benchmark": true,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/design.dyno:2100:15: error: ambiguous name, qualify it with a dialect",
+            "name": "coremark",
+            "index": 41,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/sim_coremark.log",
+            "elapsed_s": 0.003661212045699358
+          }
+        ],
+        "summary": "0/41 programs passed",
+        "mismatch_lines": 0,
+        "phase": "sim_run"
+      },
+      "gl_sim": {
+        "status": "passed",
+        "programs": [
+          {
+            "summary": "PICORV32 cycles=2875 fetches=475 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-add",
+            "index": 1,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-add.log",
+            "elapsed_s": 1.0646629659458995
+          },
+          {
+            "summary": "PICORV32 cycles=1539 fetches=248 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-addi",
+            "index": 2,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-addi.log",
+            "elapsed_s": 0.6142424819990993
+          },
+          {
+            "summary": "PICORV32 cycles=2995 fetches=495 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-and",
+            "index": 3,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-and.log",
+            "elapsed_s": 1.114725781022571
+          },
+          {
+            "summary": "PICORV32 cycles=1275 fetches=204 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-andi",
+            "index": 4,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-andi.log",
+            "elapsed_s": 0.5144161318894476
+          },
+          {
+            "summary": "PICORV32 cycles=449 fetches=63 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-auipc",
+            "index": 5,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-auipc.log",
+            "elapsed_s": 0.21411572804208845
+          },
+          {
+            "summary": "PICORV32 cycles=1875 fetches=312 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-beq",
+            "index": 6,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-beq.log",
+            "elapsed_s": 0.714452309999615
+          },
+          {
+            "summary": "PICORV32 cycles=2019 fetches=339 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bge",
+            "index": 7,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-bge.log",
+            "elapsed_s": 0.7642133539775386
+          },
+          {
+            "summary": "PICORV32 cycles=2207 fetches=369 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bgeu",
+            "index": 8,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-bgeu.log",
+            "elapsed_s": 0.8647561400430277
+          },
+          {
+            "summary": "PICORV32 cycles=1875 fetches=312 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-blt",
+            "index": 9,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-blt.log",
+            "elapsed_s": 0.7145373210078105
+          },
+          {
+            "summary": "PICORV32 cycles=2063 fetches=342 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bltu",
+            "index": 10,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-bltu.log",
+            "elapsed_s": 0.764451413997449
+          },
+          {
+            "summary": "PICORV32 cycles=1883 fetches=314 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bne",
+            "index": 11,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-bne.log",
+            "elapsed_s": 0.7146751409163699
+          },
+          {
+            "summary": "PICORV32 cycles=355 fetches=50 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-jal",
+            "index": 12,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-jal.log",
+            "elapsed_s": 0.16399645700585097
+          },
+          {
+            "summary": "PICORV32 cycles=819 fetches=118 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-jalr",
+            "index": 13,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-jalr.log",
+            "elapsed_s": 0.31415423401631415
+          },
+          {
+            "summary": "PICORV32 cycles=1625 fetches=249 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lb",
+            "index": 14,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-lb.log",
+            "elapsed_s": 0.6141202609287575
+          },
+          {
+            "summary": "PICORV32 cycles=1663 fetches=254 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lbu",
+            "index": 15,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-lbu.log",
+            "elapsed_s": 0.6646995929768309
+          },
+          {
+            "summary": "PICORV32 cycles=7423 fetches=968 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-ld_st",
+            "index": 16,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-ld_st.log",
+            "elapsed_s": 2.867273041047156
+          },
+          {
+            "summary": "PICORV32 cycles=1721 fetches=265 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lh",
+            "index": 17,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-lh.log",
+            "elapsed_s": 0.6647279250901192
+          },
+          {
+            "summary": "PICORV32 cycles=1813 fetches=279 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lhu",
+            "index": 18,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-lhu.log",
+            "elapsed_s": 0.714300362044014
+          },
+          {
+            "summary": "PICORV32 cycles=443 fetches=60 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lui",
+            "index": 19,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-lui.log",
+            "elapsed_s": 0.16355284897144884
+          },
+          {
+            "summary": "PICORV32 cycles=1805 fetches=279 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lw",
+            "index": 20,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-lw.log",
+            "elapsed_s": 0.7143207719782367
+          },
+          {
+            "summary": "PICORV32 cycles=2975 fetches=493 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-or",
+            "index": 21,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-or.log",
+            "elapsed_s": 1.1146593069424853
+          },
+          {
+            "summary": "PICORV32 cycles=1279 fetches=206 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-ori",
+            "index": 22,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-ori.log",
+            "elapsed_s": 0.5143829369917512
+          },
+          {
+            "summary": "PICORV32 cycles=3035 fetches=456 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sb",
+            "index": 23,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-sb.log",
+            "elapsed_s": 1.1647711739642546
+          },
+          {
+            "summary": "PICORV32 cycles=3353 fetches=509 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sh",
+            "index": 24,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-sh.log",
+            "elapsed_s": 1.2649627069476992
+          },
+          {
+            "summary": "PICORV32 cycles=381 fetches=50 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-simple",
+            "index": 25,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-simple.log",
+            "elapsed_s": 0.16359255299903452
+          },
+          {
+            "summary": "PICORV32 cycles=3711 fetches=503 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sll",
+            "index": 26,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-sll.log",
+            "elapsed_s": 1.2148907060036436
+          },
+          {
+            "summary": "PICORV32 cycles=1903 fetches=247 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slli",
+            "index": 27,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-slli.log",
+            "elapsed_s": 0.6645166389644146
+          },
+          {
+            "summary": "PICORV32 cycles=2839 fetches=469 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slt",
+            "index": 28,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-slt.log",
+            "elapsed_s": 1.0647878739982843
+          },
+          {
+            "summary": "PICORV32 cycles=1509 fetches=243 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slti",
+            "index": 29,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-slti.log",
+            "elapsed_s": 0.5641246739542112
+          },
+          {
+            "summary": "PICORV32 cycles=1547 fetches=248 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sltiu",
+            "index": 30,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-sltiu.log",
+            "elapsed_s": 0.6144360289908946
+          },
+          {
+            "summary": "PICORV32 cycles=2877 fetches=474 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sltu",
+            "index": 31,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-sltu.log",
+            "elapsed_s": 1.0647333019878715
+          },
+          {
+            "summary": "PICORV32 cycles=3849 fetches=522 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sra",
+            "index": 32,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-sra.log",
+            "elapsed_s": 1.315492995083332
+          },
+          {
+            "summary": "PICORV32 cycles=1973 fetches=262 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srai",
+            "index": 33,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-srai.log",
+            "elapsed_s": 0.6642762219998986
+          },
+          {
+            "summary": "PICORV32 cycles=3813 fetches=516 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srl",
+            "index": 34,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-srl.log",
+            "elapsed_s": 1.2649352060398087
+          },
+          {
+            "summary": "PICORV32 cycles=1937 fetches=256 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srli",
+            "index": 35,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-srli.log",
+            "elapsed_s": 0.6646760290022939
+          },
+          {
+            "summary": "PICORV32 cycles=3391 fetches=488 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-st_ld",
+            "index": 36,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-st_ld.log",
+            "elapsed_s": 1.3153039289172739
+          },
+          {
+            "summary": "PICORV32 cycles=2827 fetches=467 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sub",
+            "index": 37,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-sub.log",
+            "elapsed_s": 1.0647277609677985
+          },
+          {
+            "summary": "PICORV32 cycles=3391 fetches=516 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sw",
+            "index": 38,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-sw.log",
+            "elapsed_s": 1.314946190919727
+          },
+          {
+            "summary": "PICORV32 cycles=3007 fetches=497 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-xor",
+            "index": 39,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-xor.log",
+            "elapsed_s": 1.1148933289805427
+          },
+          {
+            "summary": "PICORV32 cycles=1329 fetches=213 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-xori",
+            "index": 40,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_rv32ui-xori.log",
+            "elapsed_s": 0.5140387770952657
+          },
+          {
+            "summary": "PICORV32 cycles=100000 fetches=12415 failed=false partial=true",
+            "cycles": 100000,
+            "benchmark": true,
+            "allow_partial": true,
+            "mismatch_lines": 0,
+            "name": "coremark",
+            "index": 41,
+            "status": "partial",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/picorv32/gl/gl_coremark.log",
+            "elapsed_s": 32.95557707804255
+          }
+        ],
+        "summary": "PICORV32 cycles=100000 fetches=12415 failed=false partial=true",
+        "mismatch_lines": 0,
+        "phase": "gl_sim"
+      },
+      "comparison": {
+        "status": "failed",
+        "mismatches": [
+          {
+            "name": "rv32ui-add",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-addi",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-and",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-andi",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-auipc",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-beq",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bge",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bgeu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-blt",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bltu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bne",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-jal",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-jalr",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lb",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lbu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-ld_st",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lh",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lhu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lui",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lw",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-or",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-ori",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sb",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sh",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-simple",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sll",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slli",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slt",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slti",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sltiu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sltu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sra",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srai",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srl",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srli",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-st_ld",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sub",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sw",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-xor",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-xori",
+            "reason": "status"
+          }
+        ]
+      },
+      "status": "failed"
+    },
+    "cv32e40p": {
+      "name": "cv32e40p",
+      "synth": {
+        "xilinx": {
+          "status": "passed",
+          "tech": "xilinx",
+          "netlist": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/xilinx.v",
+          "cells": {
+            "LUT1": 2,
+            "FDCE": 1992,
+            "LUT3": 1533,
+            "LUT2": 1077,
+            "LUT6": 2769,
+            "LUT5": 1733,
+            "LUT4": 2454,
+            "FDPE": 7
+          },
+          "cell_count": 11567,
+          "elapsed_s": 12.828460598015226,
+          "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/synth/xilinx/gl_synth_xilinx.log"
+        }
+      },
+      "sim": {
+        "status": "failed",
+        "programs": [
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-add",
+            "index": 1,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-add.log",
+            "elapsed_s": 0.0034870130475610495
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-addi",
+            "index": 2,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-addi.log",
+            "elapsed_s": 0.003653407096862793
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-and",
+            "index": 3,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-and.log",
+            "elapsed_s": 0.0035446910187602043
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-andi",
+            "index": 4,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-andi.log",
+            "elapsed_s": 0.0034173710737377405
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-auipc",
+            "index": 5,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-auipc.log",
+            "elapsed_s": 0.0033508340129628778
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-beq",
+            "index": 6,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-beq.log",
+            "elapsed_s": 0.0034099960466846824
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-bge",
+            "index": 7,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-bge.log",
+            "elapsed_s": 0.0036489380290731788
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-bgeu",
+            "index": 8,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-bgeu.log",
+            "elapsed_s": 0.003777781967073679
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-blt",
+            "index": 9,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-blt.log",
+            "elapsed_s": 0.0035311359679326415
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-bltu",
+            "index": 10,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-bltu.log",
+            "elapsed_s": 0.003661452094092965
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-bne",
+            "index": 11,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-bne.log",
+            "elapsed_s": 0.007744872011244297
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-fence_i",
+            "index": 12,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-fence_i.log",
+            "elapsed_s": 0.007452828926034272
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-jal",
+            "index": 13,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-jal.log",
+            "elapsed_s": 0.0036232200218364596
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-jalr",
+            "index": 14,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-jalr.log",
+            "elapsed_s": 0.007474540965631604
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lb",
+            "index": 15,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-lb.log",
+            "elapsed_s": 0.0077889550011605024
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lbu",
+            "index": 16,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-lbu.log",
+            "elapsed_s": 0.0034579269122332335
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-ld_st",
+            "index": 17,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-ld_st.log",
+            "elapsed_s": 0.0077572440495714545
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lh",
+            "index": 18,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-lh.log",
+            "elapsed_s": 0.007557648001238704
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lhu",
+            "index": 19,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-lhu.log",
+            "elapsed_s": 0.0034777140244841576
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lui",
+            "index": 20,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-lui.log",
+            "elapsed_s": 0.007664950913749635
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lw",
+            "index": 21,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-lw.log",
+            "elapsed_s": 0.0034073720453307033
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-or",
+            "index": 22,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-or.log",
+            "elapsed_s": 0.007648390019312501
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-ori",
+            "index": 23,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-ori.log",
+            "elapsed_s": 0.007658287999220192
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sb",
+            "index": 24,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sb.log",
+            "elapsed_s": 0.0076981630409136415
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sh",
+            "index": 25,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sh.log",
+            "elapsed_s": 0.007691712002269924
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-simple",
+            "index": 26,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-simple.log",
+            "elapsed_s": 0.003606287995353341
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sll",
+            "index": 27,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sll.log",
+            "elapsed_s": 0.007785649038851261
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-slli",
+            "index": 28,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-slli.log",
+            "elapsed_s": 0.003621696960180998
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-slt",
+            "index": 29,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-slt.log",
+            "elapsed_s": 0.0036047250032424927
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-slti",
+            "index": 30,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-slti.log",
+            "elapsed_s": 0.003430565935559571
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sltiu",
+            "index": 31,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sltiu.log",
+            "elapsed_s": 0.0036079409765079618
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sltu",
+            "index": 32,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sltu.log",
+            "elapsed_s": 0.007758556981571019
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sra",
+            "index": 33,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sra.log",
+            "elapsed_s": 0.00774622499011457
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-srai",
+            "index": 34,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-srai.log",
+            "elapsed_s": 0.007808912894688547
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-srl",
+            "index": 35,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-srl.log",
+            "elapsed_s": 0.0036411829059943557
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-srli",
+            "index": 36,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-srli.log",
+            "elapsed_s": 0.003729090094566345
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-st_ld",
+            "index": 37,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-st_ld.log",
+            "elapsed_s": 0.00338596198707819
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sub",
+            "index": 38,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sub.log",
+            "elapsed_s": 0.007472636993043125
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sw",
+            "index": 39,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-sw.log",
+            "elapsed_s": 0.00777328503318131
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-xor",
+            "index": 40,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-xor.log",
+            "elapsed_s": 0.007888854015618563
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-xori",
+            "index": 41,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32ui-xori.log",
+            "elapsed_s": 0.007754079066216946
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32um-div",
+            "index": 42,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-div.log",
+            "elapsed_s": 0.0036057959077879786
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32um-divu",
+            "index": 43,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-divu.log",
+            "elapsed_s": 0.007656103931367397
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32um-mul",
+            "index": 44,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-mul.log",
+            "elapsed_s": 0.007570061949081719
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32um-mulh",
+            "index": 45,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-mulh.log",
+            "elapsed_s": 0.0032445740653201938
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32um-mulhsu",
+            "index": 46,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-mulhsu.log",
+            "elapsed_s": 0.00323336198925972
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32um-mulhu",
+            "index": 47,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-mulhu.log",
+            "elapsed_s": 0.0032427699770778418
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32um-rem",
+            "index": 48,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-rem.log",
+            "elapsed_s": 0.0037582649383693933
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32um-remu",
+            "index": 49,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32um-remu.log",
+            "elapsed_s": 0.007464932044968009
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32uc-rvc",
+            "index": 50,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_rv32uc-rvc.log",
+            "elapsed_s": 0.0077276789816096425
+          },
+          {
+            "cycles": 1500000,
+            "benchmark": true,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/design.dyno:2166:9: error: ambiguous name, qualify it with a dialect",
+            "name": "coremark",
+            "index": 51,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/sim_coremark.log",
+            "elapsed_s": 0.003484908025711775
+          }
+        ],
+        "summary": "0/51 programs passed",
+        "mismatch_lines": 0,
+        "phase": "sim_run"
+      },
+      "gl_sim": {
+        "status": "passed",
+        "programs": [
+          {
+            "summary": "CV32E40P cycles=1402 fetches=348 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-add",
+            "index": 1,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-add.log",
+            "elapsed_s": 2.816716808010824
+          },
+          {
+            "summary": "CV32E40P cycles=794 fetches=196 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-addi",
+            "index": 2,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-addi.log",
+            "elapsed_s": 1.6657943070167676
+          },
+          {
+            "summary": "CV32E40P cycles=1690 fetches=420 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-and",
+            "index": 3,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-and.log",
+            "elapsed_s": 3.417537724948488
+          },
+          {
+            "summary": "CV32E40P cycles=690 fetches=170 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-andi",
+            "index": 4,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-andi.log",
+            "elapsed_s": 1.4151933169923723
+          },
+          {
+            "summary": "CV32E40P cycles=266 fetches=64 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-auipc",
+            "index": 5,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-auipc.log",
+            "elapsed_s": 0.5649106350028887
+          },
+          {
+            "summary": "CV32E40P cycles=986 fetches=244 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-beq",
+            "index": 6,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-beq.log",
+            "elapsed_s": 1.966030386975035
+          },
+          {
+            "summary": "CV32E40P cycles=1094 fetches=271 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bge",
+            "index": 7,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-bge.log",
+            "elapsed_s": 2.215750277042389
+          },
+          {
+            "summary": "CV32E40P cycles=1294 fetches=321 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bgeu",
+            "index": 8,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-bgeu.log",
+            "elapsed_s": 2.616613963036798
+          },
+          {
+            "summary": "CV32E40P cycles=986 fetches=244 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-blt",
+            "index": 9,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-blt.log",
+            "elapsed_s": 1.9651400439906865
+          },
+          {
+            "summary": "CV32E40P cycles=1146 fetches=284 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bltu",
+            "index": 10,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-bltu.log",
+            "elapsed_s": 2.3154536039801314
+          },
+          {
+            "summary": "CV32E40P cycles=998 fetches=247 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bne",
+            "index": 11,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-bne.log",
+            "elapsed_s": 2.015757618006319
+          },
+          {
+            "summary": "CV32E40P cycles=1642 fetches=408 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-fence_i",
+            "index": 12,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-fence_i.log",
+            "elapsed_s": 3.216461742995307
+          },
+          {
+            "summary": "CV32E40P cycles=206 fetches=49 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-jal",
+            "index": 13,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-jal.log",
+            "elapsed_s": 0.464342521969229
+          },
+          {
+            "summary": "CV32E40P cycles=490 fetches=120 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-jalr",
+            "index": 14,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-jalr.log",
+            "elapsed_s": 1.0144545220537111
+          },
+          {
+            "summary": "CV32E40P cycles=830 fetches=205 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lb",
+            "index": 15,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-lb.log",
+            "elapsed_s": 1.7152071380987763
+          },
+          {
+            "summary": "CV32E40P cycles=866 fetches=214 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lbu",
+            "index": 16,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-lbu.log",
+            "elapsed_s": 1.7648862149799243
+          },
+          {
+            "summary": "CV32E40P cycles=3440 fetches=854 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-ld_st",
+            "index": 17,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-ld_st.log",
+            "elapsed_s": 6.971652764012106
+          },
+          {
+            "summary": "CV32E40P cycles=878 fetches=217 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lh",
+            "index": 18,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-lh.log",
+            "elapsed_s": 1.8154279260197654
+          },
+          {
+            "summary": "CV32E40P cycles=918 fetches=227 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lhu",
+            "index": 19,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-lhu.log",
+            "elapsed_s": 1.8658309440361336
+          },
+          {
+            "summary": "CV32E40P cycles=230 fetches=55 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lui",
+            "index": 20,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-lui.log",
+            "elapsed_s": 0.5144494789419696
+          },
+          {
+            "summary": "CV32E40P cycles=934 fetches=231 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lw",
+            "index": 21,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-lw.log",
+            "elapsed_s": 1.9156172759830952
+          },
+          {
+            "summary": "CV32E40P cycles=1666 fetches=414 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-or",
+            "index": 22,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-or.log",
+            "elapsed_s": 3.367357277078554
+          },
+          {
+            "summary": "CV32E40P cycles=698 fetches=172 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-ori",
+            "index": 23,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-ori.log",
+            "elapsed_s": 1.4650891699129716
+          },
+          {
+            "summary": "CV32E40P cycles=1662 fetches=413 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sb",
+            "index": 24,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-sb.log",
+            "elapsed_s": 3.366401623003185
+          },
+          {
+            "summary": "CV32E40P cycles=1778 fetches=442 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sh",
+            "index": 25,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-sh.log",
+            "elapsed_s": 3.6173870329512283
+          },
+          {
+            "summary": "CV32E40P cycles=202 fetches=48 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-simple",
+            "index": 26,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-simple.log",
+            "elapsed_s": 0.4643309509847313
+          },
+          {
+            "summary": "CV32E40P cycles=1578 fetches=392 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sll",
+            "index": 27,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-sll.log",
+            "elapsed_s": 3.2168161820154637
+          },
+          {
+            "summary": "CV32E40P cycles=826 fetches=204 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slli",
+            "index": 28,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-slli.log",
+            "elapsed_s": 1.7153068300103769
+          },
+          {
+            "summary": "CV32E40P cycles=1386 fetches=344 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slt",
+            "index": 29,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-slt.log",
+            "elapsed_s": 2.8159554740414023
+          },
+          {
+            "summary": "CV32E40P cycles=762 fetches=188 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slti",
+            "index": 30,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-slti.log",
+            "elapsed_s": 1.5648999830009416
+          },
+          {
+            "summary": "CV32E40P cycles=782 fetches=193 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sltiu",
+            "index": 31,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-sltiu.log",
+            "elapsed_s": 1.6152771830093116
+          },
+          {
+            "summary": "CV32E40P cycles=1406 fetches=349 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sltu",
+            "index": 32,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-sltu.log",
+            "elapsed_s": 2.8662697660038248
+          },
+          {
+            "summary": "CV32E40P cycles=1710 fetches=425 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sra",
+            "index": 33,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-sra.log",
+            "elapsed_s": 3.467752070981078
+          },
+          {
+            "summary": "CV32E40P cycles=878 fetches=217 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srai",
+            "index": 34,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-srai.log",
+            "elapsed_s": 1.8160005729878321
+          },
+          {
+            "summary": "CV32E40P cycles=1686 fetches=419 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srl",
+            "index": 35,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-srl.log",
+            "elapsed_s": 3.4179120409535244
+          },
+          {
+            "summary": "CV32E40P cycles=878 fetches=217 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srli",
+            "index": 36,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-srli.log",
+            "elapsed_s": 1.8158707899274305
+          },
+          {
+            "summary": "CV32E40P cycles=1746 fetches=434 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-st_ld",
+            "index": 37,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-st_ld.log",
+            "elapsed_s": 3.516895800945349
+          },
+          {
+            "summary": "CV32E40P cycles=1386 fetches=344 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sub",
+            "index": 38,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-sub.log",
+            "elapsed_s": 2.8168774410150945
+          },
+          {
+            "summary": "CV32E40P cycles=1802 fetches=448 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sw",
+            "index": 39,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-sw.log",
+            "elapsed_s": 3.668451071018353
+          },
+          {
+            "summary": "CV32E40P cycles=1674 fetches=416 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-xor",
+            "index": 40,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-xor.log",
+            "elapsed_s": 3.418149514007382
+          },
+          {
+            "summary": "CV32E40P cycles=726 fetches=179 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-xori",
+            "index": 41,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32ui-xori.log",
+            "elapsed_s": 1.5156013410305604
+          },
+          {
+            "summary": "CV32E40P cycles=868 fetches=79 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32um-div",
+            "index": 42,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32um-div.log",
+            "elapsed_s": 1.7154686499852687
+          },
+          {
+            "summary": "CV32E40P cycles=714 fetches=84 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32um-divu",
+            "index": 43,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32um-divu.log",
+            "elapsed_s": 1.4655992889311165
+          },
+          {
+            "summary": "CV32E40P cycles=1450 fetches=360 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32um-mul",
+            "index": 44,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32um-mul.log",
+            "elapsed_s": 2.9668272170238197
+          },
+          {
+            "summary": "CV32E40P cycles=862 fetches=78 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32um-rem",
+            "index": 45,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32um-rem.log",
+            "elapsed_s": 1.7153347370913252
+          },
+          {
+            "summary": "CV32E40P cycles=714 fetches=83 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32um-remu",
+            "index": 46,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32um-remu.log",
+            "elapsed_s": 1.4151800830150023
+          },
+          {
+            "summary": "CV32E40P cycles=830 fetches=205 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32uc-rvc",
+            "index": 47,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_rv32uc-rvc.log",
+            "elapsed_s": 1.7157160539645702
+          },
+          {
+            "summary": "CV32E40P cycles=100000 fetches=24950 failed=false partial=true",
+            "cycles": 100000,
+            "benchmark": true,
+            "allow_partial": true,
+            "mismatch_lines": 0,
+            "name": "coremark",
+            "index": 48,
+            "status": "partial",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/cv32e40p/gl/gl_coremark.log",
+            "elapsed_s": 198.34903786994983
+          }
+        ],
+        "summary": "CV32E40P cycles=100000 fetches=24950 failed=false partial=true",
+        "mismatch_lines": 0,
+        "phase": "gl_sim"
+      },
+      "comparison": {
+        "status": "failed",
+        "mismatches": [
+          {
+            "name": "rv32ui-add",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-addi",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-and",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-andi",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-auipc",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-beq",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bge",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bgeu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-blt",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bltu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bne",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-fence_i",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-jal",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-jalr",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lb",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lbu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-ld_st",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lh",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lhu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lui",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lw",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-or",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-ori",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sb",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sh",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-simple",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sll",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slli",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slt",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slti",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sltiu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sltu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sra",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srai",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srl",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srli",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-st_ld",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sub",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sw",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-xor",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-xori",
+            "reason": "status"
+          },
+          {
+            "name": "rv32um-div",
+            "reason": "status"
+          },
+          {
+            "name": "rv32um-divu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32um-mul",
+            "reason": "status"
+          },
+          {
+            "name": "rv32um-rem",
+            "reason": "status"
+          },
+          {
+            "name": "rv32um-remu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32uc-rvc",
+            "reason": "status"
+          }
+        ]
+      },
+      "status": "failed"
+    },
+    "serv": {
+      "name": "serv",
+      "synth": {
+        "xilinx": {
+          "status": "passed",
+          "tech": "xilinx",
+          "netlist": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/xilinx.v",
+          "cells": {
+            "FDCE": 171,
+            "LUT4": 53,
+            "LUT6": 57,
+            "LUT3": 81,
+            "LUT2": 76,
+            "LUT5": 55,
+            "FDRE": 14,
+            "RAM64X1D": 18
+          },
+          "cell_count": 525,
+          "elapsed_s": 0.36403164092916995,
+          "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/synth/xilinx/gl_synth_xilinx.log"
+        }
+      },
+      "sim": {
+        "status": "failed",
+        "programs": [
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-add",
+            "index": 1,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-add.log",
+            "elapsed_s": 0.0034024830674752593
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-addi",
+            "index": 2,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-addi.log",
+            "elapsed_s": 0.003717237035743892
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-and",
+            "index": 3,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-and.log",
+            "elapsed_s": 0.003641525050625205
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-andi",
+            "index": 4,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-andi.log",
+            "elapsed_s": 0.0036531660007312894
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-auipc",
+            "index": 5,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-auipc.log",
+            "elapsed_s": 0.0035897360648959875
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-beq",
+            "index": 6,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-beq.log",
+            "elapsed_s": 0.0036529359640553594
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-bge",
+            "index": 7,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-bge.log",
+            "elapsed_s": 0.003650821978226304
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-bgeu",
+            "index": 8,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-bgeu.log",
+            "elapsed_s": 0.0036284099332988262
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-blt",
+            "index": 9,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-blt.log",
+            "elapsed_s": 0.0034238630905747414
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-bltu",
+            "index": 10,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-bltu.log",
+            "elapsed_s": 0.0036796770291402936
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-bne",
+            "index": 11,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-bne.log",
+            "elapsed_s": 0.003707910072989762
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-jal",
+            "index": 12,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-jal.log",
+            "elapsed_s": 0.0034358350094407797
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-jalr",
+            "index": 13,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-jalr.log",
+            "elapsed_s": 0.0036538479616865516
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lb",
+            "index": 14,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-lb.log",
+            "elapsed_s": 0.0034568749833852053
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lbu",
+            "index": 15,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-lbu.log",
+            "elapsed_s": 0.00344739796128124
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-ld_st",
+            "index": 16,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-ld_st.log",
+            "elapsed_s": 0.003274640068411827
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lh",
+            "index": 17,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-lh.log",
+            "elapsed_s": 0.003731083939783275
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lhu",
+            "index": 18,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-lhu.log",
+            "elapsed_s": 0.003444551955908537
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lui",
+            "index": 19,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-lui.log",
+            "elapsed_s": 0.003420916968025267
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-lw",
+            "index": 20,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-lw.log",
+            "elapsed_s": 0.003699213033542037
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-or",
+            "index": 21,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-or.log",
+            "elapsed_s": 0.00363004207611084
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-ori",
+            "index": 22,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-ori.log",
+            "elapsed_s": 0.0034425980411469936
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sb",
+            "index": 23,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sb.log",
+            "elapsed_s": 0.0034208070719614625
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sh",
+            "index": 24,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sh.log",
+            "elapsed_s": 0.003651362960226834
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-simple",
+            "index": 25,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-simple.log",
+            "elapsed_s": 0.0036928910994902253
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sll",
+            "index": 26,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sll.log",
+            "elapsed_s": 0.0034787770127877593
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-slli",
+            "index": 27,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-slli.log",
+            "elapsed_s": 0.0036996749695390463
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-slt",
+            "index": 28,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-slt.log",
+            "elapsed_s": 0.003443068009801209
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-slti",
+            "index": 29,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-slti.log",
+            "elapsed_s": 0.003465461079031229
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sltiu",
+            "index": 30,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sltiu.log",
+            "elapsed_s": 0.003395339008420706
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sltu",
+            "index": 31,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sltu.log",
+            "elapsed_s": 0.003679516026750207
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sra",
+            "index": 32,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sra.log",
+            "elapsed_s": 0.003396982094272971
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-srai",
+            "index": 33,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-srai.log",
+            "elapsed_s": 0.003709924058057368
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-srl",
+            "index": 34,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-srl.log",
+            "elapsed_s": 0.003728899988345802
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-srli",
+            "index": 35,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-srli.log",
+            "elapsed_s": 0.0036714309826493263
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-st_ld",
+            "index": 36,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-st_ld.log",
+            "elapsed_s": 0.003674846957437694
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sub",
+            "index": 37,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sub.log",
+            "elapsed_s": 0.003693112055771053
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-sw",
+            "index": 38,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-sw.log",
+            "elapsed_s": 0.0034066200023517013
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-xor",
+            "index": 39,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-xor.log",
+            "elapsed_s": 0.00339629000518471
+          },
+          {
+            "cycles": 1000000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ui-xori",
+            "index": 40,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_rv32ui-xori.log",
+            "elapsed_s": 0.0036529969656839967
+          },
+          {
+            "cycles": 10000000,
+            "benchmark": true,
+            "allow_partial": true,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/design.dyno:630:5: error: ambiguous name, qualify it with a dialect",
+            "name": "coremark",
+            "index": 41,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/sim_coremark.log",
+            "elapsed_s": 0.003741092048585415
+          }
+        ],
+        "summary": "0/41 programs passed",
+        "mismatch_lines": 0,
+        "phase": "sim_run"
+      },
+      "gl_sim": {
+        "status": "passed",
+        "programs": [
+          {
+            "summary": "SERV cycles=37657 fetches=914 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-add",
+            "index": 1,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-add.log",
+            "elapsed_s": 2.966734820045531
+          },
+          {
+            "summary": "SERV cycles=20673 fetches=478 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-addi",
+            "index": 2,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-addi.log",
+            "elapsed_s": 1.7156902479473501
+          },
+          {
+            "summary": "SERV cycles=38353 fetches=954 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-and",
+            "index": 3,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-and.log",
+            "elapsed_s": 3.3679147949442267
+          },
+          {
+            "summary": "SERV cycles=16889 fetches=390 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-andi",
+            "index": 4,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-andi.log",
+            "elapsed_s": 1.4655237830011174
+          },
+          {
+            "summary": "SERV cycles=6355 fetches=120 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-auipc",
+            "index": 5,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-auipc.log",
+            "elapsed_s": 0.5644806979689747
+          },
+          {
+            "summary": "SERV cycles=25733 fetches=566 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-beq",
+            "index": 6,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-beq.log",
+            "elapsed_s": 2.115650516934693
+          },
+          {
+            "summary": "SERV cycles=27569 fetches=602 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bge",
+            "index": 7,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-bge.log",
+            "elapsed_s": 2.265686861006543
+          },
+          {
+            "summary": "SERV cycles=29929 fetches=662 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bgeu",
+            "index": 8,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-bgeu.log",
+            "elapsed_s": 2.516574540990405
+          },
+          {
+            "summary": "SERV cycles=25733 fetches=566 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-blt",
+            "index": 9,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-blt.log",
+            "elapsed_s": 2.115116367000155
+          },
+          {
+            "summary": "SERV cycles=28093 fetches=626 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bltu",
+            "index": 10,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-bltu.log",
+            "elapsed_s": 2.366903573041782
+          },
+          {
+            "summary": "SERV cycles=25733 fetches=566 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-bne",
+            "index": 11,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-bne.log",
+            "elapsed_s": 2.0164663079194725
+          },
+          {
+            "summary": "SERV cycles=4925 fetches=94 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-jal",
+            "index": 12,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-jal.log",
+            "elapsed_s": 0.413934628944844
+          },
+          {
+            "summary": "SERV cycles=10631 fetches=224 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-jalr",
+            "index": 13,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-jalr.log",
+            "elapsed_s": 0.9148612879216671
+          },
+          {
+            "summary": "SERV cycles=21807 fetches=480 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lb",
+            "index": 14,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-lb.log",
+            "elapsed_s": 1.8155638489406556
+          },
+          {
+            "summary": "SERV cycles=22417 fetches=490 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lbu",
+            "index": 15,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-lbu.log",
+            "elapsed_s": 1.8657599759753793
+          },
+          {
+            "summary": "SERV cycles=22927 fetches=512 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lh",
+            "index": 16,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-lh.log",
+            "elapsed_s": 1.9662844400154427
+          },
+          {
+            "summary": "SERV cycles=24167 fetches=540 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lhu",
+            "index": 17,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-lhu.log",
+            "elapsed_s": 2.066137503948994
+          },
+          {
+            "summary": "SERV cycles=5963 fetches=114 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lui",
+            "index": 18,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-lui.log",
+            "elapsed_s": 0.514060870045796
+          },
+          {
+            "summary": "SERV cycles=23907 fetches=540 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-lw",
+            "index": 19,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-lw.log",
+            "elapsed_s": 2.116141600999981
+          },
+          {
+            "summary": "SERV cycles=37953 fetches=950 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-or",
+            "index": 20,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-or.log",
+            "elapsed_s": 3.367721164948307
+          },
+          {
+            "summary": "SERV cycles=16769 fetches=394 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-ori",
+            "index": 21,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-ori.log",
+            "elapsed_s": 1.4653576710261405
+          },
+          {
+            "summary": "SERV cycles=40767 fetches=882 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sb",
+            "index": 22,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-sb.log",
+            "elapsed_s": 3.417516036890447
+          },
+          {
+            "summary": "SERV cycles=44477 fetches=988 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sh",
+            "index": 23,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-sh.log",
+            "elapsed_s": 3.8682513589737937
+          },
+          {
+            "summary": "SERV cycles=5455 fetches=96 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-simple",
+            "index": 24,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-simple.log",
+            "elapsed_s": 0.5144013039534912
+          },
+          {
+            "summary": "SERV cycles=43457 fetches=970 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sll",
+            "index": 25,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-sll.log",
+            "elapsed_s": 3.4678707650164142
+          },
+          {
+            "summary": "SERV cycles=22523 fetches=476 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slli",
+            "index": 26,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-slli.log",
+            "elapsed_s": 1.9160122310277075
+          },
+          {
+            "summary": "SERV cycles=40565 fetches=902 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slt",
+            "index": 27,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-slt.log",
+            "elapsed_s": 3.217095681000501
+          },
+          {
+            "summary": "SERV cycles=22243 fetches=468 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-slti",
+            "index": 28,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-slti.log",
+            "elapsed_s": 1.815756457974203
+          },
+          {
+            "summary": "SERV cycles=22853 fetches=478 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sltiu",
+            "index": 29,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-sltiu.log",
+            "elapsed_s": 1.8654973629163578
+          },
+          {
+            "summary": "SERV cycles=41175 fetches=912 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sltu",
+            "index": 30,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-sltu.log",
+            "elapsed_s": 3.2670310760149732
+          },
+          {
+            "summary": "SERV cycles=46465 fetches=1008 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sra",
+            "index": 31,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-sra.log",
+            "elapsed_s": 3.7679398539476097
+          },
+          {
+            "summary": "SERV cycles=24349 fetches=506 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srai",
+            "index": 32,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-srai.log",
+            "elapsed_s": 2.066099195042625
+          },
+          {
+            "summary": "SERV cycles=46045 fetches=996 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srl",
+            "index": 33,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-srl.log",
+            "elapsed_s": 3.7177897749934345
+          },
+          {
+            "summary": "SERV cycles=23929 fetches=494 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-srli",
+            "index": 34,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-srli.log",
+            "elapsed_s": 2.016176425968297
+          },
+          {
+            "summary": "SERV cycles=45389 fetches=970 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-st_ld",
+            "index": 35,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-st_ld.log",
+            "elapsed_s": 4.018847352010198
+          },
+          {
+            "summary": "SERV cycles=37033 fetches=898 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sub",
+            "index": 36,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-sub.log",
+            "elapsed_s": 2.9176638540811837
+          },
+          {
+            "summary": "SERV cycles=44901 fetches=1002 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-sw",
+            "index": 37,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-sw.log",
+            "elapsed_s": 3.9184489579638466
+          },
+          {
+            "summary": "SERV cycles=38493 fetches=958 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-xor",
+            "index": 38,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-xor.log",
+            "elapsed_s": 3.3675263290060684
+          },
+          {
+            "summary": "SERV cycles=17519 fetches=408 failed=false partial=false",
+            "cycles": 100000,
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "name": "rv32ui-xori",
+            "index": 39,
+            "status": "passed",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_rv32ui-xori.log",
+            "elapsed_s": 1.5658237079624087
+          },
+          {
+            "summary": "SERV cycles=100000 fetches=1808 failed=false partial=true",
+            "cycles": 100000,
+            "benchmark": true,
+            "allow_partial": true,
+            "mismatch_lines": 0,
+            "name": "coremark",
+            "index": 40,
+            "status": "partial",
+            "returncode": 0,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/serv/gl/gl_coremark.log",
+            "elapsed_s": 9.425629820092581
+          }
+        ],
+        "summary": "SERV cycles=100000 fetches=1808 failed=false partial=true",
+        "mismatch_lines": 0,
+        "phase": "gl_sim"
+      },
+      "comparison": {
+        "status": "failed",
+        "mismatches": [
+          {
+            "name": "rv32ui-add",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-addi",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-and",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-andi",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-auipc",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-beq",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bge",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bgeu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-blt",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bltu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-bne",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-jal",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-jalr",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lb",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lbu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lh",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lhu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lui",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-lw",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-or",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-ori",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sb",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sh",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-simple",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sll",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slli",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slt",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-slti",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sltiu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sltu",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sra",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srai",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srl",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-srli",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-st_ld",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sub",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-sw",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-xor",
+            "reason": "status"
+          },
+          {
+            "name": "rv32ui-xori",
+            "reason": "status"
+          }
+        ]
+      },
+      "status": "failed"
+    },
+    "soomrv": {
+      "name": "soomrv",
+      "synth": {
+        "xilinx": {
+          "status": "passed",
+          "tech": "xilinx",
+          "netlist": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/xilinx.v",
+          "cells": {
+            "LUT2": 12927,
+            "LUT3": 15197,
+            "LUT6": 42504,
+            "LUT5": 23603,
+            "LUT4": 23848,
+            "FDCE": 28863,
+            "FDRE": 3884,
+            "FDSE": 540,
+            "RAM32X4D_C": 197,
+            "LUT1": 22,
+            "RAMB18_TDP": 158,
+            "RAM64X4D_C": 110,
+            "RAM64X1S_C": 6,
+            "RAM64X1D_4x": 35,
+            "RAM64X1D_C": 265,
+            "RAM64X1D_2x": 84
+          },
+          "cell_count": 152243,
+          "elapsed_s": 129.6131049169926,
+          "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/gl_synth_xilinx.log"
+        }
+      },
+      "sim": {
+        "status": "failed",
+        "programs": [
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-breakpoint",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-csr",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-illegal",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-lh-misaligned",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-lw-misaligned",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-ma_addr",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-ma_fetch",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-mcsr",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-sbreak",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-scall",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-sh-misaligned",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-shamt",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-sw-misaligned",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32mi-p-zicntr",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32si-p-csr",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32si-p-dirty",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32si-p-ma_fetch",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32si-p-sbreak",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32si-p-scall",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32si-p-wfi",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ua-p-amoadd_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ua-p-amoand_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ua-p-amomax_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ua-p-amomaxu_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ua-p-amomin_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ua-p-amominu_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ua-p-amoor_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ua-p-amoswap_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ua-p-amoxor_w",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32ua-p-lrsc",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "rv32uc-p-rvc",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          },
+          {
+            "benchmark": false,
+            "allow_partial": false,
+            "mismatch_lines": 0,
+            "error": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/synth/xilinx/post_lower_cfg.dyno:5775:5: error: ambiguous name, qualify it with a dialect",
+            "name": "virtual_mem",
+            "index": 0,
+            "status": "failed",
+            "returncode": 255,
+            "log": "/home/m/Builds/dyno-bench-checkout/test/dyno-sv-test/../../work/soomrv/harness.log",
+            "elapsed_s": 0.01551133394241333
+          }
+        ],
+        "summary": "0/32 programs passed",
+        "mismatch_lines": 0,
+        "phase": "sim_run"
+      },
+      "status": "failed"
+    }
+  }
+}

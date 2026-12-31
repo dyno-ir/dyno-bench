@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `cf89a1b` — support for loop in SSA construct for lift flows at `2026-12-31T13:42:34Z`.
+Latest run: `ae50268` — Bring up CDCL SAT at `2026-12-31T13:55:30Z`.
 
 ## Cell Count
 
