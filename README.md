@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `218f78a` — SAT-based exact AIG synthesis; Timer/Profiler infra at `2026-12-31T17:36:59Z`.
+Latest run: `0132a0f` — ExactSynthesis: different gate types, depth minimization at `2026-12-31T19:04:20Z`.
 
 ## Cell Count
 
