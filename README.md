@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `d592435` — Fix build at `2026-12-31T12:27:25Z`.
+Latest run: `8a25992` — CSE for logic graph (#21) at `2026-12-31T13:04:55Z`.
 
 ## Cell Count
 
