@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `ce30df6` — Get abc path from env at `2026-12-31T19:52:13Z`.
+Latest run: `ca31c88` — Bump dyno-sv-test at `2026-12-31T20:25:24Z`.
 
 ## Cell Count
 
