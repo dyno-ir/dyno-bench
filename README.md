@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `ae50268` — Bring up CDCL SAT at `2026-12-31T13:55:30Z`.
+Latest run: `c7530a8` — Fix unqualified IR type and opcode handling at `2026-12-31T14:42:01Z`.
 
 ## Cell Count
 
