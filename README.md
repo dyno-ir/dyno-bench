@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `ca31c88` — Bump dyno-sv-test at `2026-12-31T20:25:24Z`.
+Latest run: `92faf9f` — Remove Instr::customStorage at `2027-01-01T03:34:42Z`.
 
 ## Cell Count
 
