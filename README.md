@@ -1,7 +1,7 @@
 # Dyno-SV Benchmark Results
 
 Generated from `runs.json` and `artifacts/` by `test/dyno-sv-test/visualize.py`.
-Latest run: `92faf9f` — Remove Instr::customStorage at `2027-01-01T03:34:42Z`.
+Latest run: `421a5b5` — [MemoryMapping] Cache numCoveredBits for increasing addr at `2027-01-01T04:07:38Z`.
 
 ## Cell Count
 
